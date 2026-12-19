@@ -39,9 +39,18 @@ web searches ─┘         (Claude Code Routine)        └─▶ calendar.ics 
    *From URL* → paste the raw URL of `calendar.ics` on `main`, i.e.
    `https://raw.githubusercontent.com/bartbussmann/london_events/main/calendar.ics`
    (or the GitHub Pages URL `https://<user>.github.io/london_events/calendar.ics`).
-3. The agent sweep runs as a **Claude Code Routine** (scheduled session) that
-   follows `AGENTS.md` and pushes to `main`. Manage it from your Claude Code
-   session (`list_triggers` / pause / delete), or just ask Claude.
+3. The agent sweep runs as a **Claude Code scheduled task** bound to one
+   long-lived cloud session. Every morning (05:41 Pacific) it wakes that
+   session with a prompt to run the sweep; the session follows `AGENTS.md`
+   and pushes to `main` (which deploys the site) and to the repo's default
+   branch. Manage it by asking Claude in that session (pause, change the
+   time, delete).
+
+   The task belongs to the Claude account that created it, so **switching
+   Claude accounts stops the sweep**. To restart it, open a new cloud session
+   on this repo from the new account and ask Claude to "restart the daily
+   event sweep". That account's cloud environment needs open network access,
+   because the sweep reads venue and listing sites.
 
 ## Local development
 

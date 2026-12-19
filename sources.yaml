@@ -28,11 +28,40 @@ ics:
     # science/tech lectures in SF bars (~$27): Planted SF 473A Haight, Madrone Art Bar, The Sycamore, Hawthorn; suppress Oakland (New Parkway) ones
 
 venues:
+  # --- on the doorstep: Fillmore / Japantown / Pacific Heights (home is 2000 Post St; added 2026-12-19) ---
+  - name: The Fillmore (Geary & Fillmore)
+    url: https://www.livenation.com/venue/KovZpZAE6eeA/the-fillmore-events
+    tags: [music]
+    # 2 min from home; thefillmore.com sits behind a bot checkpoint (429), the Live Nation page loads
+  - name: Boom Boom Room (Fillmore & Geary)
+    url: https://boomboomroom.com/
+    tags: [music, dance]
+    # funk / blues / soul club, 2 min from home
+  - name: Sheba Piano Lounge (Fillmore St — live jazz)
+    url: https://www.shebapianolounge.com/
+    tags: [music, food]
+  - name: JCCSF Arts & Ideas (3200 California St)
+    url: https://www.jccsf.org/arts-ideas/
+    tags: [talk, music]
+    # author talks and conversations, ~8 min from home
+  - name: Scopo Divino (Pacific Heights wine bar, live music nights)
+    url: https://www.scopodivino.com/
+    tags: [music, food]
+  - name: Fort Mason Center for Arts & Culture
+    url: https://fortmason.org/events/
+    tags: [art, market, theatre]
+    # ~17 min over the Pacific Heights ridge; also hosts BATS, Magic Theatre, The Interval
+  - name: Presidio Theatre
+    url: https://www.presidiotheatre.org/
+    tags: [theatre, music]
+  - name: Internet Archive events (300 Funston Ave, Inner Richmond)
+    url: https://blog.archive.org/events/
+    tags: [talk, tech]
   # --- small music rooms (top priority) ---
   - name: Hotel Utah Saloon (SoMa)
     url: https://hotelutah.com/
     tags: [music]
-    # tiny SoMa room at 4th & Bryant — closest venue to home
+    # tiny SoMa room at 4th & Bryant
   - name: Bottom of the Hill (Potrero Hill)
     url: https://www.bottomofthehill.com/calendar.html
     tags: [music]
@@ -445,7 +474,7 @@ listings:
   - name: Mission City Swing — West Coast Swing Wednesdays (2460 Sutter St)
     url: https://www.missioncityswing.com/
     tags: [dance]
-    # rate-limits (429); no dated schedule seen yet
+    # 3 min from home (2000 Post St) — worth checking every sweep; rate-limits (429); no dated schedule seen yet
 
   - name: SF Sketchfest 2027 schedule (Sched iCal; pick shows, don't bulk-import)
     url: https://sfsketchfest2027.sched.com/all.ics
@@ -518,7 +547,8 @@ keywords:
   - "ACX Astral Codex Ten San Francisco meetup"
   - "LessWrong Bay Area meetup"
   - "singles event San Francisco"
-  - "events SoMa San Francisco this week"
+  - "events Japantown Fillmore District San Francisco this week"
+  - "events Pacific Heights Western Addition San Francisco this week"
   - "events Mission District this week"
   - "pottery class San Francisco"
   - "cooking class San Francisco"

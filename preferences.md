@@ -6,7 +6,8 @@ calendar. Edit it whenever your tastes change — no other configuration needed.
 ## Who this calendar is for
 
 A curious 31-year-old straight man who has just moved to San Francisco and
-lives in SoMa (39 Tehama St, near the Salesforce Transit Center). He likes
+lives in Lower Pacific Heights (2000 Post St, at Steiner — a block from
+Fillmore St and Japantown). He likes
 learning new things, dancing, being social, and discovering the city — not a
 tourist checklist. New in town, so events where it's easy to meet people
 matter more than ever.
@@ -30,8 +31,9 @@ matter more than ever.
   and 40+ events
 - Hands-on classes and workshops: pottery/ceramics, cooking, crafts, life drawing
 - Live music, especially indie, folk, and small intimate venues — small rooms
-  in SoMa and the Mission are a top priority (think Hotel Utah, Bottom of the
-  Hill, Make-Out Room, Café du Nord: 50-300 capacity)
+  are a top priority (think Hotel Utah, Bottom of the Hill, Make-Out Room,
+  Café du Nord: 50-300 capacity), and so is anything good at the venues on
+  the doorstep: The Fillmore, Boom Boom Room, The Independent
 - Folk and trad: folk clubs, Irish trad sessions, acoustic nights
 - Science and technology talks, lectures, interesting panel discussions —
   including AI safety events (Mox and the AI Safety San Francisco calendar are
@@ -45,12 +47,16 @@ matter more than ever.
 
 ## Location
 
-- Home base is **SoMa (39 Tehama St)**. Anything within ~25 minutes by bike
-  gets priority: SoMa, Mission, Hayes Valley, Civic Center/Tenderloin,
-  Financial District, North Beach, Dogpatch, Potrero Hill, Castro
+- Home base is **Lower Pacific Heights (2000 Post St, at Steiner)**. Anything
+  within ~25 minutes by bike gets priority: Japantown, the Fillmore, Pacific
+  Heights, NoPa/Alamo Square, Lower Haight, Hayes Valley, Civic Center/
+  Tenderloin, Union Square, Inner Richmond, Haight-Ashbury, Castro/Upper
+  Market, Mission, SoMa, Marina/Fort Mason, Presidio, North Beach, Financial
+  District, the east end of Golden Gate Park
 - The rest of San Francisco is fine
-- East Bay (Oakland, Berkeley) only if the event is really special — it's a
-  ~20–30 min BART ride from Montgomery/Embarcadero
+- East Bay (Oakland, Berkeley) only if the event is really special — the 38R
+  Geary bus runs from Fillmore to Montgomery St station (or it's a ~10 min
+  ride to Civic Center), then a ~20–30 min BART ride
 - Peninsula / South Bay / Marin: skip unless truly exceptional
 
 ## Things to skip

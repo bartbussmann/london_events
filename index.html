@@ -363,7 +363,7 @@
       <div class="where">${esc(e.venue || "")}${e.address ? " · " + esc(e.address) : ""}</div>
       ${e.neighbourhood || e.cycle_minutes ? `<div class="where">${[
         e.neighbourhood ? esc(e.neighbourhood) : "",
-        e.cycle_minutes ? `🚲 ~${esc(e.cycle_minutes)} min cycle from Tehama St` : "",
+        e.cycle_minutes ? `🚲 ~${esc(e.cycle_minutes)} min cycle from Post St` : "",
       ].filter(Boolean).join(" · ")}</div>` : ""}
       ${e.price ? `<div class="price">${esc(e.price)}</div>` : ""}
       ${e.description ? `<p class="desc">${esc(e.description)}</p>` : ""}

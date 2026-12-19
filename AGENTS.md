@@ -58,14 +58,14 @@ interesting upcoming San Francisco / Bay Area events and add them to this repo's
   "start": "2026-11-12T18:30:00-08:00",      // ISO 8601 WITH offset (-07:00 PDT / -08:00 PST)
   "end": "2026-11-12T20:30:00-08:00",        // or null if unknown
   "venue": "Example Ceramics Studio",
-  "address": "Folsom St, San Francisco, CA",  // or null
+  "address": "Fillmore St, San Francisco, CA", // or null
   "url": "https://...",                      // booking/official page, required
   "source": "keyword-search",                // e.g. "venue:barbican", "aggregator:eventbrite", "ics:<name>"
   "tags": ["class", "workshop"],             // 1–3 from the allowed list in scripts/build.py
   "price": "$25",                            // or "Free" or null
   "description": "One or two plain sentences on what it is and why it's interesting.",
-  "neighbourhood": "SoMa",                   // San Francisco neighbourhood of the venue
-  "cycle_minutes": 5,                        // approx. cycle time from 39 Tehama St, SoMa
+  "neighbourhood": "Fillmore",               // San Francisco neighbourhood of the venue
+  "cycle_minutes": 3,                        // approx. cycle time from 2000 Post St, Lower Pacific Heights
   "added": ""                                // leave empty — build.py stamps today
 }
 ```
@@ -75,22 +75,29 @@ interesting upcoming San Francisco / Bay Area events and add them to this repo's
 Always fill `neighbourhood` and `cycle_minutes` for every event you add:
 
 - `neighbourhood` is the commonly-used San Francisco / Bay Area name for the
-  venue's area (e.g. "SoMa", "Mission", "Hayes Valley", "North Beach",
-  "Oakland").
-- `cycle_minutes` is the approximate cycling time from **39 Tehama St, SoMa**
-  (the calendar owner's home, between 1st & 2nd St near the Salesforce
-  Transit Center), assuming a relaxed ~15 km/h pace on bike-friendly routes
-  (Market St, the Wiggle) and adding time for real hills. Reference points:
-  Salesforce Park/Yerba Buena ≈ 3, Ferry Building/Moscone/SFMOMA ≈ 5,
-  Union Square/FiDi ≈ 6, Civic Center/Tenderloin ≈ 8, Chinatown ≈ 9,
-  North Beach/Exploratorium (Pier 15) ≈ 10, Dogpatch/Hayes Valley ≈ 11,
-  Potrero Hill/Mission (16th St) ≈ 12, Mission (24th St)/Lower Haight ≈ 16,
-  Castro/Fillmore/Japantown ≈ 17, Fort Mason/Marina ≈ 22, Haight-Ashbury/
-  Noe Valley/Bernal Heights ≈ 22, Golden Gate Park (Cal Academy)/Inner
-  Richmond ≈ 27, Presidio ≈ 30, Outer Sunset/Ocean Beach ≈ 45.
+  venue's area (e.g. "Fillmore", "Japantown", "Mission", "Hayes Valley",
+  "North Beach", "Oakland").
+- `cycle_minutes` is the approximate cycling time from **2000 Post St, Lower
+  Pacific Heights** (the calendar owner's home, at Post & Steiner — a block
+  west of Fillmore St, next to Japantown), assuming a relaxed ~15 km/h pace
+  on bike-friendly routes (Post/Sutter towards downtown, Steiner/Scott and
+  the Wiggle towards the Mission, the Panhandle towards Golden Gate Park)
+  and adding time for real hills (the Pacific Heights ridge on the way to
+  the Marina, Nob Hill, the climb into the Castro). Reference points:
+  The Fillmore/Boom Boom Room ≈ 2, Japantown ≈ 3, Pacific Heights (upper
+  Fillmore St)/Cathedral Hill ≈ 7, NoPa (Divisadero)/Alamo Square/Lower
+  Haight/Presidio Heights ≈ 8, Tenderloin (Great American Music Hall) ≈ 8,
+  Civic Center/Hayes Valley ≈ 10, Inner Richmond (Clement St)/Union Square/
+  Upper Market/Mox (1680 Mission) ≈ 13, Haight-Ashbury/Marina (Chestnut St)
+  ≈ 15, Mission (16th St)/Moscone/SFMOMA ≈ 15, Castro ≈ 16, Fort Mason/
+  Chinatown/FiDi ≈ 17, North Beach/Presidio (Main Post)/Salesforce Park ≈ 18,
+  Golden Gate Park (Cal Academy, de Young) ≈ 19, Mission (24th St)/Ferry
+  Building/Exploratorium (Pier 15)/Inner Sunset ≈ 22, Noe Valley ≈ 23,
+  Potrero Hill (17th St) ≈ 24, Dogpatch ≈ 29, Bernal Heights/Outer Richmond
+  (Balboa Theatre) ≈ 30, Ocean Beach ≈ 36, Outer Sunset ≈ 45.
 - **East Bay / Peninsula** venues aren't a bike ride: set `cycle_minutes` to
-  null and say how to get there in the description (e.g. "BART from
-  Montgomery, ~25 min to Downtown Berkeley").
+  null and say how to get there in the description (e.g. "38R Geary bus to
+  Montgomery, then BART ~25 min to Downtown Berkeley").
 
 ## Rules
 
