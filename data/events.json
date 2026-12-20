@@ -709,6 +709,25 @@
     "added": "2026-11-25"
   },
   {
+    "id": "ics-ca32b1e010e9",
+    "title": "Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends",
+    "start": "2026-12-22T18:30:00-08:00",
+    "end": "2026-12-22T20:30:00-08:00",
+    "venue": "Mox",
+    "address": "1680 Mission St, San Francisco, CA 94103",
+    "url": "https://luma.com/aisafety-j26o",
+    "source": "ics:AI Safety San Francisco",
+    "tags": [
+      "tech",
+      "community"
+    ],
+    "price": "Free (RSVP)",
+    "description": "AI Safety SF working evening at Mox: bring a laptop and message friends at frontier AI labs with an AI-risk video and resource guide, with music, pizza and a prize for the most outreaches. A hands-on way to meet the local AI safety crowd.",
+    "added": "2026-12-20",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 13
+  },
+  {
     "title": "Hayes Valley Comedy Night at The Function",
     "start": "2026-12-22T19:30:00-08:00",
     "end": "2026-12-22T21:00:00-08:00",
@@ -2094,6 +2113,25 @@
     "cycle_minutes": 17,
     "added": "2026-10-31",
     "id": "contact-improvisation-class-jam-at-the-castro-room-4bc5a05a"
+  },
+  {
+    "id": "ics-6d5188f640bc",
+    "title": "Project-a-thon: Short Timelines",
+    "start": "2027-01-05T18:30:00-08:00",
+    "end": "2027-01-05T20:30:00-08:00",
+    "venue": "Mox",
+    "address": "1680 Mission St, San Francisco, CA 94103",
+    "url": "https://luma.com/aisafety-iq97",
+    "source": "ics:AI Safety San Francisco",
+    "tags": [
+      "tech",
+      "talk"
+    ],
+    "price": "Free (currently full - waitlist)",
+    "description": "AI Safety SF discussion and group brainstorm on what to do given short AI timelines, aimed at members concerned about catastrophic risk; do one of the listed readings beforehand. Registration is full, so join the waitlist on Luma.",
+    "added": "2026-12-20",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 13
   },
   {
     "id": "alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-8a125a04",

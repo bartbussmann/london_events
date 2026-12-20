@@ -581,6 +581,21 @@ URL:https://www.eventbrite.com/e/monday-night-jazz-jam-persona-tickets-197
 LOCATION:Persona\, 685 Sutter St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
+UID:ics-ca32b1e010e9@sf-events
+DTSTAMP:20261223T023000Z
+DTSTART:20261223T023000Z
+DTEND:20261223T043000Z
+SUMMARY:Short Timelines Impact Night: Reach-out-athon to Frontier Lab Frie
+ nds
+DESCRIPTION:AI Safety SF working evening at Mox: bring a laptop and messag
+ e friends at frontier AI labs with an AI-risk video and resource guide\, 
+ with music\, pizza and a prize for the most outreaches. A hands-on way to
+  meet the local AI safety crowd.\nPrice: Free (RSVP)\nhttps://luma.com/ai
+ safety-j26o
+URL:https://luma.com/aisafety-j26o
+LOCATION:Mox\, 1680 Mission St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
 UID:hayes-valley-comedy-night-at-the-function-dc200657@sf-events
 DTSTAMP:20261223T033000Z
 DTSTART:20261223T033000Z
@@ -1683,6 +1698,20 @@ DESCRIPTION:SF's 1st and 3rd Monday contact improv night: an hour's beginn
  pp group before going.\nhttps://bay.dance/events/contact_improv/
 URL:https://bay.dance/events/contact_improv/
 LOCATION:The Castro Room\, 97 Collingwood St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-6d5188f640bc@sf-events
+DTSTAMP:20270106T023000Z
+DTSTART:20270106T023000Z
+DTEND:20270106T043000Z
+SUMMARY:Project-a-thon: Short Timelines
+DESCRIPTION:AI Safety SF discussion and group brainstorm on what to do giv
+ en short AI timelines\, aimed at members concerned about catastrophic ris
+ k\; do one of the listed readings beforehand. Registration is full\, so j
+ oin the waitlist on Luma.\nPrice: Free (currently full - waitlist)\nhttps
+ ://luma.com/aisafety-iq97
+URL:https://luma.com/aisafety-iq97
+LOCATION:Mox\, 1680 Mission St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
 UID:alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-8a125a04@
