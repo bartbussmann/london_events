@@ -19,6 +19,9 @@ web searches ─┘         (Claude Code Routine)        └─▶ calendar.ics 
 
 - **`index.html`** — the calendar site (month + list view, tag filters, search).
   Fully static; reads `data/events.json`.
+- **`courses.html`** — a second page listing multi-week courses, weekend workshops,
+  camps and retreats for the coming year. Reads `data/courses.json` (curated by
+  hand/agent on request; not touched by the daily sweep or `build.py`).
 - **`data/events.json`** — the event store. Every addition is a commit, so the
   git history is the audit log of what was found when, and by which sweep.
 - **`calendar.ics`** — generated feed; subscribe to it from Google/Apple
