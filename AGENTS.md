@@ -43,7 +43,10 @@ interesting upcoming San Francisco / Bay Area events and add them to this repo's
    ```
    Keep at most 30 entries (drop the oldest). This is the calendar's
    heartbeat — it proves the sweep ran and says what happened.
-10. **Commit & push**: review `git diff`, then commit with a message like
+10. **Weekly courses refresh** (only when the `checked` date in
+    `data/courses.json` is 7 or more days old; otherwise skip this step):
+    see "Courses page" below. Mention what changed in the sweep-log notes.
+11. **Commit & push**: review `git diff`, then commit with a message like
     `agent sweep: add 5 events (2 music, 2 workshop, 1 talk)` — or
     `agent sweep: no new events` when only the log changed — and push to
     the default branch. Always commit: the sweep-log update means there is
@@ -99,12 +102,62 @@ Always fill `neighbourhood` and `cycle_minutes` for every event you add:
   null and say how to get there in the description (e.g. "38R Geary bus to
   Montgomery, then BART ~25 min to Downtown Berkeley").
 
+## Courses page (data/courses.json → courses.html)
+
+A second page lists multi-week courses, weekend workshops, camps, retreats
+and festivals for the coming 12 months — things worth planning ahead for,
+judged against preferences.md (the ~$80 price ceiling does not apply to
+courses, but note the price). Single-evening events stay in events.json.
+`build.py` does not touch this file. On the weekly refresh:
+
+1. **Re-check** every entry starting in the next 8 weeks, every entry with
+   `start: null`, and any entry whose `registration_note` mentions a waitlist,
+   deadline or "not yet announced": re-fetch its `url` and fix dates, price
+   and the note (sold out, registration now open, dates announced).
+2. **Roll forward** recurring series: when a term has started and the provider
+   lists the next one (e.g. the monthly Lindy series, six-week pottery
+   sessions), update the entry to the next verified start. Remove an entry
+   once it has ended and no next run is listed, or if it was cancelled.
+3. **Top up** with 3–8 new entries when the sources offer them: check the
+   providers already in the file for new terms, plus a rotating few searches
+   (swing/WCS series, contra and English dance camps, 5Rhythms workshops,
+   circling / authentic relating weekends, Alexander Technique courses,
+   contact improv series, improv schools, pottery, cooking series, music
+   camps, Lighthaven / CFAR / EA events).
+4. Same hard rules as events: verify on a live page you fetched, never guess
+   dates — use `start: null` plus a `registration_note` when a reliable
+   programme has not announced dates. No em dashes in text fields.
+5. Set the top-level `checked` to today's date and keep `courses` sorted by
+   `start` (nulls last).
+
+Entry schema:
+
+```json
+{
+  "title": "Improv 101: Group Dynamics",
+  "provider": "Endgames Improv",
+  "category": "improv",          // dance | relating | rationality | making | improv | music | ideas | outdoors | language
+  "format": "weekly course",     // free text: weekend workshop, residential camp, festival, ...
+  "start": "2027-01-05",         // YYYY-MM-DD, or null if rolling / not announced
+  "end": "2027-02-16",           // or null
+  "schedule": "7 Tuesdays, 7-10pm",
+  "venue": "Endgames Training Center South",
+  "neighbourhood": "Mission",    // or the town for out-of-city venues
+  "cycle_minutes": 24,           // same reference points as events; null outside SF
+  "price": "$399",               // or null
+  "url": "https://...",          // the page the dates were verified on
+  "description": "One or two plain sentences; say how to get there if it is outside SF.",
+  "registration_note": null      // deadlines, waitlists, "2027 dates not yet announced"
+}
+```
+
 ## Rules
 
 - **Never invent events.** Every event must be verified on a live page you fetched.
 - **Never remove events by hand** — build.py handles expiry. Only remove an
   event if you discover it was cancelled or the data was wrong.
-- Keep edits limited to `data/events.json` (and `calendar.ics` via build.py)
+- Keep edits limited to `data/events.json` (and `calendar.ics` via build.py),
+  plus `data/courses.json` on the weekly courses refresh,
   unless the calendar owner asked for something else.
 - If a source page is unreachable, skip it and mention that in the commit body.
 - Times are America/Los_Angeles; always include the UTC offset in timestamps:
