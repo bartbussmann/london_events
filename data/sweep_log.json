@@ -1,182 +1,182 @@
 [
-  {
-    "ran_at": "2026-11-27T06:45:00-08:00",
-    "added": 16,
-    "considered": 186,
-    "notes": "Part 1: no new or moved feed events; pruned 7. Part 2: freshness check of 63 events 7-13 Dec - AISF RSI meetup (9 Dec) and feeble little horse (9 Dec) sold out; Short Story Symposium end time + address updated. 16 adds: free holiday swing dance at Salesforce Park (5 Dec), winter solstice ocean dance + bonfire (20 Dec), Cimafunk NYE at SFJAZZ, Commons contemplative circle, Paradox Lab philosophy salon at Manny's, Bogna Konior AI talk at Gray Area, SF CogSci reading group (Michael Levin), craft workshops x3 (stained glass, clay ornaments, book binding), Sam Burton, El Vez Mex-mas, Aerosols + Tarnation, Dirty Dozen Brass Band, Polar Bear Skate (1 Jan), Foodwise squash celebration. Blocked: gracecathedral.org (403)."
-  },
-  {
-    "ran_at": "2026-11-26T06:45:00-08:00",
-    "added": 15,
-    "considered": 79,
-    "notes": "Part 1: curated AI Safety SF 'Read & Discuss: Short Timelines' (16 Dec); suppressed Mox copy; pruned 5; recreated moved-event check (scratchpad was cleared), no moved events. Part 2: freshness check of 58 events 2-6 Dec - removed Commonwealth Club 'Mother Jones' (3 Dec, cancelled); now sold out: Big Brain skyline talk (2 Dec), Love Potion book swap (4 Dec), Salesforce Park wreath-making (6 Dec); Comedy at the Commons address now 550 Laguna. 14 adds for 2 Mar-11 Apr, filling empty 5 and 7-11 Apr: Commonwealth Club (Sutton/Fragale/Scott), Henry Rollins (City Arts), Commons Purpose Alignment Circle, Ruby Waters, Noah Gundersen, Saxsquatch, The Mary Wallopers (Irish folk), Gang of Youths, Babes in Canyon, SF Salsa Social, milonga, Bachata Lab, Infinite Wrench, Hello! Bachata. Unreachable: Ticketmaster, Punch Line (429), sfmuseo.org, Rickshaw Stop (Cloudflare)."
-  },
-  {
-    "ran_at": "2026-11-25T06:45:00-08:00",
-    "added": 19,
-    "considered": 152,
-    "notes": "Part 1: added Mox AI Horizons after-party (13 Dec) and holiday party (17 Dec); AISF RSI meetup moved again to 9 Dec, registration reopened; Moxgiving went private on Luma but kept; pruned 11. Part 2: freshness check of 48 events 26 Nov-1 Dec - pasta class now $55; Long Now Lost Landscapes shows 'Get Tickets' again (sold-out flags lifted). 17 adds: Imbue Friendsgiving for people away from home (Thanksgiving), SF ACX First Saturday meetup at Mox (5 Dec), MOVEMENT ecstatic dance 6 + 20 Dec, Commons Builders Night, Love Potion game night + Jane Austen reading, Hotel Utah bands, felt-ornament craft night, Persona jazz jam x2, Magic Patio, BATS Dickens Musical, Boxing Day English country dance (Berkeley), Guajiron Cuban jam, Italian Christmas market, Salesforce Park wreath-making. Blocked: SFJAZZ page (Cloudflare)."
-  },
-  {
-    "ran_at": "2026-11-24T06:45:00-08:00",
-    "added": 16,
-    "considered": 175,
-    "notes": "Part 1: curated 4 Mox imports (live band karaoke 28 Nov, SF Lean meetups 30 Nov + 8 Dec, sociodynamics reading group 5 Dec); AI Safety SF RSI meetup moved 24 Nov -> 8 Dec; suppressed 3 (two 5:30pm weekday, one parents-only); pruned 15. Part 2: freshness check of 77 events 25 Dec-10 Jan - removed Asian Art Museum mochi pounding (27 Dec, cancelled) and About Last Night (1 Jan, delisted); Anna von Hausswolff + Bebel Gilberto sold out; Lands End hike moved to 16 Jan; Board Walks URL fixed; Purple NYE ends 1:55am. 12 adds for thin days: blues revue (29 Dec), Novela free jazz x2 (new source), Josh Marcus 'The Time Lords' at City Lights, John Roseboro, Madeline Edwards, Dark Alleys bowling night, ALTERNA skate, Codefendants, L.A.B, Noise Pop Big SIS, Narrow Head. Blocked: Green Apple (Cloudflare), Tixr (captcha)."
-  },
-  {
-    "ran_at": "2026-11-23T06:45:00-08:00",
-    "added": 17,
-    "considered": 114,
-    "notes": "Part 1: Moxgiving (25 Nov) moved again, now 5-7pm; pruned 9. Part 2: freshness check of 64 events 2-8 Dec - no changes. 17 adds: SF Rationalist Dinner (25 Nov), Peter Singer + Rob Reich 'Ethics after AGI' at Gray Area (9 Dec), MOVEMENT ecstatic dance (13 + 27 Dec, first December dates), 5Rhythms special Noe Valley session (6 Dec), Commons Thought Experiment Lab and comedy night, carve-and-print card workshop, KPOP skate, Blondie's bluegrass, speed dating 21-32 (11 Dec), Hispanic Singles mixer (7 Jan), Erik Hoffman bon voyage contra (Albany, 10 Jan), free MLK Day concert at the Castro, Judge John Hodgman, Brian Palermo improv workshop, Wild Oyster volunteer day. Blocked: Ticketmaster, sfiaf.org, Sched pages (Cloudflare)."
-  },
-  {
-    "ran_at": "2026-11-22T06:45:00-08:00",
-    "added": 16,
-    "considered": 240,
-    "notes": "Part 1: suppressed 2 Mox cross-feed copies; pruned 16; no moved feed events. Part 2: freshness check of 67 events 23 Nov-1 Dec - removed Sketchboard Sin Miedo 23 Nov (dropped from schedule, Thanksgiving break); Noisebridge 23 Nov now 7:30pm; Love Seat now $5; Sad Bastard Club now $10 suggested; Sleepless Nights price + ticket link filled. 16 adds: ALTERNA skate (5 Jan), Robyn Hitchcock (11 Jan) and Peter Rowan (13 Jan) at City Lights, Commons Write Night (13 Jan) and Purpose Alignment Circle (4 Apr), Jonathan Richman, Katherine Li, Teenage Fanclub, Zephyr Teachout, Berkeley Circling (23 Mar), Dogpark, Camel Power Club, Perfect Daughter (SF Playhouse AI play), Delta Sleep, Butcher Brown, Long Now Wadhwa (13 Apr). Blocked: Rickshaw Stop, Green Apple, Booksmith (403), Ticketweb (506)."
-  },
-  {
-    "ran_at": "2026-11-21T06:45:00-08:00",
-    "added": 20,
-    "considered": 124,
-    "notes": "Part 1: curated 5 Big Brain December lectures (skyline stories, Do I Want Kids repeat, conversation science, psychedelics history, El Nino); suppressed San Jose one; pruned 16; no moved feed events. Part 2: freshness check of 69 events 14-24 Dec - Hochschild at Manny's moved to 8 Dec; Lands End hike moved to 26 Dec; Noisebridge 21/28 Dec now 7:30pm; Christopher Owens price up; filled 2 Independent prices. 15 adds Jan-Feb: SF Commons x5 (picnics x2, Reflection Jam, Somatic Breathwork, Purpose Alignment Circle), Irish set dancing at O'Reilly's, Chinatown neon walk, tea class, YBCA artist talk, improv dating workshop, Omnivore talk, Tantra Speed Date, Manny's liberalism talk, ERIA singles mixer, Slavic Festival. Grace Cathedral 403 (verified via City Box Office)."
-  },
-  {
-    "ran_at": "2026-11-20T06:45:00-08:00",
-    "added": 17,
-    "considered": 120,
-    "notes": "Part 1: no new or moved feed events; pruned 9. Part 2: freshness check of 75 events 4-13 Dec - removed 2 cancelled CocuSocial pasta classes (9 and 11 Dec); rest unchanged. 17 adds: The SF Commons x5 (Emergence 30 Nov, Bonding with Bots AI salon 13 Dec, Real Social Connections 18 Dec, Write Night 25 Nov, Short Story Symposium 9 Dec), Cat's Corner big band (16 Dec), Space 550 salsa, figure drawing, Friendsgiving skate, Thanksgiving Turkey Trot, Manny's Apollo talk, SFMOMA SECA opening, Hotel Utah songwriters, Harbour, Booksmith Silent Reading Party, Gray Area book club at Musee Mecanique, Maum Market. Dandelion ICS now empty."
-  },
-  {
-    "ran_at": "2026-11-19T06:45:00-08:00",
-    "added": 20,
-    "considered": 60,
-    "notes": "Part 1: suppressed 2 AI Safety SF imports (weekday 11am rally; career fair/founders summit); pruned 7; no moved feed events. Part 2: 20 adds for 10 Feb-28 Mar, filling empty 17 Mar and 22-28 Mar: gigs at The Chapel x3 (Milk Carton Kids, St Patrick's Thin Lizzy tribute, Tom Verlaine tribute), Kilowatt x2, GAMH, Rickshaw Stop, Cafe du Nord, 4 Star; Omnivore Books talks x2; UICC Irish concert; NT Live; Exploratorium Pi Day; City Arts & Lectures (Alison Roman); Pollinated salon; contact improv x2, SalsaCrazy, Woodchopper's. Blocked: chineseparade.com (bot check)."
-  },
-  {
-    "ran_at": "2026-11-18T06:45:00-08:00",
-    "added": 14,
-    "considered": 142,
-    "notes": "Part 1: no new feed imports; no moved feed events; pruned 12. Part 2: freshness check of 67 events 25 Nov-3 Dec - Make-Out Room 29 Nov lineup changed (updated); Cat's Corner 25 Nov now a Thanksgiving Eve party with dinner; 3 SFJAZZ pages unverifiable (Cloudflare). 14 adds targeting under-represented food/art/outdoors/workshops: Omnivore Books cookie talk, SCRAP cyanotype workshop, Parol Lantern Festival (YBCA), Castro Wine Walk, whisky tasting, Asian Art Museum mochi pounding + New Year bell-ringing, Lightscape, neon walking tour, notebook-making, Cartoonist Conspiracy jam, zine workshop, FOG Design+Art, tea + chocolate pairing. Tue 5 and Wed 13 Jan still thin."
-  },
-  {
-    "ran_at": "2026-11-17T06:45:00-08:00",
-    "added": 18,
-    "considered": 175,
-    "notes": "Part 1: Moxgiving (25 Nov) moved to 4:30pm; suppressed cross-feed duplicate of Mox child-development talk and a campaign debrief; pruned 11. Part 2: 18 adds - The SF Commons (new source): Emergence circling-style practice (23 Nov), Love Seat authentic-relating game (24 Nov), Thanksgiving Friendsgiving potluck; Dance Fridays salsa, 5Rhythms Sunday, Irish night at UICC, Yerba Buena tree lighting + free skating, pasta class, candle-making, Plough seisiun; March: SalsaCrazy, Bachata Lab, Mucha Salsa, Christian Kuria, Blondie's bluegrass, Jake Lambert, Helena Deland, Troilus and Cressida opening. No St Patrick's events posted yet."
-  },
-  {
-    "ran_at": "2026-11-16T06:45:00-08:00",
-    "added": 22,
-    "considered": 97,
-    "notes": "Part 1: curated Mox post-election AI-safety debate (19 Nov); suppressed 3pm weekday 'post-fair gathering'; pruned 8; moved-event check of 11 feed events: none moved. Part 2: freshness check of 87 events 17-24 Nov - removed cancelled 5Rhythms Wild Release (20 Nov); now sold out/closed: ChinaTalk (17), Casey's Craft Club (18), AI Summit 2027 (19, registration closed), Woodcarving (21), Recursive Self-Improvement (24) plus re-confirmed others. 21 adds for Jan-Mar: tango milonga, bluegrass, dumpling class, Seb Lowe, Sketchfest (Fake TED Talks late show, Improvised Shakespeare), jazz, Lizard Boy, Noise Pop, contact improv x2, Onoir, A.C.T. previews x2, Woodchopper's, Commonwealth Club (Caplan & Veneziale), Moontricks, Hello! Bachata, Happy Endings, Long Now (Konermann), Bess Atwell. Blocked: Ticketmaster (403)."
-  },
-  {
-    "ran_at": "2026-11-15T06:45:00-08:00",
-    "added": 27,
-    "considered": 129,
-    "notes": "Part 1: curated AI Safety SF recursive self-improvement night (24 Nov); pruned 8. Part 2: 25 adds - holiday season: Commonwealth Club holiday mixer, Box Shop Holidaze market, Union Square speed-friending + themed skates, Christmas Eve Lessons & Carols and Lavay Smith swing show, Christmas Day community potluck, roller disco x2, Chamber Orchestra free New Year concert, NYE fireworks; plus Blondie's bluegrass x2, speed dating 25-39, Thomas Lennon Sings The Smiths, BFF.fm karaoke, Orna Guralnik, Noise Pop show, Roar Shack recital, Valley, salsa social, improv x2 (fills 5-7 Mar). Re-curated Mox talent show, which moved again to 19 Nov. Blocked: Grace Cathedral 31 Dec page (Cloudflare), Ticketweb 506."
-  },
-  {
-    "ran_at": "2026-11-14T06:45:00-08:00",
-    "added": 21,
-    "considered": 96,
-    "notes": "Part 1: no new feed imports; pruned 9. Part 2: freshness check of 75 events (25 Nov-6 Dec): now sold out - A John Waters Christmas (30 Nov), Lost Landscapes 2nd night (2 Dec), SpeedCalifornia 28 Nov (men); SF State observatory link replaced; removed City Lights 'New Directions @ 90' (15 Dec, postponed to 21 Jan, no time yet). 21 adds: salsa x2, bachata, figure drawing, ceramics workshop, 3 speed-dating nights (25-45, 24-35), Love Potion Library x2, Critical Mass + Bike Party rides, Infinite Wrench, Hotel Utah covers night, Gauri B, Howard Zinn Book Fair; late Feb/Mar: Amory Lovins, Chip Bergh, Noise Pop (Lambchop, Gibby Haynes), Cloud Nothings, Wasia Project. 5Rhythms 27 Nov cancelled per Momence. Blocked: Ticketmaster, missioncityswing.com."
-  },
-  {
-    "ran_at": "2026-11-13T07:15:00-08:00",
-    "added": 21,
-    "considered": 73,
-    "notes": "Part 1: suppressed weekday 4:30pm Mox tea time; pruned 10. Part 2: 21 adds - SF Sketchfest lineup out (7 shows 19-31 Jan, on sale Sun 15 Nov 10am, prices TBA); next week: SF Rationalist Dinner (18 Nov, SoMa), Lighthaven live-band karaoke (21 Nov), Astronomy on Tap, Singles Mingle at Zoe (21 Nov), bachata Fall Bash, SalsaCrazy, Noisebridge ESP32 class, Plough board games + set dancing, dumpling class, Neo-Futurists, indie-game playtest night; Man or Astro-man? (29 Dec), Michael Shannon plays R.E.M. (13 Feb). Sold out: 'Who's Watching the Agents?' (16 Nov). Sched event pages Cloudflare-blocked (used public iCal)."
-  },
-  {
-    "ran_at": "2026-11-12T06:45:00-08:00",
-    "added": 24,
-    "considered": 141,
-    "notes": "Part 1: curated Mox talk 'How Children Learn from People' (19 Nov); pruned 5. Part 2: 23 adds weighted to priority categories - dance x11 (5Rhythms, salsa x3, bachata x2, Cat's Corner, Woodchopper's Ball, contact improv, Mucha Salsa, Valentine's swing on the USS Hornet), singles x4 (Jigsaw 30-45 trivia, Merry Speed Dating 25-39, House of Shields mixer, Cityswoon 30-45), Authentic Movement intro, Berkeley circling (23 Feb), figure drawing x4, pasta class, City Guides walks x2. No rationalist events found for Dec-Feb; AI Horizons Forum (12-13 Dec) is application-only, flagged not added. Blocked: rickshawstop.com; missioncityswing.com rate-limited."
-  },
-  {
-    "ran_at": "2026-11-11T06:45:00-08:00",
-    "added": 18,
-    "considered": 168,
-    "notes": "Part 1: no new feed imports; pruned 10. Part 2: freshness check of 117 events (12-24 Nov): newly sold out - Geoffrey Hinton talk 19 Nov (Luma waitlist), Jane Austen Reader's Theatre 19 Nov, Bedazzling Night 21 Nov; Mahal mural party 13 Nov moved indoors to Sentro Filipino (rain); Clay & Play now $60; removed Manny's Chocolate Club 21 Nov (listing gone, cancelled). 18 adds for 2 Jan-14 Feb filling empty 6, 8, 10 Feb (gigs at Cafe du Nord, Independent, GAMH, Swedish American Hall, Castro; Gray Area; YBCA; Magic Theatre salon; Tet festival; First Thursday; NT Live; SalsaCrazy; Manny's trivia; jazz jam). Blocked: SFJAZZ, Rickshaw Stop, Freight & Salvage, Booksmith."
-  },
-  {
-    "ran_at": "2026-11-10T06:45:00-08:00",
-    "added": 24,
-    "considered": 97,
-    "notes": "Part 1: curated AI Safety SF import (Firebell AI-crisis dinner with David Krueger, Berkeley, 11 Nov); pruned 15. Part 2: 23 adds - near-term: NightLife 19 Nov, 5Rhythms Wild Release, Hotel Utah surf night, Sin Miedo figure drawing, bachata x3, Terror Tuesday x2, SFJAZZ x3, SpeedCalifornia 25-39, City Guides walks x3, Make-Out Room, Jalen Ngonda; Jan/Feb: sushi class, Long Now (Gruener), Castro Room CI, Monument figure drawing, About Last Night (fills Wed 3 / Fri 5 Feb). Renamed Big Brain 11 Nov and EA salon 18 Nov to match Luma. Sat 6 Feb still empty. Blocked: rickshawstop.com, booksmith.com; merrickjacob.com unreachable."
-  },
-  {
-    "ran_at": "2026-11-09T06:45:00-08:00",
-    "added": 27,
-    "considered": 108,
-    "notes": "Part 1: no new feed imports; pruned 11. Part 2: 27 adds for the thin 13 Dec-24 Jan stretch (Wed 13 Jan no longer empty): Christmas Day City Guides walk + salsa night, BATS 'Noir New Year's', New Year's Day walk/storytelling/bachata, Alamo holiday classics, NT Live x3 at the Vogue, figure drawing x2, contact improv x2, Irish sessions x2, gigs at BOTH, Chapel, 4 Star, RENT preview. Fixes: ODC contact improv 29 Nov moved to 1:15-3pm; Anna von Hausswolff (9 Jan) sold out. Re-verified that Commonwealth Club 'Out of the Darkness' (14 Dec) is cancelled and kept it off. Blocked: rickshawstop.com, sfjazz.org, sfiaf.org (MLK Day Castro concert unverified), seetickets, booksmith; sffirstthursday.com TLS error."
-  },
-  {
-    "ran_at": "2026-11-08T06:30:00-08:00",
-    "added": 26,
-    "considered": 119,
-    "notes": "Part 1: no new feed imports; pruned 12. Part 2: 26 adds targeting thin Thanksgiving week and Dec weekdays (contact improv x2, Cat's Corner, SalsaCrazy, Irish set dancing, Dance-Along Nutcracker, 3 Manny's events, 2 gigs, NT Live, Neo-Futurists, PlayGround, Endgames, City Guides walks, Thanksgiving volunteering, Purple Rain NYE, silent skate). Removed cancelled Commonwealth Club 'Out of the Darkness' (14 Dec). Winter Solstice (12 Dec) tickets now on Eventbrite, pay-what-you-can. Pedro the Lion sold out. Blocked: rickshawstop.com, Vogue ticketing, Grace Cathedral, cyberpunkcinema tumblr."
-  },
-  {
-    "ran_at": "2026-11-07T06:45:00-08:00",
-    "added": 24,
-    "considered": 161,
-    "notes": "Part 1: curated Geoffrey Hinton x-risk talk (19 Nov, Commonwealth Club; free on Luma, 53 spots left), suppressed 1 Mox tea-time, pruned 5. Part 2: 23 adds (4 gigs, 3 markets, 3 SFMOMA/YBCA film, 3 talks, woodcarving workshop, Cityswoon 29-49 speed dating, PlayGround holiday plays, MAPP, Dada salon, etc.). Freshness check of 8-21 Nov: sold out — Do I Want Kids (10 Nov), ChinaTalk book club (17 Nov), Commons Problem playtest (21 Nov), Pedro the Lion (23 Nov, per The List); Manny's chocolate club (21 Nov) listing withdrawn, flagged possibly cancelled. Blocked: TicketTailor, Ticketmaster, Booksmith, SFJAZZ, rickshawstop.com, thefreight.org."
-  },
-  {
-    "ran_at": "2026-11-06T08:30:00-08:00",
-    "added": 45,
-    "considered": 318,
-    "notes": "Part 1: pruned 5; curated AI swarms discussion 17 Nov (address on Luma); suppressed a Friday-daytime hackathon + AISF duplicate. MUSIC RE-POLL (21, to 31 Jan): Hotel Utah indie-pop 7 Nov + local roots 14 Nov; Alex Cameron 7 Nov; Foy Vance 8 Nov; Other Lives 13 Nov; rumba flamenca 13 Nov + Flamenco Libre matinee 22 Nov at The Lost Church; Rodrigo y Gabriela Castro 15 Nov; Kate Nash 15 Nov; Make-Out Room free jazz 17 Nov + songwriter round-robin 24 Nov; HUG (Devendra Banhart/Gyan Riley) Bimbo's 20 Nov; Elijah Fox 3 Dec; Zorn/Medeski/Lombardo matinee 6 Dec; Willi Carlisle 14 Dec; Deep Thicket Dwellers 17 Dec; Swirlies 9 Jan; Bebel Gilberto Tanto Tempo 25th 25 Jan. FEBRUARY 2027 OPENED (23): Cecile McLorin Salvant SFJAZZ 4 Feb; Fat Tuesday w/ Rebirth Brass Band 9 Feb; Salsa Rueda Festival 11-14 Feb; Richard Thompson Castro 13 Feb; Valentine's Day Lindy + bachata social; Noise Pop 2027 (18-28 Feb) picks: Jess Williamson, Cut Worms, Here We Go Magic, Caroline Rose; Fink 19 Feb; CHINESE NEW YEAR PARADE Sat 20 Feb 5:15pm from 2nd & Market (3 min from home); Deerhoof 24 Feb; Asaf Avidan 25 Feb; Timnit Gebru Commonwealth 25 Feb; Woodchopper's/milonga/salsa Feb dates. HELD: Chinese New Year Flower Market Fair 30-31 Jan (hours unpublished; re-add when posted). Bottom of the Hill owners leaving after 35 years (venue continues). Blocked: Rickshaw Stop + SFJAZZ calendar API (Cloudflare), ticketweb 506, tixr 403. SOLD OUT: Two Gallants Feb 9-11, Olafur Arnalds 11-12 Nov, Thao 8 Nov."
-  },
-  {
-    "ran_at": "2026-11-05T08:30:00-08:00",
-    "added": 23,
-    "considered": 165,
-    "notes": "Part 1: pruned 3; feeds 0 new. DANCE DEEP-DIVE (20 dance + 3 other): 5Rhythms City Waves Wild Release 6 + 13 Nov and Sweat Your Prayers 8 Nov; Hello! Bachata & Kizomba daytime social Verdi Club 8 Nov; Cat's Corner Wednesday swing (9pm lesson, live band, North Beach) 18 Nov + 2 Dec; Ashkenaz Balkan folk dance 11 Nov (East Bay exception); East Bay square dance w/ Evie Ladin 18 Dec (East Bay exception); dance-improv workshop PUSH (SoMa) 22 Nov; La Pista tango intro 2 Dec; SF Salsa Social Verdi Club 6 Dec + 3 Jan; Intro to Bachata & Salsa 11 Dec; SALSON live salsa/bachata holiday party 12 Dec; SalsaCrazy 21 Dec + 4 + 25 Jan; Bachata Tuesday 29 Dec; Bachata Lab Fridays 15 + 29 Jan. Gap-fill: Hayes Valley Comedy 22 Dec + 6 Jan; Critical Mass Christmas Day (Funcheap recurring listing only). JUDGE SKIPS: Dance Fridays Christmas night (auto-generated instance, may not run), Berkeley square dance 20 Nov + Ashkenaz tango 17 Dec (too many East Bay). sources.yaml +4 (City Waves 5Rhythms, Cat's Corner, Ashkenaz, Eventbrite Latin-dance organizer IDs). STILL EMPTY: Wed 13 Jan. NOT YET POSTED: MOVEMENT Dec/Jan, BACDS SF Dec 23/Jan contras, Cat's Corner after 2 Dec. No verifiable SF West Coast Swing social. Blocked: dancersgroup.org, sfsketchfest.com (HTTP/2), verdiclub.net API (resets today), lindylist.com."
-  },
-  {
-    "ran_at": "2026-11-04T08:30:00-08:00",
-    "added": 29,
-    "considered": 171,
-    "notes": "Part 1: pruned 7; feeds 0 new. Targeted weakest tags (outdoors/market/workshop/class/tech) + thin Dec/Jan days. Scout adds (23): Big Brain cyberattack-resilience talk 11 Nov; SFAA astronomy lecture Randall Museum 18 Nov; Swissnex AI Summit pre-Geneva roundtables w/ Irene Solaiman 19 Nov; 'Nerd Reich' talk w/ Gil Duran (Shaping SF) 2 Dec; Let's Glow SF projection festival opening 4 Dec; SF State Observatory rooftop night 4 Dec (clear skies only); CocuSocial dumplings 4 Dec + pasta 11 Dec; Ocean Beach clean-up 5 Dec; Sunset Holiday Mercantile 5 Dec; Black Holiday Market Ferry Building 12 Dec; Harvey Milk Center craft fair 13 Dec; LPL craft-along 11 Dec; Lands End group hike 20 Dec; Noisebridge Circuit Hacking 21 + 28 Dec + laser training 17 Jan; Board Walks 26 Dec; Presidio ranger walk 27 Dec; Spanish conversation meetup 8 Jan; SF City Guides walks 9/10/23 Jan (incl. 'Welcome to SF' for newcomers). SKIPPED (judge): SFPL Spanish-language candle workshop, SFPL senior-led improv taster. NEW ICS FEED: Big Brain Lectures - Bay Area (cal-oWJafai4qVBegex) — first import kept 6 SF talks (BCI 4 Nov, SF homelessness 5 Nov, psychedelics 9 Nov, 'Do I Want Kids?' 10 Nov, patent trolls 17 Nov, Shakespeare & sustainability 19 Nov), suppressed 4 Oakland/Berkeley/San Jose + 1 duplicate. sources.yaml +6 listings (BayAreaScience, Parks Conservancy, SFAA, Noisebridge, Shaping SF, Spanish meetup). Still thin: 22/25/29 Dec. Blocked: sfbike.org (Cloudflare). Head West market Dec date conflicting — recheck."
-  },
-  {
-    "ran_at": "2026-11-03T08:30:00-08:00",
-    "added": 28,
-    "considered": 150,
-    "notes": "Part 1: pruned 2; curated 3 Mox imports (sociodynamics reading group 7 Nov, Animals x AI 7 Nov — venue on RSVP, Moxgiving potluck 25 Nov 5:30pm kept as drop-in). FILM + ART VEIN (25): Ken Russell's The Devils 4K uncut at the Roxie 6 Nov; Floating Features film cruise on the Bay 6 Nov; Arab Film Festival El Sett encore 5 Nov + Elia Suleiman 11 Nov; Marjorie Keller + Jack Smith experimental programmes at The Lab; Little Forest + director Yim Soon-rye at SFMOMA 12 Nov; Holly Herndon/Mat Dryhurst/Hans Ulrich Obrist on art and AI at SFMOMA 15 Nov (standout); Butoh talk+performance SFMOMA 19 Nov; Exorcist 35mm Terror Tuesday 17 Nov; BAMPFA silent film w/ live jazz score 20 Nov (East Bay); IT on VHS w/ director 21 Nov + SF-shot noir Dark Passage w/ locations talk 22 Nov at the 4 Star; Cameron Winter concert film late show Castro 2 Dec; Balboa horror mystery marathon 19 Dec; MoAD Caribbean Cocktails talk 5 Nov + Dewey Crumpler doc 3 Dec; Minnesota Street Project First Saturday openings 7 Nov + di Rosa artist talk with shared meal 5 Dec; Root Division New Works opening 14 Nov; live multi-city VR theatre at Gray Area 10 Nov; Life on the Water reunion Fort Mason 12 Nov; Tenderloin First Thursday art walk 3 Dec; Mud Frontier YBCA 9 Dec. sources.yaml +11 film/art sources. BLOCKED: famsf.org (de Young/Legion) Cloudflare — Friday Nights unverified (scout's stealth-bypass attempt was refused by the permission check; not retried). Contemporary Jewish Museum temporarily closed. SOLD OUT: William Kentridge SFMOMA 8 Nov, Cameron Winter early shows, Circle Jerks x Repo Man 6 Dec, several Alamo Almodovar nights."
-  },
-  {
-    "ran_at": "2026-11-02T08:30:00-08:00",
-    "added": 25,
-    "considered": 195,
-    "notes": "Part 1: pruned 4; curated Knights of Molino punk release party (Mabuhay Gardens, 6 Nov) from the AISF feed; suppressed an AI Horizons Forum application deadline. WINTER SOLSTICE ANNOUNCED: LessWrong Bay Area Winter Solstice Sat 12 Dec 7pm at Freight & Salvage, Berkeley (no ticket link/price yet — watch). THEATRE VEIN OPENED (16): A.C.T. John Proctor Is the Villain preview 17 Nov + BD in the YUniverse (Strand) 28 Jan; NCTC A Case for the Existence of God 4 Nov; Magic Theatre A Rashomon preview 20 Nov (at AAACC, 762 Fulton); SF Playhouse Peter Pan Goes Wrong 10 Nov + free reading 9 Nov; Z Space Salt & Spirit opera 19 Nov + free Gullah stick-pounding workshop 18 Nov; The Marsh x2 (13 + 15 Nov); BATS Theatresports 14 Nov + Improvised Dickens Musical 12 Dec; Endgames improvised Shakespeare 5 Nov + improv dating workshop 15 Nov; Killing My Lobster 5 Dec; Shotgun Players Death of Meyerhold PWYC preview 3 Dec (East Bay). Late Nov: Hamilton Leithauser + Rostam at the Castro 18 Nov, John Carroll Kirby 18 Nov, Poi Dog Pondering 21 Nov, Alice Coltrane tribute w/ Sita Coltrane GAMH 22 Nov, Rae Armantrout City Lights 19 Nov, Fog of Love game night 16 Nov, Secondhand Saturday flea 21 Nov. SKIPPED: Alcatraz Thanksgiving sunrise gathering (Funcheap/third-party only, ferry page empty, likely sold out). sources.yaml +11 theatre/improv sources. SF Sketchfest lineup still due 13 Nov. Custom Made on hiatus; Golden Thread season over; EXIT fringe moved to Arcata; Club Fugazi box office blocks fetches."
-  },
-  {
-    "ran_at": "2026-11-01T08:30:00-08:00",
-    "added": 23,
-    "considered": 88,
-    "notes": "Clocks went back today (PST, -08:00). Part 1 pruned 7; feeds 0 new. FRESHNESS CHECK of all 63 events 2-15 Nov: SOLD OUT flagged — Booked readers' dating night 3 Nov, climate collage soiree 6 Nov, Moth GrandSLAM 13 Nov. MOVED: EA SF Discussion Salon 4 Nov -> 18 Nov (updated in place). Mox talent show moved 29 Oct -> 12 Nov (re-added under its feed id ics-e47b9bf006cd; AISF copies of both moved events pre-suppressed). Sketchboard Square page rendered no class list (4 + 9 Nov unconfirmed, left as is). NEW (23): Entangled Intelligences (Long Now: Eagleman/Lanier/Levin) 10 Nov — back IN STOCK after waitlist; Humanist Review of AI (Mustafa Suleyman, Sarah Guo) Commonwealth 18 Nov; Philosophy Talk Live on Kafka 17 Nov; Curiosity Guild six-talks night 3 Nov; Dia de los Muertos procession 2 Nov (Funcheap-only verification); Downtown First Thursdays w/ Big Freedia 5 Nov (2 min from home; listed from 8pm set, party 5-10pm); Loquat reunion + IAN SWEET 6 Nov; Greg Freeman 5 Nov; Silverada 17 Nov; Taylor Bickett Hotel Utah 3 Nov; KQED Object Stories 12 Nov; Presidio Dia de los Muertos/Diwali 7 Nov; Arion Press Alice talk 7 Nov; Jane Austen reader's theatre 19 Nov; Touki Bouki YBCA 21 Nov; Manny's election debrief 4 Nov + chocolate club 21 Nov; SF Civic Music free concert 15 Nov; Lindy 15 Nov; psychedelic film night 18 Nov; Marie Darrieussecq City Lights 18 Nov. SOLD OUT (not proposed): Connection Lab 7 Nov, LPL perfume + craft nights. CANCELLED: Prayers GAMH 16 Nov (not on calendar). Blocked: Rickshaw Stop (Cloudflare again), Cartoonist Conspiracy, Cyberpunk Cinema, Midnight Mystery Ride."
-  },
-  {
-    "ran_at": "2026-10-31T08:30:00-07:00",
-    "added": 23,
-    "considered": 118,
-    "notes": "Part 1: pruned 5, suppressed Frame 2.0 Media Showcase (Berkeley, Thu 4pm; both feed copies). Under-served interests: circling drop-ins 15 Dec + 19 Jan (Berkeley — still no in-person circling/AR in SF), Board Walks deep-conversation walk 2 Jan, Castro Room CI 4 Jan (pattern-dated; confirm), Relish speed dating 29-42 14 Nov, Wine Lovers speed date 24-35 5 Nov, singles food tour 7 Nov, CocuSocial sushi 17 Dec $65, Clay & Play 24 Nov $50, Sketchboard figure drawing at Sin Miedo 9 Nov $25. January gap-fill: all empty days filled except Wed 13 Jan (City Guides Castro walk, Lindy 3+31 Jan, Berkeley contra 6+20 Jan, SalsaCrazy 11 Jan, Bowie Bash night 2 + CSEJ festival concert 16 Jan, Tara Clerkin Trio 18 Jan (MLK Day), milongas 21+28 Jan, Plough session 24 Jan). Also Daniel Kahn + Jake Shulman-Ment at the JCC 5 Nov. FLAGGED: La Bola Negra 23 Nov now SOLD OUT. sources.yaml +6 (Circling Institute, Love Potion Library, CocuSocial, Sketchboard, Board Walks, SalsaCrazy). GAPS: no Alexander Technique group intro (Body Project has no winter dates yet); no SF AR games night; pottery tasters all over $80. Rickshaw Stop loaded headless today (AJAX pager page 5). WATCH: SF Sketchfest lineup 13 Nov; Winter Solstice unannounced."
-  },
-  {
-    "ran_at": "2026-10-30T08:30:00-07:00",
-    "added": 40,
-    "considered": 118,
-    "notes": "Feeds 0 new; part 1 pruned 2. Spares re-verified and added: WHY? 8 Dec, Mother Hips 19 Dec, City Lights talks 8/14/17 Dec, Carols by Candlelight 12 Dec, Grace Cathedral matinee 19 Dec, Gospel Christmas Eve late show, Hayes Valley Comedy Night 23 + 30 Dec + 1 Jan, Quantum Threat talk 15 Dec. Thanksgiving week: La Bola Negra at the Castro 23 Nov, SF History Night 24 Nov (Funcheap-only verification — org has no site), Moonalice liquid-light show 25 Nov, MOVEMENT 22 Nov. Late Dec: Chuck Prophet Chapel 26 Dec (now verified), Jerry's Middle Finger 27 Dec, Ray and Paul 23 Dec, Christmas Eve milonga. JANUARY 2027 OPENED (21 events): Woodchopper's Ball Tuesdays, 2001 in 70mm at the Castro 8 Jan, Anna von Hausswolff 9 Jan, Nora Brown 10 Jan, LSD and the Search for God 14 Jan, Bowie Bash 15 Jan, Mucha Salsa+ 17 Jan, Eliane Elias Jobim centennial SFJAZZ 22 Jan, Brothers Comatose 23 Jan, Ty Segall 29 Jan, Stamptown at SF Sketchfest 30 Jan. WATCH: SF Sketchfest 2027 (14-31 Jan) initial lineup drops 13 Nov; Ocean Beach NYD polar plunge unlisted; LessWrong Winter Solstice still unannounced; MOVEMENT has no Dec/Jan dates yet; Plough and Stars still shows October only. SOLD OUT: Book of Love 15-16 Jan, Bad Suns 26 Jan, Hey Arnold! live 24 Nov. Rickshaw Stop Jan shows unverifiable (Cloudflare)."
-  },
-  {
-    "ran_at": "2026-10-29T08:30:00-07:00",
-    "added": 49,
-    "considered": 185,
-    "notes": "GAP-FILL SWEEP: density audit found 36 thin days (Thanksgiving week + almost all of December); after this sweep there are ZERO empty days through 31 Dec. Part 1 suppressed 3 Friday-daytime Mox imports. Highlights: John Waters Christmas GAMH 30 Nov (~$78, will sell out); Lost Landscapes 2nd night 2 Dec (1 Dec entry flagged SOLD OUT); Marlon James City Arts 10 Dec; Squirrel Nut Zippers Christmas at Bimbo's 6 Dec; JD McPherson 13 Dec; Pokey LaFarge 16 Dec; Lucius at the Castro 11 Dec; Grace Cathedral concerts 18/21/23 Dec; Chanticleer 20 Dec; Kitka wintersongs 20 Dec; Celtic Christmas 18 Dec; Oakland Interfaith Gospel Choir Christmas Eve at GAMH; Kung Pao Kosher Comedy Christmas Day; Exploratorium After Dark Solstice 17 Dec; Kolo Balkan folk-dance festival 28 Nov; Dickens Christmas Fair (Cow Palace, Daly City); Woodchopper's Ball every Tuesday in Dec; BACDS SF English 12 Dec; NYE: Lemon Twigs at the Chapel ($55) + BACDS NYE Contra Ball (Palo Alto — Peninsula exception, ceilidh-like NYE). EXCEPTIONS (flagged): Thanksgiving-morning Ocean Dance 10:30 (public holiday, weekday-daytime rule waived); Milonga on Thanksgiving night may not run; Berkeley contra 30 Dec (East Bay, only option that day). STILL UNANNOUNCED: LessWrong Bay Area Winter Solstice 2026 (2025 edition was 6 Dec at Freight & Salvage — likely Freight again; Cloudflare blocks it). No Dec MOVEMENT/NightLife/Sing-It-Yourself Messiah dates yet. SOLD OUT: Julio Torres Castro 30 Nov, Marc Maron 5 Dec, Two Gallants 18 Dec, Swingin' Utters 23 Dec, Feeble Little Horse 10 Dec. UNVERIFIED: Chuck Prophet Chapel 26 Dec, Phoebe Judge Bimbo's 14 Dec, Purple NYE at the Vogue. Spares: Sunset Night Market 11 Dec (5pm), WHY? 8 Dec, Mother Hips 18-19 Dec, Hayes Valley Comedy Night nightly to 7 Jan."
-  }
+ {
+  "ran_at": "2026-12-19T16:45:00-08:00",
+  "added": 18,
+  "considered": 130,
+  "notes": "Part 1: curated 2 AI Safety SF imports at Mox (Short Timelines Impact Night 22 Dec; Project-a-thon 5 Jan, waitlist); suppressed 2 (SFPL AI workshop Mon 12:30pm; PhD-only academics meetup, closed invite + hidden location). Part 2: freshness check of 66 events 20-30 Dec - removed Winter Solstice Ocean Dance (20 Dec, Eventbrite listing gone, organiser has no live events); Maum Market Luma page gone, URL switched to Ferry Building listing; now sold out: Magic Patio (22 Dec), Man or Astro-man? (28 + 29 Dec); Dance Fridays 25 Dec online sales ended. 16 adds, mostly thin January days: near home - Le Jazz Hot at Scopo Divino + No Mercy Band at Boom Boom Room (30 Dec), Ibeyi and California Honeydrops at The Fillmore (27/28 Jan), Internet Archive public-domain film party (27 Jan) + Cory Doctorow talk (5 Feb); 5Rhythms x2 (27 Dec, 15 Jan); speed dating x2 (NYE 29-42, 6 Jan 23-39); Love Potion calligraphy, game night, journal social; neon typography tour; Jon Bryant at Cafe du Nord; Porchlight at GAMH. Read the near-home block, main music rooms, Eventbrite organiser feeds, Love Potion/City Waves feeds and 4 keyword searches; the remaining venues/listings were fetched but not mined this run (rotate next sweep). Unreachable: theploughandstars.com and catscornersf.com (proxy tunnel closed), verdiclub.net API (bot challenge), booksmith.com (Cloudflare); BACDS SF contra/English iCal feeds and Dandelion ICS returned no events; no dated SF contra found."
+ },
+ {
+  "ran_at": "2026-11-27T06:45:00-08:00",
+  "added": 16,
+  "considered": 186,
+  "notes": "Part 1: no new or moved feed events; pruned 7. Part 2: freshness check of 63 events 7-13 Dec - AISF RSI meetup (9 Dec) and feeble little horse (9 Dec) sold out; Short Story Symposium end time + address updated. 16 adds: free holiday swing dance at Salesforce Park (5 Dec), winter solstice ocean dance + bonfire (20 Dec), Cimafunk NYE at SFJAZZ, Commons contemplative circle, Paradox Lab philosophy salon at Manny's, Bogna Konior AI talk at Gray Area, SF CogSci reading group (Michael Levin), craft workshops x3 (stained glass, clay ornaments, book binding), Sam Burton, El Vez Mex-mas, Aerosols + Tarnation, Dirty Dozen Brass Band, Polar Bear Skate (1 Jan), Foodwise squash celebration. Blocked: gracecathedral.org (403)."
+ },
+ {
+  "ran_at": "2026-11-26T06:45:00-08:00",
+  "added": 15,
+  "considered": 79,
+  "notes": "Part 1: curated AI Safety SF 'Read & Discuss: Short Timelines' (16 Dec); suppressed Mox copy; pruned 5; recreated moved-event check (scratchpad was cleared), no moved events. Part 2: freshness check of 58 events 2-6 Dec - removed Commonwealth Club 'Mother Jones' (3 Dec, cancelled); now sold out: Big Brain skyline talk (2 Dec), Love Potion book swap (4 Dec), Salesforce Park wreath-making (6 Dec); Comedy at the Commons address now 550 Laguna. 14 adds for 2 Mar-11 Apr, filling empty 5 and 7-11 Apr: Commonwealth Club (Sutton/Fragale/Scott), Henry Rollins (City Arts), Commons Purpose Alignment Circle, Ruby Waters, Noah Gundersen, Saxsquatch, The Mary Wallopers (Irish folk), Gang of Youths, Babes in Canyon, SF Salsa Social, milonga, Bachata Lab, Infinite Wrench, Hello! Bachata. Unreachable: Ticketmaster, Punch Line (429), sfmuseo.org, Rickshaw Stop (Cloudflare)."
+ },
+ {
+  "ran_at": "2026-11-25T06:45:00-08:00",
+  "added": 19,
+  "considered": 152,
+  "notes": "Part 1: added Mox AI Horizons after-party (13 Dec) and holiday party (17 Dec); AISF RSI meetup moved again to 9 Dec, registration reopened; Moxgiving went private on Luma but kept; pruned 11. Part 2: freshness check of 48 events 26 Nov-1 Dec - pasta class now $55; Long Now Lost Landscapes shows 'Get Tickets' again (sold-out flags lifted). 17 adds: Imbue Friendsgiving for people away from home (Thanksgiving), SF ACX First Saturday meetup at Mox (5 Dec), MOVEMENT ecstatic dance 6 + 20 Dec, Commons Builders Night, Love Potion game night + Jane Austen reading, Hotel Utah bands, felt-ornament craft night, Persona jazz jam x2, Magic Patio, BATS Dickens Musical, Boxing Day English country dance (Berkeley), Guajiron Cuban jam, Italian Christmas market, Salesforce Park wreath-making. Blocked: SFJAZZ page (Cloudflare)."
+ },
+ {
+  "ran_at": "2026-11-24T06:45:00-08:00",
+  "added": 16,
+  "considered": 175,
+  "notes": "Part 1: curated 4 Mox imports (live band karaoke 28 Nov, SF Lean meetups 30 Nov + 8 Dec, sociodynamics reading group 5 Dec); AI Safety SF RSI meetup moved 24 Nov -> 8 Dec; suppressed 3 (two 5:30pm weekday, one parents-only); pruned 15. Part 2: freshness check of 77 events 25 Dec-10 Jan - removed Asian Art Museum mochi pounding (27 Dec, cancelled) and About Last Night (1 Jan, delisted); Anna von Hausswolff + Bebel Gilberto sold out; Lands End hike moved to 16 Jan; Board Walks URL fixed; Purple NYE ends 1:55am. 12 adds for thin days: blues revue (29 Dec), Novela free jazz x2 (new source), Josh Marcus 'The Time Lords' at City Lights, John Roseboro, Madeline Edwards, Dark Alleys bowling night, ALTERNA skate, Codefendants, L.A.B, Noise Pop Big SIS, Narrow Head. Blocked: Green Apple (Cloudflare), Tixr (captcha)."
+ },
+ {
+  "ran_at": "2026-11-23T06:45:00-08:00",
+  "added": 17,
+  "considered": 114,
+  "notes": "Part 1: Moxgiving (25 Nov) moved again, now 5-7pm; pruned 9. Part 2: freshness check of 64 events 2-8 Dec - no changes. 17 adds: SF Rationalist Dinner (25 Nov), Peter Singer + Rob Reich 'Ethics after AGI' at Gray Area (9 Dec), MOVEMENT ecstatic dance (13 + 27 Dec, first December dates), 5Rhythms special Noe Valley session (6 Dec), Commons Thought Experiment Lab and comedy night, carve-and-print card workshop, KPOP skate, Blondie's bluegrass, speed dating 21-32 (11 Dec), Hispanic Singles mixer (7 Jan), Erik Hoffman bon voyage contra (Albany, 10 Jan), free MLK Day concert at the Castro, Judge John Hodgman, Brian Palermo improv workshop, Wild Oyster volunteer day. Blocked: Ticketmaster, sfiaf.org, Sched pages (Cloudflare)."
+ },
+ {
+  "ran_at": "2026-11-22T06:45:00-08:00",
+  "added": 16,
+  "considered": 240,
+  "notes": "Part 1: suppressed 2 Mox cross-feed copies; pruned 16; no moved feed events. Part 2: freshness check of 67 events 23 Nov-1 Dec - removed Sketchboard Sin Miedo 23 Nov (dropped from schedule, Thanksgiving break); Noisebridge 23 Nov now 7:30pm; Love Seat now $5; Sad Bastard Club now $10 suggested; Sleepless Nights price + ticket link filled. 16 adds: ALTERNA skate (5 Jan), Robyn Hitchcock (11 Jan) and Peter Rowan (13 Jan) at City Lights, Commons Write Night (13 Jan) and Purpose Alignment Circle (4 Apr), Jonathan Richman, Katherine Li, Teenage Fanclub, Zephyr Teachout, Berkeley Circling (23 Mar), Dogpark, Camel Power Club, Perfect Daughter (SF Playhouse AI play), Delta Sleep, Butcher Brown, Long Now Wadhwa (13 Apr). Blocked: Rickshaw Stop, Green Apple, Booksmith (403), Ticketweb (506)."
+ },
+ {
+  "ran_at": "2026-11-21T06:45:00-08:00",
+  "added": 20,
+  "considered": 124,
+  "notes": "Part 1: curated 5 Big Brain December lectures (skyline stories, Do I Want Kids repeat, conversation science, psychedelics history, El Nino); suppressed San Jose one; pruned 16; no moved feed events. Part 2: freshness check of 69 events 14-24 Dec - Hochschild at Manny's moved to 8 Dec; Lands End hike moved to 26 Dec; Noisebridge 21/28 Dec now 7:30pm; Christopher Owens price up; filled 2 Independent prices. 15 adds Jan-Feb: SF Commons x5 (picnics x2, Reflection Jam, Somatic Breathwork, Purpose Alignment Circle), Irish set dancing at O'Reilly's, Chinatown neon walk, tea class, YBCA artist talk, improv dating workshop, Omnivore talk, Tantra Speed Date, Manny's liberalism talk, ERIA singles mixer, Slavic Festival. Grace Cathedral 403 (verified via City Box Office)."
+ },
+ {
+  "ran_at": "2026-11-20T06:45:00-08:00",
+  "added": 17,
+  "considered": 120,
+  "notes": "Part 1: no new or moved feed events; pruned 9. Part 2: freshness check of 75 events 4-13 Dec - removed 2 cancelled CocuSocial pasta classes (9 and 11 Dec); rest unchanged. 17 adds: The SF Commons x5 (Emergence 30 Nov, Bonding with Bots AI salon 13 Dec, Real Social Connections 18 Dec, Write Night 25 Nov, Short Story Symposium 9 Dec), Cat's Corner big band (16 Dec), Space 550 salsa, figure drawing, Friendsgiving skate, Thanksgiving Turkey Trot, Manny's Apollo talk, SFMOMA SECA opening, Hotel Utah songwriters, Harbour, Booksmith Silent Reading Party, Gray Area book club at Musee Mecanique, Maum Market. Dandelion ICS now empty."
+ },
+ {
+  "ran_at": "2026-11-19T06:45:00-08:00",
+  "added": 20,
+  "considered": 60,
+  "notes": "Part 1: suppressed 2 AI Safety SF imports (weekday 11am rally; career fair/founders summit); pruned 7; no moved feed events. Part 2: 20 adds for 10 Feb-28 Mar, filling empty 17 Mar and 22-28 Mar: gigs at The Chapel x3 (Milk Carton Kids, St Patrick's Thin Lizzy tribute, Tom Verlaine tribute), Kilowatt x2, GAMH, Rickshaw Stop, Cafe du Nord, 4 Star; Omnivore Books talks x2; UICC Irish concert; NT Live; Exploratorium Pi Day; City Arts & Lectures (Alison Roman); Pollinated salon; contact improv x2, SalsaCrazy, Woodchopper's. Blocked: chineseparade.com (bot check)."
+ },
+ {
+  "ran_at": "2026-11-18T06:45:00-08:00",
+  "added": 14,
+  "considered": 142,
+  "notes": "Part 1: no new feed imports; no moved feed events; pruned 12. Part 2: freshness check of 67 events 25 Nov-3 Dec - Make-Out Room 29 Nov lineup changed (updated); Cat's Corner 25 Nov now a Thanksgiving Eve party with dinner; 3 SFJAZZ pages unverifiable (Cloudflare). 14 adds targeting under-represented food/art/outdoors/workshops: Omnivore Books cookie talk, SCRAP cyanotype workshop, Parol Lantern Festival (YBCA), Castro Wine Walk, whisky tasting, Asian Art Museum mochi pounding + New Year bell-ringing, Lightscape, neon walking tour, notebook-making, Cartoonist Conspiracy jam, zine workshop, FOG Design+Art, tea + chocolate pairing. Tue 5 and Wed 13 Jan still thin."
+ },
+ {
+  "ran_at": "2026-11-17T06:45:00-08:00",
+  "added": 18,
+  "considered": 175,
+  "notes": "Part 1: Moxgiving (25 Nov) moved to 4:30pm; suppressed cross-feed duplicate of Mox child-development talk and a campaign debrief; pruned 11. Part 2: 18 adds - The SF Commons (new source): Emergence circling-style practice (23 Nov), Love Seat authentic-relating game (24 Nov), Thanksgiving Friendsgiving potluck; Dance Fridays salsa, 5Rhythms Sunday, Irish night at UICC, Yerba Buena tree lighting + free skating, pasta class, candle-making, Plough seisiun; March: SalsaCrazy, Bachata Lab, Mucha Salsa, Christian Kuria, Blondie's bluegrass, Jake Lambert, Helena Deland, Troilus and Cressida opening. No St Patrick's events posted yet."
+ },
+ {
+  "ran_at": "2026-11-16T06:45:00-08:00",
+  "added": 22,
+  "considered": 97,
+  "notes": "Part 1: curated Mox post-election AI-safety debate (19 Nov); suppressed 3pm weekday 'post-fair gathering'; pruned 8; moved-event check of 11 feed events: none moved. Part 2: freshness check of 87 events 17-24 Nov - removed cancelled 5Rhythms Wild Release (20 Nov); now sold out/closed: ChinaTalk (17), Casey's Craft Club (18), AI Summit 2027 (19, registration closed), Woodcarving (21), Recursive Self-Improvement (24) plus re-confirmed others. 21 adds for Jan-Mar: tango milonga, bluegrass, dumpling class, Seb Lowe, Sketchfest (Fake TED Talks late show, Improvised Shakespeare), jazz, Lizard Boy, Noise Pop, contact improv x2, Onoir, A.C.T. previews x2, Woodchopper's, Commonwealth Club (Caplan & Veneziale), Moontricks, Hello! Bachata, Happy Endings, Long Now (Konermann), Bess Atwell. Blocked: Ticketmaster (403)."
+ },
+ {
+  "ran_at": "2026-11-15T06:45:00-08:00",
+  "added": 27,
+  "considered": 129,
+  "notes": "Part 1: curated AI Safety SF recursive self-improvement night (24 Nov); pruned 8. Part 2: 25 adds - holiday season: Commonwealth Club holiday mixer, Box Shop Holidaze market, Union Square speed-friending + themed skates, Christmas Eve Lessons & Carols and Lavay Smith swing show, Christmas Day community potluck, roller disco x2, Chamber Orchestra free New Year concert, NYE fireworks; plus Blondie's bluegrass x2, speed dating 25-39, Thomas Lennon Sings The Smiths, BFF.fm karaoke, Orna Guralnik, Noise Pop show, Roar Shack recital, Valley, salsa social, improv x2 (fills 5-7 Mar). Re-curated Mox talent show, which moved again to 19 Nov. Blocked: Grace Cathedral 31 Dec page (Cloudflare), Ticketweb 506."
+ },
+ {
+  "ran_at": "2026-11-14T06:45:00-08:00",
+  "added": 21,
+  "considered": 96,
+  "notes": "Part 1: no new feed imports; pruned 9. Part 2: freshness check of 75 events (25 Nov-6 Dec): now sold out - A John Waters Christmas (30 Nov), Lost Landscapes 2nd night (2 Dec), SpeedCalifornia 28 Nov (men); SF State observatory link replaced; removed City Lights 'New Directions @ 90' (15 Dec, postponed to 21 Jan, no time yet). 21 adds: salsa x2, bachata, figure drawing, ceramics workshop, 3 speed-dating nights (25-45, 24-35), Love Potion Library x2, Critical Mass + Bike Party rides, Infinite Wrench, Hotel Utah covers night, Gauri B, Howard Zinn Book Fair; late Feb/Mar: Amory Lovins, Chip Bergh, Noise Pop (Lambchop, Gibby Haynes), Cloud Nothings, Wasia Project. 5Rhythms 27 Nov cancelled per Momence. Blocked: Ticketmaster, missioncityswing.com."
+ },
+ {
+  "ran_at": "2026-11-13T07:15:00-08:00",
+  "added": 21,
+  "considered": 73,
+  "notes": "Part 1: suppressed weekday 4:30pm Mox tea time; pruned 10. Part 2: 21 adds - SF Sketchfest lineup out (7 shows 19-31 Jan, on sale Sun 15 Nov 10am, prices TBA); next week: SF Rationalist Dinner (18 Nov, SoMa), Lighthaven live-band karaoke (21 Nov), Astronomy on Tap, Singles Mingle at Zoe (21 Nov), bachata Fall Bash, SalsaCrazy, Noisebridge ESP32 class, Plough board games + set dancing, dumpling class, Neo-Futurists, indie-game playtest night; Man or Astro-man? (29 Dec), Michael Shannon plays R.E.M. (13 Feb). Sold out: 'Who's Watching the Agents?' (16 Nov). Sched event pages Cloudflare-blocked (used public iCal)."
+ },
+ {
+  "ran_at": "2026-11-12T06:45:00-08:00",
+  "added": 24,
+  "considered": 141,
+  "notes": "Part 1: curated Mox talk 'How Children Learn from People' (19 Nov); pruned 5. Part 2: 23 adds weighted to priority categories - dance x11 (5Rhythms, salsa x3, bachata x2, Cat's Corner, Woodchopper's Ball, contact improv, Mucha Salsa, Valentine's swing on the USS Hornet), singles x4 (Jigsaw 30-45 trivia, Merry Speed Dating 25-39, House of Shields mixer, Cityswoon 30-45), Authentic Movement intro, Berkeley circling (23 Feb), figure drawing x4, pasta class, City Guides walks x2. No rationalist events found for Dec-Feb; AI Horizons Forum (12-13 Dec) is application-only, flagged not added. Blocked: rickshawstop.com; missioncityswing.com rate-limited."
+ },
+ {
+  "ran_at": "2026-11-11T06:45:00-08:00",
+  "added": 18,
+  "considered": 168,
+  "notes": "Part 1: no new feed imports; pruned 10. Part 2: freshness check of 117 events (12-24 Nov): newly sold out - Geoffrey Hinton talk 19 Nov (Luma waitlist), Jane Austen Reader's Theatre 19 Nov, Bedazzling Night 21 Nov; Mahal mural party 13 Nov moved indoors to Sentro Filipino (rain); Clay & Play now $60; removed Manny's Chocolate Club 21 Nov (listing gone, cancelled). 18 adds for 2 Jan-14 Feb filling empty 6, 8, 10 Feb (gigs at Cafe du Nord, Independent, GAMH, Swedish American Hall, Castro; Gray Area; YBCA; Magic Theatre salon; Tet festival; First Thursday; NT Live; SalsaCrazy; Manny's trivia; jazz jam). Blocked: SFJAZZ, Rickshaw Stop, Freight & Salvage, Booksmith."
+ },
+ {
+  "ran_at": "2026-11-10T06:45:00-08:00",
+  "added": 24,
+  "considered": 97,
+  "notes": "Part 1: curated AI Safety SF import (Firebell AI-crisis dinner with David Krueger, Berkeley, 11 Nov); pruned 15. Part 2: 23 adds - near-term: NightLife 19 Nov, 5Rhythms Wild Release, Hotel Utah surf night, Sin Miedo figure drawing, bachata x3, Terror Tuesday x2, SFJAZZ x3, SpeedCalifornia 25-39, City Guides walks x3, Make-Out Room, Jalen Ngonda; Jan/Feb: sushi class, Long Now (Gruener), Castro Room CI, Monument figure drawing, About Last Night (fills Wed 3 / Fri 5 Feb). Renamed Big Brain 11 Nov and EA salon 18 Nov to match Luma. Sat 6 Feb still empty. Blocked: rickshawstop.com, booksmith.com; merrickjacob.com unreachable."
+ },
+ {
+  "ran_at": "2026-11-09T06:45:00-08:00",
+  "added": 27,
+  "considered": 108,
+  "notes": "Part 1: no new feed imports; pruned 11. Part 2: 27 adds for the thin 13 Dec-24 Jan stretch (Wed 13 Jan no longer empty): Christmas Day City Guides walk + salsa night, BATS 'Noir New Year's', New Year's Day walk/storytelling/bachata, Alamo holiday classics, NT Live x3 at the Vogue, figure drawing x2, contact improv x2, Irish sessions x2, gigs at BOTH, Chapel, 4 Star, RENT preview. Fixes: ODC contact improv 29 Nov moved to 1:15-3pm; Anna von Hausswolff (9 Jan) sold out. Re-verified that Commonwealth Club 'Out of the Darkness' (14 Dec) is cancelled and kept it off. Blocked: rickshawstop.com, sfjazz.org, sfiaf.org (MLK Day Castro concert unverified), seetickets, booksmith; sffirstthursday.com TLS error."
+ },
+ {
+  "ran_at": "2026-11-08T06:30:00-08:00",
+  "added": 26,
+  "considered": 119,
+  "notes": "Part 1: no new feed imports; pruned 12. Part 2: 26 adds targeting thin Thanksgiving week and Dec weekdays (contact improv x2, Cat's Corner, SalsaCrazy, Irish set dancing, Dance-Along Nutcracker, 3 Manny's events, 2 gigs, NT Live, Neo-Futurists, PlayGround, Endgames, City Guides walks, Thanksgiving volunteering, Purple Rain NYE, silent skate). Removed cancelled Commonwealth Club 'Out of the Darkness' (14 Dec). Winter Solstice (12 Dec) tickets now on Eventbrite, pay-what-you-can. Pedro the Lion sold out. Blocked: rickshawstop.com, Vogue ticketing, Grace Cathedral, cyberpunkcinema tumblr."
+ },
+ {
+  "ran_at": "2026-11-07T06:45:00-08:00",
+  "added": 24,
+  "considered": 161,
+  "notes": "Part 1: curated Geoffrey Hinton x-risk talk (19 Nov, Commonwealth Club; free on Luma, 53 spots left), suppressed 1 Mox tea-time, pruned 5. Part 2: 23 adds (4 gigs, 3 markets, 3 SFMOMA/YBCA film, 3 talks, woodcarving workshop, Cityswoon 29-49 speed dating, PlayGround holiday plays, MAPP, Dada salon, etc.). Freshness check of 8-21 Nov: sold out — Do I Want Kids (10 Nov), ChinaTalk book club (17 Nov), Commons Problem playtest (21 Nov), Pedro the Lion (23 Nov, per The List); Manny's chocolate club (21 Nov) listing withdrawn, flagged possibly cancelled. Blocked: TicketTailor, Ticketmaster, Booksmith, SFJAZZ, rickshawstop.com, thefreight.org."
+ },
+ {
+  "ran_at": "2026-11-06T08:30:00-08:00",
+  "added": 45,
+  "considered": 318,
+  "notes": "Part 1: pruned 5; curated AI swarms discussion 17 Nov (address on Luma); suppressed a Friday-daytime hackathon + AISF duplicate. MUSIC RE-POLL (21, to 31 Jan): Hotel Utah indie-pop 7 Nov + local roots 14 Nov; Alex Cameron 7 Nov; Foy Vance 8 Nov; Other Lives 13 Nov; rumba flamenca 13 Nov + Flamenco Libre matinee 22 Nov at The Lost Church; Rodrigo y Gabriela Castro 15 Nov; Kate Nash 15 Nov; Make-Out Room free jazz 17 Nov + songwriter round-robin 24 Nov; HUG (Devendra Banhart/Gyan Riley) Bimbo's 20 Nov; Elijah Fox 3 Dec; Zorn/Medeski/Lombardo matinee 6 Dec; Willi Carlisle 14 Dec; Deep Thicket Dwellers 17 Dec; Swirlies 9 Jan; Bebel Gilberto Tanto Tempo 25th 25 Jan. FEBRUARY 2027 OPENED (23): Cecile McLorin Salvant SFJAZZ 4 Feb; Fat Tuesday w/ Rebirth Brass Band 9 Feb; Salsa Rueda Festival 11-14 Feb; Richard Thompson Castro 13 Feb; Valentine's Day Lindy + bachata social; Noise Pop 2027 (18-28 Feb) picks: Jess Williamson, Cut Worms, Here We Go Magic, Caroline Rose; Fink 19 Feb; CHINESE NEW YEAR PARADE Sat 20 Feb 5:15pm from 2nd & Market (3 min from home); Deerhoof 24 Feb; Asaf Avidan 25 Feb; Timnit Gebru Commonwealth 25 Feb; Woodchopper's/milonga/salsa Feb dates. HELD: Chinese New Year Flower Market Fair 30-31 Jan (hours unpublished; re-add when posted). Bottom of the Hill owners leaving after 35 years (venue continues). Blocked: Rickshaw Stop + SFJAZZ calendar API (Cloudflare), ticketweb 506, tixr 403. SOLD OUT: Two Gallants Feb 9-11, Olafur Arnalds 11-12 Nov, Thao 8 Nov."
+ },
+ {
+  "ran_at": "2026-11-05T08:30:00-08:00",
+  "added": 23,
+  "considered": 165,
+  "notes": "Part 1: pruned 3; feeds 0 new. DANCE DEEP-DIVE (20 dance + 3 other): 5Rhythms City Waves Wild Release 6 + 13 Nov and Sweat Your Prayers 8 Nov; Hello! Bachata & Kizomba daytime social Verdi Club 8 Nov; Cat's Corner Wednesday swing (9pm lesson, live band, North Beach) 18 Nov + 2 Dec; Ashkenaz Balkan folk dance 11 Nov (East Bay exception); East Bay square dance w/ Evie Ladin 18 Dec (East Bay exception); dance-improv workshop PUSH (SoMa) 22 Nov; La Pista tango intro 2 Dec; SF Salsa Social Verdi Club 6 Dec + 3 Jan; Intro to Bachata & Salsa 11 Dec; SALSON live salsa/bachata holiday party 12 Dec; SalsaCrazy 21 Dec + 4 + 25 Jan; Bachata Tuesday 29 Dec; Bachata Lab Fridays 15 + 29 Jan. Gap-fill: Hayes Valley Comedy 22 Dec + 6 Jan; Critical Mass Christmas Day (Funcheap recurring listing only). JUDGE SKIPS: Dance Fridays Christmas night (auto-generated instance, may not run), Berkeley square dance 20 Nov + Ashkenaz tango 17 Dec (too many East Bay). sources.yaml +4 (City Waves 5Rhythms, Cat's Corner, Ashkenaz, Eventbrite Latin-dance organizer IDs). STILL EMPTY: Wed 13 Jan. NOT YET POSTED: MOVEMENT Dec/Jan, BACDS SF Dec 23/Jan contras, Cat's Corner after 2 Dec. No verifiable SF West Coast Swing social. Blocked: dancersgroup.org, sfsketchfest.com (HTTP/2), verdiclub.net API (resets today), lindylist.com."
+ },
+ {
+  "ran_at": "2026-11-04T08:30:00-08:00",
+  "added": 29,
+  "considered": 171,
+  "notes": "Part 1: pruned 7; feeds 0 new. Targeted weakest tags (outdoors/market/workshop/class/tech) + thin Dec/Jan days. Scout adds (23): Big Brain cyberattack-resilience talk 11 Nov; SFAA astronomy lecture Randall Museum 18 Nov; Swissnex AI Summit pre-Geneva roundtables w/ Irene Solaiman 19 Nov; 'Nerd Reich' talk w/ Gil Duran (Shaping SF) 2 Dec; Let's Glow SF projection festival opening 4 Dec; SF State Observatory rooftop night 4 Dec (clear skies only); CocuSocial dumplings 4 Dec + pasta 11 Dec; Ocean Beach clean-up 5 Dec; Sunset Holiday Mercantile 5 Dec; Black Holiday Market Ferry Building 12 Dec; Harvey Milk Center craft fair 13 Dec; LPL craft-along 11 Dec; Lands End group hike 20 Dec; Noisebridge Circuit Hacking 21 + 28 Dec + laser training 17 Jan; Board Walks 26 Dec; Presidio ranger walk 27 Dec; Spanish conversation meetup 8 Jan; SF City Guides walks 9/10/23 Jan (incl. 'Welcome to SF' for newcomers). SKIPPED (judge): SFPL Spanish-language candle workshop, SFPL senior-led improv taster. NEW ICS FEED: Big Brain Lectures - Bay Area (cal-oWJafai4qVBegex) — first import kept 6 SF talks (BCI 4 Nov, SF homelessness 5 Nov, psychedelics 9 Nov, 'Do I Want Kids?' 10 Nov, patent trolls 17 Nov, Shakespeare & sustainability 19 Nov), suppressed 4 Oakland/Berkeley/San Jose + 1 duplicate. sources.yaml +6 listings (BayAreaScience, Parks Conservancy, SFAA, Noisebridge, Shaping SF, Spanish meetup). Still thin: 22/25/29 Dec. Blocked: sfbike.org (Cloudflare). Head West market Dec date conflicting — recheck."
+ },
+ {
+  "ran_at": "2026-11-03T08:30:00-08:00",
+  "added": 28,
+  "considered": 150,
+  "notes": "Part 1: pruned 2; curated 3 Mox imports (sociodynamics reading group 7 Nov, Animals x AI 7 Nov — venue on RSVP, Moxgiving potluck 25 Nov 5:30pm kept as drop-in). FILM + ART VEIN (25): Ken Russell's The Devils 4K uncut at the Roxie 6 Nov; Floating Features film cruise on the Bay 6 Nov; Arab Film Festival El Sett encore 5 Nov + Elia Suleiman 11 Nov; Marjorie Keller + Jack Smith experimental programmes at The Lab; Little Forest + director Yim Soon-rye at SFMOMA 12 Nov; Holly Herndon/Mat Dryhurst/Hans Ulrich Obrist on art and AI at SFMOMA 15 Nov (standout); Butoh talk+performance SFMOMA 19 Nov; Exorcist 35mm Terror Tuesday 17 Nov; BAMPFA silent film w/ live jazz score 20 Nov (East Bay); IT on VHS w/ director 21 Nov + SF-shot noir Dark Passage w/ locations talk 22 Nov at the 4 Star; Cameron Winter concert film late show Castro 2 Dec; Balboa horror mystery marathon 19 Dec; MoAD Caribbean Cocktails talk 5 Nov + Dewey Crumpler doc 3 Dec; Minnesota Street Project First Saturday openings 7 Nov + di Rosa artist talk with shared meal 5 Dec; Root Division New Works opening 14 Nov; live multi-city VR theatre at Gray Area 10 Nov; Life on the Water reunion Fort Mason 12 Nov; Tenderloin First Thursday art walk 3 Dec; Mud Frontier YBCA 9 Dec. sources.yaml +11 film/art sources. BLOCKED: famsf.org (de Young/Legion) Cloudflare — Friday Nights unverified (scout's stealth-bypass attempt was refused by the permission check; not retried). Contemporary Jewish Museum temporarily closed. SOLD OUT: William Kentridge SFMOMA 8 Nov, Cameron Winter early shows, Circle Jerks x Repo Man 6 Dec, several Alamo Almodovar nights."
+ },
+ {
+  "ran_at": "2026-11-02T08:30:00-08:00",
+  "added": 25,
+  "considered": 195,
+  "notes": "Part 1: pruned 4; curated Knights of Molino punk release party (Mabuhay Gardens, 6 Nov) from the AISF feed; suppressed an AI Horizons Forum application deadline. WINTER SOLSTICE ANNOUNCED: LessWrong Bay Area Winter Solstice Sat 12 Dec 7pm at Freight & Salvage, Berkeley (no ticket link/price yet — watch). THEATRE VEIN OPENED (16): A.C.T. John Proctor Is the Villain preview 17 Nov + BD in the YUniverse (Strand) 28 Jan; NCTC A Case for the Existence of God 4 Nov; Magic Theatre A Rashomon preview 20 Nov (at AAACC, 762 Fulton); SF Playhouse Peter Pan Goes Wrong 10 Nov + free reading 9 Nov; Z Space Salt & Spirit opera 19 Nov + free Gullah stick-pounding workshop 18 Nov; The Marsh x2 (13 + 15 Nov); BATS Theatresports 14 Nov + Improvised Dickens Musical 12 Dec; Endgames improvised Shakespeare 5 Nov + improv dating workshop 15 Nov; Killing My Lobster 5 Dec; Shotgun Players Death of Meyerhold PWYC preview 3 Dec (East Bay). Late Nov: Hamilton Leithauser + Rostam at the Castro 18 Nov, John Carroll Kirby 18 Nov, Poi Dog Pondering 21 Nov, Alice Coltrane tribute w/ Sita Coltrane GAMH 22 Nov, Rae Armantrout City Lights 19 Nov, Fog of Love game night 16 Nov, Secondhand Saturday flea 21 Nov. SKIPPED: Alcatraz Thanksgiving sunrise gathering (Funcheap/third-party only, ferry page empty, likely sold out). sources.yaml +11 theatre/improv sources. SF Sketchfest lineup still due 13 Nov. Custom Made on hiatus; Golden Thread season over; EXIT fringe moved to Arcata; Club Fugazi box office blocks fetches."
+ },
+ {
+  "ran_at": "2026-11-01T08:30:00-08:00",
+  "added": 23,
+  "considered": 88,
+  "notes": "Clocks went back today (PST, -08:00). Part 1 pruned 7; feeds 0 new. FRESHNESS CHECK of all 63 events 2-15 Nov: SOLD OUT flagged — Booked readers' dating night 3 Nov, climate collage soiree 6 Nov, Moth GrandSLAM 13 Nov. MOVED: EA SF Discussion Salon 4 Nov -> 18 Nov (updated in place). Mox talent show moved 29 Oct -> 12 Nov (re-added under its feed id ics-e47b9bf006cd; AISF copies of both moved events pre-suppressed). Sketchboard Square page rendered no class list (4 + 9 Nov unconfirmed, left as is). NEW (23): Entangled Intelligences (Long Now: Eagleman/Lanier/Levin) 10 Nov — back IN STOCK after waitlist; Humanist Review of AI (Mustafa Suleyman, Sarah Guo) Commonwealth 18 Nov; Philosophy Talk Live on Kafka 17 Nov; Curiosity Guild six-talks night 3 Nov; Dia de los Muertos procession 2 Nov (Funcheap-only verification); Downtown First Thursdays w/ Big Freedia 5 Nov (2 min from home; listed from 8pm set, party 5-10pm); Loquat reunion + IAN SWEET 6 Nov; Greg Freeman 5 Nov; Silverada 17 Nov; Taylor Bickett Hotel Utah 3 Nov; KQED Object Stories 12 Nov; Presidio Dia de los Muertos/Diwali 7 Nov; Arion Press Alice talk 7 Nov; Jane Austen reader's theatre 19 Nov; Touki Bouki YBCA 21 Nov; Manny's election debrief 4 Nov + chocolate club 21 Nov; SF Civic Music free concert 15 Nov; Lindy 15 Nov; psychedelic film night 18 Nov; Marie Darrieussecq City Lights 18 Nov. SOLD OUT (not proposed): Connection Lab 7 Nov, LPL perfume + craft nights. CANCELLED: Prayers GAMH 16 Nov (not on calendar). Blocked: Rickshaw Stop (Cloudflare again), Cartoonist Conspiracy, Cyberpunk Cinema, Midnight Mystery Ride."
+ },
+ {
+  "ran_at": "2026-10-31T08:30:00-07:00",
+  "added": 23,
+  "considered": 118,
+  "notes": "Part 1: pruned 5, suppressed Frame 2.0 Media Showcase (Berkeley, Thu 4pm; both feed copies). Under-served interests: circling drop-ins 15 Dec + 19 Jan (Berkeley — still no in-person circling/AR in SF), Board Walks deep-conversation walk 2 Jan, Castro Room CI 4 Jan (pattern-dated; confirm), Relish speed dating 29-42 14 Nov, Wine Lovers speed date 24-35 5 Nov, singles food tour 7 Nov, CocuSocial sushi 17 Dec $65, Clay & Play 24 Nov $50, Sketchboard figure drawing at Sin Miedo 9 Nov $25. January gap-fill: all empty days filled except Wed 13 Jan (City Guides Castro walk, Lindy 3+31 Jan, Berkeley contra 6+20 Jan, SalsaCrazy 11 Jan, Bowie Bash night 2 + CSEJ festival concert 16 Jan, Tara Clerkin Trio 18 Jan (MLK Day), milongas 21+28 Jan, Plough session 24 Jan). Also Daniel Kahn + Jake Shulman-Ment at the JCC 5 Nov. FLAGGED: La Bola Negra 23 Nov now SOLD OUT. sources.yaml +6 (Circling Institute, Love Potion Library, CocuSocial, Sketchboard, Board Walks, SalsaCrazy). GAPS: no Alexander Technique group intro (Body Project has no winter dates yet); no SF AR games night; pottery tasters all over $80. Rickshaw Stop loaded headless today (AJAX pager page 5). WATCH: SF Sketchfest lineup 13 Nov; Winter Solstice unannounced."
+ },
+ {
+  "ran_at": "2026-10-30T08:30:00-07:00",
+  "added": 40,
+  "considered": 118,
+  "notes": "Feeds 0 new; part 1 pruned 2. Spares re-verified and added: WHY? 8 Dec, Mother Hips 19 Dec, City Lights talks 8/14/17 Dec, Carols by Candlelight 12 Dec, Grace Cathedral matinee 19 Dec, Gospel Christmas Eve late show, Hayes Valley Comedy Night 23 + 30 Dec + 1 Jan, Quantum Threat talk 15 Dec. Thanksgiving week: La Bola Negra at the Castro 23 Nov, SF History Night 24 Nov (Funcheap-only verification — org has no site), Moonalice liquid-light show 25 Nov, MOVEMENT 22 Nov. Late Dec: Chuck Prophet Chapel 26 Dec (now verified), Jerry's Middle Finger 27 Dec, Ray and Paul 23 Dec, Christmas Eve milonga. JANUARY 2027 OPENED (21 events): Woodchopper's Ball Tuesdays, 2001 in 70mm at the Castro 8 Jan, Anna von Hausswolff 9 Jan, Nora Brown 10 Jan, LSD and the Search for God 14 Jan, Bowie Bash 15 Jan, Mucha Salsa+ 17 Jan, Eliane Elias Jobim centennial SFJAZZ 22 Jan, Brothers Comatose 23 Jan, Ty Segall 29 Jan, Stamptown at SF Sketchfest 30 Jan. WATCH: SF Sketchfest 2027 (14-31 Jan) initial lineup drops 13 Nov; Ocean Beach NYD polar plunge unlisted; LessWrong Winter Solstice still unannounced; MOVEMENT has no Dec/Jan dates yet; Plough and Stars still shows October only. SOLD OUT: Book of Love 15-16 Jan, Bad Suns 26 Jan, Hey Arnold! live 24 Nov. Rickshaw Stop Jan shows unverifiable (Cloudflare)."
+ }
 ]
