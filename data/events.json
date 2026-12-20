@@ -1681,6 +1681,25 @@
     "added": "2026-11-15"
   },
   {
+    "id": "lower-haight-social-club-new-year-s-day-party-at-the-peacock-40c00166",
+    "title": "Lower Haight Social Club: New Year's Day party at the Peacock Lounge",
+    "start": "2027-01-01T11:00:00-08:00",
+    "end": "2027-01-01T16:00:00-08:00",
+    "venue": "Peacock Lounge",
+    "address": "552 Haight St, San Francisco, CA 94117",
+    "url": "https://sf.funcheap.com/haight-social-club/",
+    "source": "aggregator:funcheap",
+    "tags": [
+      "community",
+      "music"
+    ],
+    "price": "Free",
+    "description": "A neighbourhood New Year's Day gathering with local DJs spinning soul records, a full bar, coffee and food. No cover, all ages and everyone welcome, so an easy place to meet Lower Haight locals.",
+    "neighbourhood": "Lower Haight",
+    "cycle_minutes": 8,
+    "added": "2026-12-20"
+  },
+  {
     "id": "sf-city-guides-free-walking-tour-making-waves-on-the-waterfr-ee90a50c",
     "title": "SF City Guides free walking tour: Making Waves on the Waterfront (New Year's Day)",
     "start": "2027-01-01T14:00:00-08:00",
@@ -2023,6 +2042,24 @@
     "cycle_minutes": 13
   },
   {
+    "id": "around-the-world-in-80-days-at-the-vogue-f845c3b1",
+    "title": "Around the World in 80 Days at the Vogue",
+    "start": "2027-01-05T19:30:00-08:00",
+    "end": "2027-01-05T22:50:00-08:00",
+    "venue": "Vogue Theatre",
+    "address": "3290 Sacramento St, San Francisco, CA 94115",
+    "url": "https://www.voguemovies.com/calendar-of-events/around-the-world-in-80-days-january-5",
+    "source": "venue:cinemasf-vogue",
+    "tags": [
+      "film"
+    ],
+    "price": null,
+    "description": "The big-screen Jules Verne adventure epic at the single-screen neighbourhood cinema on Sacramento Street, eight minutes from home. Also screens Mon 4 Jan.",
+    "neighbourhood": "Presidio Heights",
+    "cycle_minutes": 8,
+    "added": "2026-12-20"
+  },
+  {
     "id": "alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-8a125a04",
     "title": "ALTERNA: new wave and goth skate night at the Church of 8 Wheels",
     "start": "2027-01-05T20:00:00-08:00",
@@ -2190,6 +2227,25 @@
     "added": "2026-11-21"
   },
   {
+    "id": "after-dark-glow-out-final-night-of-glow-at-the-exploratorium-252d08f7",
+    "title": "After Dark: Glow Out (final night of Glow) at the Exploratorium",
+    "start": "2027-01-07T18:00:00-08:00",
+    "end": "2027-01-07T22:00:00-08:00",
+    "venue": "Exploratorium",
+    "address": "Pier 15, The Embarcadero, San Francisco, CA 94111",
+    "url": "https://www.exploratorium.edu/visit/calendar/after-dark",
+    "source": "venue:exploratorium",
+    "tags": [
+      "talk",
+      "art"
+    ],
+    "price": null,
+    "description": "The adults-only Thursday night at the Exploratorium closes out its winter Glow season with lasers, luminous creatures and light art alongside the 650 hands-on exhibits. 18+.",
+    "neighbourhood": "Embarcadero",
+    "cycle_minutes": 22,
+    "added": "2026-12-20"
+  },
+  {
     "id": "hispanic-singles-those-who-love-them-singles-mixer-at-rick-r-4c72b110",
     "title": "Hispanic Singles & Those Who Love Them: singles mixer at Rick & Roxy's",
     "start": "2027-01-07T19:00:00-08:00",
@@ -2282,6 +2338,25 @@
     "added": "2026-11-10"
   },
   {
+    "id": "free-film-fridays-when-harry-met-sally-at-manny-s-345f581d",
+    "title": "Free Film Fridays: When Harry Met Sally at Manny's",
+    "start": "2027-01-08T18:00:00-08:00",
+    "end": "2027-01-08T20:00:00-08:00",
+    "venue": "Manny's",
+    "address": "3092 16th St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/free-film-fridays-when-harry-met-sally-tickets-2006856526895",
+    "source": "venue:mannys",
+    "tags": [
+      "film",
+      "community"
+    ],
+    "price": "Free (optional $10.30 supporter ticket)",
+    "description": "New-Year-themed screening of When Harry Met Sally at the Mission's civic cafe and community space. A relaxed, sociable Friday option.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-20"
+  },
+  {
     "title": "2001: A Space Odyssey in 70mm",
     "start": "2027-01-08T20:00:00-08:00",
     "end": null,
@@ -2336,6 +2411,25 @@
     "cycle_minutes": 21,
     "added": "2026-11-04",
     "id": "sf-city-guides-free-walking-tour-welcome-to-san-francisco-fo-4a4cd4a7"
+  },
+  {
+    "id": "manny-s-monthly-hiking-club-glen-park-7c681aeb",
+    "title": "Manny's Monthly Hiking Club (Glen Park)",
+    "start": "2027-01-09T10:00:00-08:00",
+    "end": "2027-01-09T12:30:00-08:00",
+    "venue": "Glen Park (meeting point)",
+    "address": "2901 Diamond St, San Francisco, CA 94131",
+    "url": "https://www.eventbrite.com/e/monthly-hiking-club-tickets-2005651085387",
+    "source": "venue:mannys",
+    "tags": [
+      "outdoors",
+      "community"
+    ],
+    "price": "From $37.08",
+    "description": "Manny's guided monthly group hike, this time setting off from Glen Park. A good way to meet people while seeing a new corner of the city; BART to Glen Park is the easy way there.",
+    "neighbourhood": "Glen Park",
+    "cycle_minutes": 30,
+    "added": "2026-12-20"
   },
   {
     "id": "chinatown-sf-neon-walking-tour-e52ec6ce",
@@ -2657,6 +2751,24 @@
     "neighbourhood": "North Beach",
     "cycle_minutes": 18,
     "added": "2026-11-24"
+  },
+  {
+    "id": "revenge-of-the-creature-in-3d-at-the-vogue-61c6ed09",
+    "title": "Revenge of the Creature in 3D at the Vogue",
+    "start": "2027-01-12T19:30:00-08:00",
+    "end": "2027-01-12T21:15:00-08:00",
+    "venue": "Vogue Theatre",
+    "address": "3290 Sacramento St, San Francisco, CA 94115",
+    "url": "https://www.voguemovies.com/calendar-of-events/revenge-of-the-creature-january-12",
+    "source": "venue:cinemasf-vogue",
+    "tags": [
+      "film"
+    ],
+    "price": null,
+    "description": "The 1955 Creature from the Black Lagoon sequel shown in digital 3D at the neighbourhood single-screen cinema, eight minutes from home.",
+    "neighbourhood": "Presidio Heights",
+    "cycle_minutes": 8,
+    "added": "2026-12-20"
   },
   {
     "title": "Woodchopper's Ball: live-band swing night",
@@ -3245,6 +3357,25 @@
     "id": "tara-clerkin-trio-334069e5"
   },
   {
+    "id": "mythbusters-adam-savage-on-finding-joy-in-making-things-fc23390a",
+    "title": "MythBusters' Adam Savage on Finding Joy in Making Things",
+    "start": "2027-01-19T18:00:00-08:00",
+    "end": null,
+    "venue": "Commonwealth Club World Affairs, Taube Family Auditorium",
+    "address": "110 The Embarcadero, San Francisco, CA 94105",
+    "url": "https://www.commonwealthclub.org/events/2027-01-19/mythbusters-adam-savage-finding-joy-making-things",
+    "source": "venue:commonwealth-club",
+    "tags": [
+      "talk",
+      "tech"
+    ],
+    "price": "$30 (plus 10% fee for non-members)",
+    "description": "The former MythBusters co-host and master maker talks about craft, curiosity and why making things matters. In person on the Embarcadero.",
+    "neighbourhood": "Embarcadero",
+    "cycle_minutes": 22,
+    "added": "2026-12-20"
+  },
+  {
     "title": "Drop-In Circling Workshop (Berkeley)",
     "start": "2027-01-19T19:00:00-08:00",
     "end": "2027-01-19T22:00:00-08:00",
@@ -3280,6 +3411,25 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 15,
     "added": "2026-11-13"
+  },
+  {
+    "id": "battle-of-the-magicians-sf-sketchfest-6cd0e127",
+    "title": "Battle of the Magicians (SF Sketchfest)",
+    "start": "2027-01-19T19:30:00-08:00",
+    "end": "2027-01-19T21:00:00-08:00",
+    "venue": "Cobb's Comedy Club",
+    "address": "915 Columbus Ave, San Francisco, CA 94133",
+    "url": "http://sfsketchfest2027.sched.com/event/be75333058322506283ab67529965650",
+    "source": "festival:sf-sketchfest",
+    "tags": [
+      "comedy",
+      "theatre"
+    ],
+    "price": null,
+    "description": "Seven Bay Area magicians compete in a comedy magic showdown hosted by Robert Strong, part of SF Sketchfest. A second edition runs on 26 Jan.",
+    "neighbourhood": "North Beach",
+    "cycle_minutes": 18,
+    "added": "2026-12-20"
   },
   {
     "title": "True Widow",
@@ -3860,6 +4010,25 @@
     "added": "2026-11-13"
   },
   {
+    "id": "30-years-of-killing-my-lobster-a-sketch-rospective-sf-sketch-c648b4dd",
+    "title": "30 Years of Killing My Lobster: A Sketch-Rospective (SF Sketchfest)",
+    "start": "2027-01-26T19:30:00-08:00",
+    "end": null,
+    "venue": "Barbary Stage",
+    "address": "215 Jackson St, San Francisco, CA 94111",
+    "url": "http://sfsketchfest2027.sched.com/event/c34fb336fd899b55ca5eb188d8d24310",
+    "source": "festival:sf-sketchfest",
+    "tags": [
+      "comedy",
+      "theatre"
+    ],
+    "price": null,
+    "description": "San Francisco's home-grown sketch company marks 30 years with a retrospective show at SF Sketchfest.",
+    "neighbourhood": "Financial District",
+    "cycle_minutes": 17,
+    "added": "2026-12-20"
+  },
+  {
     "title": "Woodchopper's Ball: live-band swing night",
     "start": "2027-01-26T21:00:00-08:00",
     "end": "2027-01-26T23:30:00-08:00",
@@ -4008,6 +4177,25 @@
     "description": "Canadian indie-folk singer-songwriter Jon Bryant plays the small basement room at Café du Nord. Doors 7pm, show 8pm; 21+.",
     "neighbourhood": "Upper Market",
     "cycle_minutes": 13,
+    "added": "2026-12-20"
+  },
+  {
+    "id": "dictator-for-a-day-special-screening-at-manny-s-b1f6e980",
+    "title": "Dictator for a Day: special screening at Manny's",
+    "start": "2027-01-28T18:00:00-08:00",
+    "end": "2027-01-28T20:30:00-08:00",
+    "venue": "Manny's",
+    "address": "3092 16th St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/dictator-for-a-day-a-special-screening-tickets-2005807321694",
+    "source": "venue:mannys",
+    "tags": [
+      "film",
+      "comedy"
+    ],
+    "price": "$12.36-$15.45",
+    "description": "Screening of a musical comedy film satirising Trump's hold on American democracy, at the Mission's civic cafe and community space.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
     "added": "2026-12-20"
   },
   {
@@ -4273,6 +4461,25 @@
     "cycle_minutes": 19,
     "added": "2026-10-31",
     "id": "lindy-in-the-park-free-swing-dancing-beginner-lesson-1e26935e"
+  },
+  {
+    "id": "kevin-mcdonald-from-improv-to-sketch-workshop-sf-sketchfest-71cc23db",
+    "title": "Kevin McDonald: From Improv to Sketch workshop (SF Sketchfest)",
+    "start": "2027-01-31T12:00:00-08:00",
+    "end": null,
+    "venue": "BATS Bayfront Theatre Annex, Fort Mason",
+    "address": "2 Marina Blvd, Bldg B, San Francisco, CA 94123",
+    "url": "http://sfsketchfest2027.sched.com/event/996022690ef3ce4b0e553d5f5bb21b47",
+    "source": "festival:sf-sketchfest",
+    "tags": [
+      "workshop",
+      "comedy"
+    ],
+    "price": null,
+    "description": "Small hands-on class with Kevin McDonald of The Kids in the Hall, turning improvised scenes into written sketches. Check the Sketchfest listing for price and session length.",
+    "neighbourhood": "Fort Mason",
+    "cycle_minutes": 17,
+    "added": "2026-12-20"
   },
   {
     "id": "porchlight-storytelling-sketchfest-edition-3b0e5c44",

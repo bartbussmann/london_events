@@ -1361,6 +1361,21 @@ LOCATION:Embarcadero (south of the Ferry Building)\, Embarcadero\, San Fra
  ncisco\, CA
 END:VEVENT
 BEGIN:VEVENT
+UID:lower-haight-social-club-new-year-s-day-party-at-the-peacock-40c00166@
+ sf-events
+DTSTAMP:20270101T190000Z
+DTSTART:20270101T190000Z
+DTEND:20270102T000000Z
+SUMMARY:Lower Haight Social Club: New Year's Day party at the Peacock Loun
+ ge
+DESCRIPTION:A neighbourhood New Year's Day gathering with local DJs spinni
+ ng soul records\, a full bar\, coffee and food. No cover\, all ages and e
+ veryone welcome\, so an easy place to meet Lower Haight locals.\nPrice: F
+ ree\nhttps://sf.funcheap.com/haight-social-club/
+URL:https://sf.funcheap.com/haight-social-club/
+LOCATION:Peacock Lounge\, 552 Haight St\, San Francisco\, CA 94117
+END:VEVENT
+BEGIN:VEVENT
 UID:sf-city-guides-free-walking-tour-making-waves-on-the-waterfr-ee90a50c@
  sf-events
 DTSTAMP:20270101T220000Z
@@ -1628,6 +1643,20 @@ URL:https://luma.com/aisafety-iq97
 LOCATION:Mox\, 1680 Mission St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
+UID:around-the-world-in-80-days-at-the-vogue-f845c3b1@sf-events
+DTSTAMP:20270106T033000Z
+DTSTART:20270106T033000Z
+DTEND:20270106T065000Z
+SUMMARY:Around the World in 80 Days at the Vogue
+DESCRIPTION:The big-screen Jules Verne adventure epic at the single-screen
+  neighbourhood cinema on Sacramento Street\, eight minutes from home. Als
+ o screens Mon 4 Jan.\nhttps://www.voguemovies.com/calendar-of-events/arou
+ nd-the-world-in-80-days-january-5
+URL:https://www.voguemovies.com/calendar-of-events/around-the-world-in-80-
+ days-january-5
+LOCATION:Vogue Theatre\, 3290 Sacramento St\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-8a125a04@
  sf-events
 DTSTAMP:20270106T040000Z
@@ -1761,6 +1790,21 @@ URL:https://luma.com/the-wjcr
 LOCATION:The SF Commons\, 540 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
+UID:after-dark-glow-out-final-night-of-glow-at-the-exploratorium-252d08f7@
+ sf-events
+DTSTAMP:20270108T020000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T060000Z
+SUMMARY:After Dark: Glow Out (final night of Glow) at the Exploratorium
+DESCRIPTION:The adults-only Thursday night at the Exploratorium closes out
+  its winter Glow season with lasers\, luminous creatures and light art al
+ ongside the 650 hands-on exhibits. 18+.\nhttps://www.exploratorium.edu/vi
+ sit/calendar/after-dark
+URL:https://www.exploratorium.edu/visit/calendar/after-dark
+LOCATION:Exploratorium\, Pier 15\, The Embarcadero\, San Francisco\, CA 94
+ 111
+END:VEVENT
+BEGIN:VEVENT
 UID:hispanic-singles-those-who-love-them-singles-mixer-at-rick-r-4c72b110@
  sf-events
 DTSTAMP:20270108T030000Z
@@ -1837,6 +1881,20 @@ URL:https://www.cocusocial.com/newevent/San-Francisco_Make-Your-Own-Sushi_
 LOCATION:The Hotel Majestic\, 1500 Sutter St\, San Francisco\, CA 94109
 END:VEVENT
 BEGIN:VEVENT
+UID:free-film-fridays-when-harry-met-sally-at-manny-s-345f581d@sf-events
+DTSTAMP:20270109T020000Z
+DTSTART:20270109T020000Z
+DTEND:20270109T040000Z
+SUMMARY:Free Film Fridays: When Harry Met Sally at Manny's
+DESCRIPTION:New-Year-themed screening of When Harry Met Sally at the Missi
+ on's civic cafe and community space. A relaxed\, sociable Friday option.\
+ nPrice: Free (optional $10.30 supporter ticket)\nhttps://www.eventbrite.c
+ om/e/free-film-fridays-when-harry-met-sally-tickets-2006856526895
+URL:https://www.eventbrite.com/e/free-film-fridays-when-harry-met-sally-ti
+ ckets-2006856526895
+LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
 UID:2001-a-space-odyssey-in-70mm-6eb7e131@sf-events
 DTSTAMP:20270109T040000Z
 DTSTART:20270109T040000Z
@@ -1879,6 +1937,20 @@ DESCRIPTION:A volunteer-led two-hour introductory walk designed for people
 URL:https://www.sfcityguides.org/find-your-tour/?visit=2027-01-09
 LOCATION:Harry Bridges Plaza (across from the Ferry Building)\, The Embarc
  adero at Market St\, San Francisco\, CA 94111
+END:VEVENT
+BEGIN:VEVENT
+UID:manny-s-monthly-hiking-club-glen-park-7c681aeb@sf-events
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T203000Z
+SUMMARY:Manny's Monthly Hiking Club (Glen Park)
+DESCRIPTION:Manny's guided monthly group hike\, this time setting off from
+  Glen Park. A good way to meet people while seeing a new corner of the ci
+ ty\; BART to Glen Park is the easy way there.\nPrice: From $37.08\nhttps:
+ //www.eventbrite.com/e/monthly-hiking-club-tickets-2005651085387
+URL:https://www.eventbrite.com/e/monthly-hiking-club-tickets-2005651085387
+LOCATION:Glen Park (meeting point)\, 2901 Diamond St\, San Francisco\, CA 
+ 94131
 END:VEVENT
 BEGIN:VEVENT
 UID:chinatown-sf-neon-walking-tour-e52ec6ce@sf-events
@@ -2141,6 +2213,20 @@ URL:https://citylights.com/events/josh-marcus-launch-party-for-the-time-lo
  rds/
 LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
  4133
+END:VEVENT
+BEGIN:VEVENT
+UID:revenge-of-the-creature-in-3d-at-the-vogue-61c6ed09@sf-events
+DTSTAMP:20270113T033000Z
+DTSTART:20270113T033000Z
+DTEND:20270113T051500Z
+SUMMARY:Revenge of the Creature in 3D at the Vogue
+DESCRIPTION:The 1955 Creature from the Black Lagoon sequel shown in digita
+ l 3D at the neighbourhood single-screen cinema\, eight minutes from home.
+ \nhttps://www.voguemovies.com/calendar-of-events/revenge-of-the-creature-
+ january-12
+URL:https://www.voguemovies.com/calendar-of-events/revenge-of-the-creature
+ -january-12
+LOCATION:Vogue Theatre\, 3290 Sacramento St\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
 UID:woodchopper-s-ball-live-band-swing-night-5c88d5b5@sf-events
@@ -2608,6 +2694,23 @@ URL:https://wl.seetickets.us/event/tara-clerkin-trio/706437?afflky=Ricksha
 LOCATION:Rickshaw Stop\, 155 Fell St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
+UID:mythbusters-adam-savage-on-finding-joy-in-making-things-fc23390a@sf-ev
+ ents
+DTSTAMP:20270120T020000Z
+DTSTART:20270120T020000Z
+DTEND:20270120T040000Z
+SUMMARY:MythBusters' Adam Savage on Finding Joy in Making Things
+DESCRIPTION:The former MythBusters co-host and master maker talks about cr
+ aft\, curiosity and why making things matters. In person on the Embarcade
+ ro.\nPrice: $30 (plus 10% fee for non-members)\nhttps://www.commonwealthc
+ lub.org/events/2027-01-19/mythbusters-adam-savage-finding-joy-making-thin
+ gs
+URL:https://www.commonwealthclub.org/events/2027-01-19/mythbusters-adam-sa
+ vage-finding-joy-making-things
+LOCATION:Commonwealth Club World Affairs\, Taube Family Auditorium\, 110 T
+ he Embarcadero\, San Francisco\, CA 94105
+END:VEVENT
+BEGIN:VEVENT
 UID:drop-in-circling-workshop-berkeley-194034de@sf-events
 DTSTAMP:20270120T030000Z
 DTSTART:20270120T030000Z
@@ -2635,6 +2738,20 @@ DESCRIPTION:Oakland's long-running stand-up showcase from a board-game sho
 URL:https://sfsketchfest2027.sched.com/event/de2e1595952739ea41fb7b739fefe
  4b1
 LOCATION:Eclectic Box\, 446 Valencia St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
+UID:battle-of-the-magicians-sf-sketchfest-6cd0e127@sf-events
+DTSTAMP:20270120T033000Z
+DTSTART:20270120T033000Z
+DTEND:20270120T050000Z
+SUMMARY:Battle of the Magicians (SF Sketchfest)
+DESCRIPTION:Seven Bay Area magicians compete in a comedy magic showdown ho
+ sted by Robert Strong\, part of SF Sketchfest. A second edition runs on 2
+ 6 Jan.\nhttp://sfsketchfest2027.sched.com/event/be75333058322506283ab6752
+ 9965650
+URL:http://sfsketchfest2027.sched.com/event/be75333058322506283ab675299656
+ 50
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA 94133
 END:VEVENT
 BEGIN:VEVENT
 UID:true-widow-d2a48ba9@sf-events
@@ -3105,6 +3222,21 @@ LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA 94
  111
 END:VEVENT
 BEGIN:VEVENT
+UID:30-years-of-killing-my-lobster-a-sketch-rospective-sf-sketch-c648b4dd@
+ sf-events
+DTSTAMP:20270127T033000Z
+DTSTART:20270127T033000Z
+DTEND:20270127T053000Z
+SUMMARY:30 Years of Killing My Lobster: A Sketch-Rospective (SF Sketchfest
+ )
+DESCRIPTION:San Francisco's home-grown sketch company marks 30 years with 
+ a retrospective show at SF Sketchfest.\nhttp://sfsketchfest2027.sched.com
+ /event/c34fb336fd899b55ca5eb188d8d24310
+URL:http://sfsketchfest2027.sched.com/event/c34fb336fd899b55ca5eb188d8d243
+ 10
+LOCATION:Barbary Stage\, 215 Jackson St\, San Francisco\, CA 94111
+END:VEVENT
+BEGIN:VEVENT
 UID:woodchopper-s-ball-live-band-swing-night-c9c122f3@sf-events
 DTSTAMP:20270127T050000Z
 DTSTART:20270127T050000Z
@@ -3217,6 +3349,20 @@ DESCRIPTION:Canadian indie-folk singer-songwriter Jon Bryant plays the sma
  8.30\nhttps://cafedunord.com/shows/2027-01-27-jon-bryant
 URL:https://cafedunord.com/shows/2027-01-27-jon-bryant
 LOCATION:Café du Nord\, 2174 Market St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
+UID:dictator-for-a-day-special-screening-at-manny-s-b1f6e980@sf-events
+DTSTAMP:20270129T020000Z
+DTSTART:20270129T020000Z
+DTEND:20270129T043000Z
+SUMMARY:Dictator for a Day: special screening at Manny's
+DESCRIPTION:Screening of a musical comedy film satirising Trump's hold on 
+ American democracy\, at the Mission's civic cafe and community space.\nPr
+ ice: $12.36-$15.45\nhttps://www.eventbrite.com/e/dictator-for-a-day-a-spe
+ cial-screening-tickets-2005807321694
+URL:https://www.eventbrite.com/e/dictator-for-a-day-a-special-screening-ti
+ ckets-2005807321694
+LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
 UID:bd-in-the-yuniverse-bd-wong-performs-charles-yu-stories-0ae14ba7@sf-ev
@@ -3421,6 +3567,22 @@ DESCRIPTION:Free outdoor swing dancing every Sunday since 1996 on car-free
 URL:https://lindyinthepark.com/about/
 LOCATION:Golden Gate Park\, JFK Drive (8th-10th Ave)\, JFK Dr between 8th 
  & 10th Ave (behind the de Young)\, San Francisco\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:kevin-mcdonald-from-improv-to-sketch-workshop-sf-sketchfest-71cc23db@s
+ f-events
+DTSTAMP:20270131T200000Z
+DTSTART:20270131T200000Z
+DTEND:20270131T220000Z
+SUMMARY:Kevin McDonald: From Improv to Sketch workshop (SF Sketchfest)
+DESCRIPTION:Small hands-on class with Kevin McDonald of The Kids in the Ha
+ ll\, turning improvised scenes into written sketches. Check the Sketchfes
+ t listing for price and session length.\nhttp://sfsketchfest2027.sched.co
+ m/event/996022690ef3ce4b0e553d5f5bb21b47
+URL:http://sfsketchfest2027.sched.com/event/996022690ef3ce4b0e553d5f5bb21b
+ 47
+LOCATION:BATS Bayfront Theatre Annex\, Fort Mason\, 2 Marina Blvd\, Bldg B
+ \, San Francisco\, CA 94123
 END:VEVENT
 BEGIN:VEVENT
 UID:porchlight-storytelling-sketchfest-edition-3b0e5c44@sf-events

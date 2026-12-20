@@ -1,5 +1,11 @@
 [
   {
+    "ran_at": "2026-12-20T06:25:00-08:00",
+    "added": 11,
+    "considered": 95,
+    "notes": "Part 1: no new feed imports; both AI Safety SF events at Mox unchanged (Project-a-thon still waitlist); pruned 9. Part 2: freshness check of 70 events 20-31 Dec - nothing new changed (Magic Patio still sold out, Dance Fridays 25 Dec online sales still closed). 11 adds for thin early- and late-January days: Lower Haight Social Club New Year's Day party; Vogue Theatre x2 (Around the World in 80 Days 5 Jan, Revenge of the Creature 3D 12 Jan - 8 min from home); After Dark Glow Out (7 Jan); Manny's x3 (free When Harry Met Sally 8 Jan, hiking club 9 Jan, Dictator for a Day 28 Jan); Adam Savage at the Commonwealth Club (19 Jan); SF Sketchfest x3 (Battle of the Magicians 19 Jan, Killing My Lobster 30th 26 Jan, Kevin McDonald workshop 31 Jan). Skipped: Manny's 'Make a Friend' (40s-50s only), Castro Art Mart (page says not in January), SF Bike Party (start point unconfirmed), East Bay gigs. Read today: near-home block, Sketchfest iCal, Commonwealth Club, Long Now, NightLife (dark until 14 Jan, dates not on page), After Dark, Manny's, Vogue/Balboa, Funcheap 1/3/4 Jan. Fetched but not mined: Roxie, Drafthouse, SFPL, Presidio, parks, Noisebridge, theatres, museums. Courses page: last checked 19 Dec, refresh not due. Unreachable: bottomofthehill.com and theploughandstars.com (proxy tunnel closed), shapingsf.org, sfcityguides.org and gracecathedral.org (403), sfjazz.org (403), sfaa-astronomy.org (404)."
+  },
+  {
     "ran_at": "2026-12-19T16:45:00-08:00",
     "added": 18,
     "considered": 130,
@@ -172,11 +178,5 @@
     "added": 23,
     "considered": 118,
     "notes": "Part 1: pruned 5, suppressed Frame 2.0 Media Showcase (Berkeley, Thu 4pm; both feed copies). Under-served interests: circling drop-ins 15 Dec + 19 Jan (Berkeley — still no in-person circling/AR in SF), Board Walks deep-conversation walk 2 Jan, Castro Room CI 4 Jan (pattern-dated; confirm), Relish speed dating 29-42 14 Nov, Wine Lovers speed date 24-35 5 Nov, singles food tour 7 Nov, CocuSocial sushi 17 Dec $65, Clay & Play 24 Nov $50, Sketchboard figure drawing at Sin Miedo 9 Nov $25. January gap-fill: all empty days filled except Wed 13 Jan (City Guides Castro walk, Lindy 3+31 Jan, Berkeley contra 6+20 Jan, SalsaCrazy 11 Jan, Bowie Bash night 2 + CSEJ festival concert 16 Jan, Tara Clerkin Trio 18 Jan (MLK Day), milongas 21+28 Jan, Plough session 24 Jan). Also Daniel Kahn + Jake Shulman-Ment at the JCC 5 Nov. FLAGGED: La Bola Negra 23 Nov now SOLD OUT. sources.yaml +6 (Circling Institute, Love Potion Library, CocuSocial, Sketchboard, Board Walks, SalsaCrazy). GAPS: no Alexander Technique group intro (Body Project has no winter dates yet); no SF AR games night; pottery tasters all over $80. Rickshaw Stop loaded headless today (AJAX pager page 5). WATCH: SF Sketchfest lineup 13 Nov; Winter Solstice unannounced."
-  },
-  {
-    "ran_at": "2026-10-30T08:30:00-07:00",
-    "added": 40,
-    "considered": 118,
-    "notes": "Feeds 0 new; part 1 pruned 2. Spares re-verified and added: WHY? 8 Dec, Mother Hips 19 Dec, City Lights talks 8/14/17 Dec, Carols by Candlelight 12 Dec, Grace Cathedral matinee 19 Dec, Gospel Christmas Eve late show, Hayes Valley Comedy Night 23 + 30 Dec + 1 Jan, Quantum Threat talk 15 Dec. Thanksgiving week: La Bola Negra at the Castro 23 Nov, SF History Night 24 Nov (Funcheap-only verification — org has no site), Moonalice liquid-light show 25 Nov, MOVEMENT 22 Nov. Late Dec: Chuck Prophet Chapel 26 Dec (now verified), Jerry's Middle Finger 27 Dec, Ray and Paul 23 Dec, Christmas Eve milonga. JANUARY 2027 OPENED (21 events): Woodchopper's Ball Tuesdays, 2001 in 70mm at the Castro 8 Jan, Anna von Hausswolff 9 Jan, Nora Brown 10 Jan, LSD and the Search for God 14 Jan, Bowie Bash 15 Jan, Mucha Salsa+ 17 Jan, Eliane Elias Jobim centennial SFJAZZ 22 Jan, Brothers Comatose 23 Jan, Ty Segall 29 Jan, Stamptown at SF Sketchfest 30 Jan. WATCH: SF Sketchfest 2027 (14-31 Jan) initial lineup drops 13 Nov; Ocean Beach NYD polar plunge unlisted; LessWrong Winter Solstice still unannounced; MOVEMENT has no Dec/Jan dates yet; Plough and Stars still shows October only. SOLD OUT: Book of Love 15-16 Jan, Bad Suns 26 Jan, Hey Arnold! live 24 Nov. Rickshaw Stop Jan shows unverifiable (Cloudflare)."
   }
 ]
