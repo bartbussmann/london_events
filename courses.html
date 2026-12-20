@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses &amp; workshops · San Francisco Events</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --surface-2: #f0efec;
+    --text: #1a1a1a;
+    --text-soft: #6b6b6b;
+    --border: #e3e2de;
+    --accent: #4f46e5;
+    --accent-soft: #eef2ff;
+    --shadow: 0 1px 3px rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.06);
+    --radius: 10px;
+  }
+  :root[data-theme="dark"] {
+    --bg: #141416;
+    --surface: #1e1e21;
+    --surface-2: #2a2a2e;
+    --text: #ececec;
+    --text-soft: #9b9b9b;
+    --border: #333338;
+    --accent: #818cf8;
+    --accent-soft: #26264a;
+    --shadow: 0 1px 3px rgba(0,0,0,.4), 0 4px 16px rgba(0,0,0,.3);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.5;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 16px; }
+
+  header.top {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap; padding: 8px 0 16px;
+  }
+  .brand { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .brand h1 { font-size: 1.35rem; letter-spacing: -0.02em; }
+  .brand .sub { color: var(--text-soft); font-size: .85rem; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  button, .btn {
+    font: inherit; font-size: .85rem; cursor: pointer;
+    background: var(--surface); color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 6px 12px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+  }
+  button:hover, .btn:hover { border-color: var(--accent); }
+  .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .seg a, .seg button { border: 0; border-radius: 0; background: var(--surface); }
+  .seg .active { background: var(--accent); color: #fff; }
+
+  .intro { color: var(--text-soft); font-size: .88rem; max-width: 70ch; padding-bottom: 12px; }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; padding: 4px 0 14px; align-items: center; }
+  .chip {
+    font-size: .78rem; padding: 4px 10px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface);
+    cursor: pointer; color: var(--text-soft); user-select: none;
+  }
+  .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  input[type="search"] {
+    font: inherit; font-size: .85rem; padding: 6px 12px;
+    border: 1px solid var(--border); border-radius: 8px;
+    background: var(--surface); color: var(--text); min-width: 180px;
+  }
+  input[type="search"]:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+
+  .group { margin-bottom: 22px; }
+  .group h2 {
+    font-size: .85rem; color: var(--text-soft); font-weight: 600; margin-bottom: 8px;
+    text-transform: uppercase; letter-spacing: .05em;
+  }
+  .course {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px; margin-bottom: 8px; box-shadow: var(--shadow);
+    display: grid; grid-template-columns: 132px 1fr; gap: 16px;
+  }
+  .course .when { font-variant-numeric: tabular-nums; }
+  .course .when .dates { font-weight: 600; font-size: .9rem; color: var(--accent); }
+  .course .when .fmt { color: var(--text-soft); font-size: .76rem; margin-top: 2px; }
+  .course .title { font-weight: 600; font-size: 1rem; line-height: 1.3; }
+  .course .title a { color: inherit; text-decoration: none; }
+  .course .title a:hover { color: var(--accent); text-decoration: underline; }
+  .course .meta { color: var(--text-soft); font-size: .82rem; margin-top: 3px; }
+  .course .desc { font-size: .9rem; margin-top: 8px; max-width: 75ch; }
+  .course .note {
+    display: inline-block; font-size: .78rem; margin-top: 8px; padding: 2px 9px;
+    border-radius: 6px; background: var(--accent-soft); color: var(--text);
+  }
+  .tag {
+    display: inline-block; font-size: .68rem; padding: 1px 7px; border-radius: 999px;
+    background: var(--surface-2); color: var(--text-soft); margin-left: 6px; vertical-align: 2px;
+    font-weight: 400;
+  }
+  .empty { color: var(--text-soft); text-align: center; padding: 48px 12px; }
+
+  footer {
+    margin-top: 28px; padding: 16px 0 32px; color: var(--text-soft); font-size: .82rem;
+    display: flex; gap: 14px; flex-wrap: wrap; align-items: center;
+    border-top: 1px solid var(--border);
+  }
+  @media (max-width: 640px) {
+    .course { grid-template-columns: 1fr; gap: 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Courses &amp; workshops</h1>
+      <span class="sub" id="count"></span>
+    </div>
+    <div class="controls">
+      <div class="seg">
+        <a class="btn" href="index.html">Events</a>
+        <a class="btn active" href="courses.html" aria-current="page">Courses</a>
+      </div>
+      <div class="seg">
+        <button id="byDate" class="active">By date</button>
+        <button id="byTopic">By topic</button>
+      </div>
+      <button id="themeToggle" aria-label="Toggle theme">◐</button>
+    </div>
+  </header>
+
+  <p class="intro">Multi-week courses, weekend workshops, camps and retreats over the coming year, the things worth
+  planning ahead for. Single-evening events live on the <a href="index.html">events calendar</a>.</p>
+
+  <div class="filters" id="filters">
+    <input type="search" id="search" placeholder="Search courses…">
+  </div>
+
+  <main id="main"><div class="empty">Loading…</div></main>
+
+  <footer>
+    <span id="checked"></span>
+    <a href="index.html">Events calendar</a>
+    <a href="https://github.com/bartbussmann/london_events" target="_blank" rel="noopener">Source repo</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  const root = document.documentElement;
+  function applyTheme(t) { root.setAttribute("data-theme", t); try { localStorage.setItem("theme", t); } catch (e) {} }
+  let saved = null;
+  try { saved = localStorage.getItem("theme"); } catch (e) {}
+  applyTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  document.getElementById("themeToggle").onclick = () =>
+    applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+
+  const TOPICS = {
+    dance: "Dance",
+    relating: "Relating & embodiment",
+    rationality: "Rationality & AI safety",
+    making: "Pottery, cooking & craft",
+    improv: "Improv & storytelling",
+    music: "Music & folk",
+    ideas: "Ideas & science",
+    outdoors: "Outdoors",
+    language: "Language"
+  };
+  const state = { topic: null, q: "", mode: "date" };
+  let courses = [];
+
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const day = s => new Date(s + "T12:00:00");
+  const fmtD = (d, withYear) => d.toLocaleDateString("en-US", Object.assign({ day: "numeric", month: "short" }, withYear ? { year: "numeric" } : {}));
+
+  function dateLabel(c) {
+    if (!c.start) return "Dates to be announced";
+    const s = day(c.start);
+    if (!c.end || c.end === c.start) return fmtD(s, true);
+    const e = day(c.end);
+    if (s.getFullYear() === e.getFullYear() && s.getMonth() === e.getMonth())
+      return s.toLocaleDateString("en-US", { month: "short" }) + " " + s.getDate() + "–" + e.getDate() + ", " + e.getFullYear();
+    return fmtD(s, s.getFullYear() !== e.getFullYear()) + " – " + fmtD(e, true);
+  }
+
+  function where(c) {
+    const parts = [c.venue];
+    if (c.neighbourhood && !(c.venue || "").includes(c.neighbourhood)) parts.push(c.neighbourhood);
+    let s = parts.filter(Boolean).map(esc).join(" · ");
+    if (c.cycle_minutes != null) s += " · " + c.cycle_minutes + " min by bike";
+    return s;
+  }
+
+  function card(c) {
+    return '<article class="course">' +
+      '<div class="when"><div class="dates">' + esc(dateLabel(c)) + '</div>' +
+      '<div class="fmt">' + esc(c.format || "") + '</div></div>' +
+      '<div><div class="title"><a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.title) + '</a>' +
+      '<span class="tag">' + esc(TOPICS[c.category] || c.category) + '</span></div>' +
+      '<div class="meta">' + [esc(c.provider), esc(c.schedule), esc(c.price)].filter(Boolean).join(" · ") + '</div>' +
+      '<div class="meta">' + where(c) + '</div>' +
+      '<p class="desc">' + esc(c.description) + '</p>' +
+      (c.registration_note ? '<span class="note">' + esc(c.registration_note) + '</span>' : '') +
+      '</div></article>';
+  }
+
+  function visible() {
+    const today = new Date().toISOString().slice(0, 10);
+    const q = state.q.toLowerCase();
+    return courses.filter(c => {
+      if ((c.end || c.start) && (c.end || c.start) < today) return false;
+      if (state.topic && c.category !== state.topic) return false;
+      if (q && !(c.title + " " + c.provider + " " + c.description + " " + c.venue + " " + (c.neighbourhood || "")).toLowerCase().includes(q)) return false;
+      return true;
+    });
+  }
+
+  function render() {
+    const list = visible();
+    document.getElementById("count").textContent = list.length + " listed";
+    const main = document.getElementById("main");
+    if (!list.length) { main.innerHTML = '<div class="empty">Nothing matches.</div>'; return; }
+    const groups = new Map();
+    const push = (k, c) => { if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); };
+    const sorted = list.slice().sort((a, b) => (a.start || "9999").localeCompare(b.start || "9999") || a.title.localeCompare(b.title));
+    if (state.mode === "date") {
+      const today = new Date().toISOString().slice(0, 10);
+      sorted.forEach(c => {
+        if (!c.start) push("Rolling start or dates to be announced", c);
+        else if (c.start < today) push("Running now", c);
+        else push(day(c.start).toLocaleDateString("en-US", { month: "long", year: "numeric" }), c);
+      });
+    } else {
+      Object.keys(TOPICS).forEach(k => sorted.filter(c => c.category === k).forEach(c => push(TOPICS[k], c)));
+      sorted.filter(c => !TOPICS[c.category]).forEach(c => push("Other", c));
+    }
+    let html = "";
+    groups.forEach((items, name) => {
+      html += '<section class="group"><h2>' + esc(name) + '</h2>' + items.map(card).join("") + '</section>';
+    });
+    main.innerHTML = html;
+  }
+
+  function buildFilters() {
+    const box = document.getElementById("filters");
+    const present = Object.keys(TOPICS).filter(k => courses.some(c => c.category === k));
+    present.forEach(k => {
+      const b = document.createElement("span");
+      b.className = "chip"; b.textContent = TOPICS[k]; b.dataset.topic = k;
+      b.onclick = () => {
+        state.topic = state.topic === k ? null : k;
+        box.querySelectorAll(".chip").forEach(x => x.classList.toggle("active", x.dataset.topic === state.topic));
+        render();
+      };
+      box.appendChild(b);
+    });
+  }
+
+  document.getElementById("search").oninput = e => { state.q = e.target.value; render(); };
+  const byDate = document.getElementById("byDate"), byTopic = document.getElementById("byTopic");
+  byDate.onclick = () => { state.mode = "date"; byDate.classList.add("active"); byTopic.classList.remove("active"); render(); };
+  byTopic.onclick = () => { state.mode = "topic"; byTopic.classList.add("active"); byDate.classList.remove("active"); render(); };
+
+  fetch("data/courses.json", { cache: "no-cache" })
+    .then(r => r.json())
+    .then(data => {
+      courses = data.courses || [];
+      if (data.checked) document.getElementById("checked").textContent = "Dates and prices last checked " + fmtD(day(data.checked), true) + ".";
+      buildFilters(); render();
+    })
+    .catch(() => { document.getElementById("main").innerHTML = '<div class="empty">Could not load data/courses.json.</div>'; });
+})();
+</script>
+</body>
+</html>

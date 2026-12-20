@@ -4,4 +4,5 @@ __pycache__/
 # scout fetch debris
 *.html
 !index.html
+!courses.html
 *.xml
