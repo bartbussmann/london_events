@@ -1,5 +1,11 @@
 [
   {
+    "ran_at": "2026-12-21T06:30:00-08:00",
+    "added": 11,
+    "considered": 110,
+    "notes": "Part 1: no new feed imports; both AI Safety SF events at Mox unchanged; pruned 7. Part 2: freshness check of 72 events 21 Dec-1 Jan - nothing changed on reachable pages. 11 adds for thin January/early-February days: Hotel Utah experimental night (1 Jan), 5Rhythms Sweat Your Prayers (3 Jan), Jigsaw speed dating 30-45 (9 Jan), Novela free jazz (11 Jan, 1 Feb), josh conway + Stinkfoot Orchestra + Lotus at The Independent (20 Jan, 21 Jan, 4 Feb), Infinite Wrench (22 Jan), Mission-Roxie neon tour (30 Jan), Nero's Day at Disneyland at GAMH (3 Feb). Skipped: 'In the Mix' at The Faight (5pm weekday start), tinker nights at MADE (Oakland, full), Luma SF discover feed (mostly JPM-week corporate networking). Near-home block read, nothing new. Read today: Luma SF discover, dating feeds, City Waves, MOVEMENT (no January dates yet), Hotel Utah, Chapel, Brick & Mortar, Lost Church, Roxie, The Independent, GAMH, Eventbrite organiser feeds. Fetched but not mined: SFPL, Presidio, parks, theatres, museums, Gray Area, City Lights, KQED, LessWrong, Lighthaven; keyword searches not run today. Courses page refresh not due until 26 Dec. Unreachable: bottomofthehill.com and theploughandstars.com (proxy tunnel closed, third day), catscornersf.com, booksmith.com (403), sfcityguides.org, gracecathedral.org and sfjazz.org (403); Kilowatt and Sketchboard pages render by JavaScript only."
+  },
+  {
     "ran_at": "2026-12-20T06:25:00-08:00",
     "added": 11,
     "considered": 95,
@@ -172,11 +178,5 @@
     "added": 23,
     "considered": 88,
     "notes": "Clocks went back today (PST, -08:00). Part 1 pruned 7; feeds 0 new. FRESHNESS CHECK of all 63 events 2-15 Nov: SOLD OUT flagged — Booked readers' dating night 3 Nov, climate collage soiree 6 Nov, Moth GrandSLAM 13 Nov. MOVED: EA SF Discussion Salon 4 Nov -> 18 Nov (updated in place). Mox talent show moved 29 Oct -> 12 Nov (re-added under its feed id ics-e47b9bf006cd; AISF copies of both moved events pre-suppressed). Sketchboard Square page rendered no class list (4 + 9 Nov unconfirmed, left as is). NEW (23): Entangled Intelligences (Long Now: Eagleman/Lanier/Levin) 10 Nov — back IN STOCK after waitlist; Humanist Review of AI (Mustafa Suleyman, Sarah Guo) Commonwealth 18 Nov; Philosophy Talk Live on Kafka 17 Nov; Curiosity Guild six-talks night 3 Nov; Dia de los Muertos procession 2 Nov (Funcheap-only verification); Downtown First Thursdays w/ Big Freedia 5 Nov (2 min from home; listed from 8pm set, party 5-10pm); Loquat reunion + IAN SWEET 6 Nov; Greg Freeman 5 Nov; Silverada 17 Nov; Taylor Bickett Hotel Utah 3 Nov; KQED Object Stories 12 Nov; Presidio Dia de los Muertos/Diwali 7 Nov; Arion Press Alice talk 7 Nov; Jane Austen reader's theatre 19 Nov; Touki Bouki YBCA 21 Nov; Manny's election debrief 4 Nov + chocolate club 21 Nov; SF Civic Music free concert 15 Nov; Lindy 15 Nov; psychedelic film night 18 Nov; Marie Darrieussecq City Lights 18 Nov. SOLD OUT (not proposed): Connection Lab 7 Nov, LPL perfume + craft nights. CANCELLED: Prayers GAMH 16 Nov (not on calendar). Blocked: Rickshaw Stop (Cloudflare again), Cartoonist Conspiracy, Cyberpunk Cinema, Midnight Mystery Ride."
-  },
-  {
-    "ran_at": "2026-10-31T08:30:00-07:00",
-    "added": 23,
-    "considered": 118,
-    "notes": "Part 1: pruned 5, suppressed Frame 2.0 Media Showcase (Berkeley, Thu 4pm; both feed copies). Under-served interests: circling drop-ins 15 Dec + 19 Jan (Berkeley — still no in-person circling/AR in SF), Board Walks deep-conversation walk 2 Jan, Castro Room CI 4 Jan (pattern-dated; confirm), Relish speed dating 29-42 14 Nov, Wine Lovers speed date 24-35 5 Nov, singles food tour 7 Nov, CocuSocial sushi 17 Dec $65, Clay & Play 24 Nov $50, Sketchboard figure drawing at Sin Miedo 9 Nov $25. January gap-fill: all empty days filled except Wed 13 Jan (City Guides Castro walk, Lindy 3+31 Jan, Berkeley contra 6+20 Jan, SalsaCrazy 11 Jan, Bowie Bash night 2 + CSEJ festival concert 16 Jan, Tara Clerkin Trio 18 Jan (MLK Day), milongas 21+28 Jan, Plough session 24 Jan). Also Daniel Kahn + Jake Shulman-Ment at the JCC 5 Nov. FLAGGED: La Bola Negra 23 Nov now SOLD OUT. sources.yaml +6 (Circling Institute, Love Potion Library, CocuSocial, Sketchboard, Board Walks, SalsaCrazy). GAPS: no Alexander Technique group intro (Body Project has no winter dates yet); no SF AR games night; pottery tasters all over $80. Rickshaw Stop loaded headless today (AJAX pager page 5). WATCH: SF Sketchfest lineup 13 Nov; Winter Solstice unannounced."
   }
 ]

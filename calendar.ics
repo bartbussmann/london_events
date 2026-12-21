@@ -1329,6 +1329,22 @@ URL:https://www.eventbrite.com/e/bachata-lab-tickets-1543049044229
 LOCATION:Bachata Lab\, 1830 17th St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
+UID:uromastyx-nekron-99-nomezee-a-night-of-alternative-and-exper-9512e5d3@
+ sf-events
+DTSTAMP:20270102T040000Z
+DTSTART:20270102T040000Z
+DTEND:20270102T060000Z
+SUMMARY:Uromastyx\, Nekron 99\, Nomezee: a night of alternative and experi
+ mental
+DESCRIPTION:Three local alternative and experimental acts in the tiny SoMa
+  saloon on New Year's Day. A cheap\, low-key first gig of the year\; 21+.
+ \nPrice: $10\nhttps://wl.seetickets.us/event/uromastyx-nekron-99-nomezee/
+ 712925?afflky=HotelUtahSaloon
+URL:https://wl.seetickets.us/event/uromastyx-nekron-99-nomezee/712925?affl
+ ky=HotelUtahSaloon
+LOCATION:Hotel Utah Saloon\, 500 4th St\, San Francisco\, CA 94107
+END:VEVENT
+BEGIN:VEVENT
 UID:the-board-walks-walk-talk-about-life-s-big-questions-98e65e2f@sf-event
  s
 DTSTAMP:20270102T160000Z
@@ -1402,6 +1418,21 @@ DESCRIPTION:The New Orleans brass-funk institution plays a full evening fo
  m/music/
 URL:https://thechapelsf.com/music/
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:5rhythms-sweat-your-prayers-with-majica-alba-the-city-waves-c4174863@s
+ f-events
+DTSTAMP:20270103T170000Z
+DTSTART:20270103T170000Z
+DTEND:20270103T184500Z
+SUMMARY:5Rhythms Sweat Your Prayers with Majica Alba (The City Waves)
+DESCRIPTION:The first Sunday-morning 5Rhythms practice of 2027: a facilita
+ ted wave through Flowing\, Staccato\, Chaos\, Lyrical and Stillness\, dan
+ ced in community. Drop-ins welcome.\nPrice: $35\nhttps://momence.com/s/14
+ 1959852
+URL:https://momence.com/s/141959852
+LOCATION:ABADA-Capoeira San Francisco (The City Waves)\, 3221 22nd St\, Sa
+ n Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:lindy-in-the-park-free-swing-dancing-beginner-lesson-99fb5a59@sf-event
@@ -1844,6 +1875,19 @@ LOCATION:Glen Park (meeting point)\, 2901 Diamond St\, San Francisco\, CA
  94131
 END:VEVENT
 BEGIN:VEVENT
+UID:speed-dating-at-a-coffee-shop-ages-30-45-jigsaw-dating-d3933b06@sf-eve
+ nts
+DTSTAMP:20270109T200000Z
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:Speed dating at a coffee shop (ages 30-45)\, Jigsaw Dating
+DESCRIPTION:Daytime speed dating for singles aged 30-45 in an Inner Sunset
+  craft cafe\, a calmer setting than the usual bar format.\nPrice: $33.84\
+ nhttps://www.eventbrite.com/e/2006916320740
+URL:https://www.eventbrite.com/e/2006916320740
+LOCATION:Sunset Commons\, 1600 Irving St\, San Francisco\, CA 94122
+END:VEVENT
+BEGIN:VEVENT
 UID:chinatown-sf-neon-walking-tour-e52ec6ce@sf-events
 DTSTAMP:20270110T003000Z
 DTSTART:20270110T003000Z
@@ -2041,6 +2085,19 @@ DESCRIPTION:The English psychedelic-folk songwriter Robyn Hitchcock talks
 URL:https://citylights.com/events/an-evening-with-robyn-hitchcock/
 LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
  4133
+END:VEVENT
+BEGIN:VEVENT
+UID:jazz-nights-at-novela-free-monday-live-jazz-fac1a15e@sf-events
+DTSTAMP:20270112T030000Z
+DTSTART:20270112T030000Z
+DTEND:20270112T060000Z
+SUMMARY:Jazz Nights at Novela (free Monday live jazz)
+DESCRIPTION:A no-cover Monday night of live jazz in a book-themed SoMa coc
+ ktail bar. Walk-ins are welcome\, so it is an easy Monday drop-in.\nPrice
+ : Free (no cover\; RSVP on Eventbrite)\nhttps://www.eventbrite.com/e/jazz
+ -nights-novela-tickets-1991425115127
+URL:https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425115127
+LOCATION:Novela\, 662 Mission St\, San Francisco\, CA 94105
 END:VEVENT
 BEGIN:VEVENT
 UID:free-bluegrass-jam-concert-at-blondie-s-b9cecea6@sf-events
@@ -2736,6 +2793,18 @@ URL:https://bacds.org/series/contra/berkeley_wed/
 LOCATION:Christ Church East Bay\, 2138 Cedar St\, Berkeley\, CA 94709
 END:VEVENT
 BEGIN:VEVENT
+UID:josh-conway-plum-in-the-pit-tour-bcc75ea8@sf-events
+DTSTAMP:20270121T040000Z
+DTSTART:20270121T040000Z
+DTEND:20270121T060000Z
+SUMMARY:josh conway: plum in the pit tour
+DESCRIPTION:Singer-songwriter josh conway headlines the 500-capacity room 
+ on Divisadero\, eight minutes from home. Doors 7:30pm\, all ages.\nhttps:
+ //www.theindependentsf.com/tm-event/josh-conway/
+URL:https://www.theindependentsf.com/tm-event/josh-conway/
+LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
+END:VEVENT
+BEGIN:VEVENT
 UID:dona-murad-librae-omnivore-books-author-talk-7a85a31d@sf-events
 DTSTAMP:20270122T023000Z
 DTSTART:20270122T023000Z
@@ -2796,6 +2865,21 @@ LOCATION:Cafe du Nord\, 2174 Market St (downstairs)\, San Francisco\, CA 9
  4114
 END:VEVENT
 BEGIN:VEVENT
+UID:an-evening-with-the-stinkfoot-orchestra-with-napoleon-murphy-65992850@
+ sf-events
+DTSTAMP:20270122T040000Z
+DTSTART:20270122T040000Z
+DTEND:20270122T060000Z
+SUMMARY:An Evening with The Stinkfoot Orchestra\, with Napoleon Murphy Bro
+ ck
+DESCRIPTION:A large Frank Zappa tribute ensemble joined by Napoleon Murphy
+  Brock\, who sang and played sax in Zappa's 1970s bands. Partially seated
+ \; doors 7:30pm\, 21+.\nhttps://www.theindependentsf.com/tm-event/the-sti
+ nkfoot-orchestra/
+URL:https://www.theindependentsf.com/tm-event/the-stinkfoot-orchestra/
+LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
+END:VEVENT
+BEGIN:VEVENT
 UID:judge-john-hodgman-road-court-sf-sketchfest-ce663e2a@sf-events
 DTSTAMP:20270123T030000Z
 DTSTART:20270123T030000Z
@@ -2838,6 +2922,21 @@ DESCRIPTION:The Portland string-band-turned-rock group's farewell tour\, w
  703540?afflky=TheChapel
 URL:https://wl.seetickets.us/event/fruition/703540?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-neo-futurists-the-infinite-wrench-30-plays-in-60-minutes-88028ade@s
+ f-events
+DTSTAMP:20270123T050000Z
+DTSTART:20270123T050000Z
+DTEND:20270123T063000Z
+SUMMARY:SF Neo-Futurists: The Infinite Wrench (30 plays in 60 minutes)
+DESCRIPTION:The Neo-Futurists race through 30 tiny original plays in an ho
+ ur\, in an order the audience chooses by shouting. Personal\, political a
+ nd very silly\, in a small SoMa space.\nhttps://www.eventbrite.com/e/sf-n
+ eo-futurists-the-infinite-wrench-tickets-2005428661110
+URL:https://www.eventbrite.com/e/sf-neo-futurists-the-infinite-wrench-tick
+ ets-2005428661110
+LOCATION:SF Neo-Futurists\, 447 Minna St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
 UID:fake-ted-talks-jonathan-coulton-janeane-garofalo-adam-savage-39dc6a63@
@@ -3386,6 +3485,21 @@ URL:https://sfsketchfest2027.sched.com/event/d7aab31a9b3f8d5edad9a94600137
 LOCATION:The Lost Church\, 988 Columbus Ave\, San Francisco\, CA 94133
 END:VEVENT
 BEGIN:VEVENT
+UID:mission-roxie-sf-neon-walking-tour-0c0f42b7@sf-events
+DTSTAMP:20270131T013000Z
+DTSTART:20270131T013000Z
+DTEND:20270131T030000Z
+SUMMARY:Mission-Roxie SF Neon Walking Tour
+DESCRIPTION:A dusk walk through the Mission's vintage theatre marquees and
+  neon signs with the SF Neon guides\, starting at the New Mission and tak
+ ing in the Roxie.\nhttps://www.eventbrite.com/e/mission-roxie-sf-neon-wal
+ king-tour-130-tickets-2004694395903
+URL:https://www.eventbrite.com/e/mission-roxie-sf-neon-walking-tour-130-ti
+ ckets-2004694395903
+LOCATION:Meet outside the Alamo Drafthouse New Mission\, 2550 Mission St\,
+  San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
 UID:stamptown-at-sf-sketchfest-2027-hosted-by-zach-zucker-d1eb5d78@sf-even
  ts
 DTSTAMP:20270131T030000Z
@@ -3523,6 +3637,19 @@ URL:https://www.eventbrite.com/e/dark-alleys-tickets-2004929639523
 LOCATION:Mission Bowling Club\, 3176 17th St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:jazz-nights-at-novela-free-monday-live-jazz-8f3be4d2@sf-events
+DTSTAMP:20270202T030000Z
+DTSTART:20270202T030000Z
+DTEND:20270202T060000Z
+SUMMARY:Jazz Nights at Novela (free Monday live jazz)
+DESCRIPTION:A no-cover Monday night of live jazz in a book-themed SoMa coc
+ ktail bar. Walk-ins are welcome\, so it is an easy Monday drop-in.\nPrice
+ : Free (no cover\; RSVP on Eventbrite)\nhttps://www.eventbrite.com/e/jazz
+ -nights-novela-tickets-1991425118136
+URL:https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425118136
+LOCATION:Novela\, 662 Mission St\, San Francisco\, CA 94105
+END:VEVENT
+BEGIN:VEVENT
 UID:contact-improvisation-class-jam-at-the-castro-room-851fae3f@sf-events
 DTSTAMP:20270202T034500Z
 DTSTART:20270202T034500Z
@@ -3605,6 +3732,21 @@ URL:https://www.calendarwiz.com/calendars/popup.php?op=view&id=191604786&c
 LOCATION:Make-Out Room\, 3225 22nd St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:nero-s-day-at-disneyland-with-switch-angel-cadbee90@sf-events
+DTSTAMP:20270204T040000Z
+DTSTART:20270204T040000Z
+DTEND:20270204T060000Z
+SUMMARY:Nero's Day at Disneyland with Switch Angel
+DESCRIPTION:Oakland's frantic baroque-electronic project Nero's Day at Dis
+ neyland headlines the ornate Tenderloin hall\, with Switch Angel. Doors 7
+ pm.\nhttps://wl.seetickets.us/event/neros-day-at-disneyland/713123?afflky
+ =GreatAmericanMusicHall
+URL:https://wl.seetickets.us/event/neros-day-at-disneyland/713123?afflky=G
+ reatAmericanMusicHall
+LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
+  94109
+END:VEVENT
+BEGIN:VEVENT
 UID:c-cile-mclorin-salvant-4edacc80@sf-events
 DTSTAMP:20270205T033000Z
 DTSTART:20270205T033000Z
@@ -3632,6 +3774,19 @@ URL:https://wl.seetickets.us/event/ajj/701175?afflky=GreatAmericanMusicHal
  l
 LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
+END:VEVENT
+BEGIN:VEVENT
+UID:lotus-with-michael-wilbur-of-moon-hooch-c97a7cdb@sf-events
+DTSTAMP:20270205T040000Z
+DTSTART:20270205T040000Z
+DTEND:20270205T060000Z
+SUMMARY:Lotus with Michael Wilbur (of Moon Hooch)
+DESCRIPTION:Instrumental jam-electronic band Lotus play a danceable set at
+  the room on Divisadero\, with Moon Hooch saxophonist Michael Wilbur open
+ ing. Doors 7:30pm\, 21+.\nhttps://www.theindependentsf.com/tm-event/lotus
+ /
+URL:https://www.theindependentsf.com/tm-event/lotus/
+LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:cory-doctorow-book-talk-in-conversation-with-wendy-liu-2b66e18c@sf-eve

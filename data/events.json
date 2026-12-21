@@ -1644,6 +1644,24 @@
     "added": "2026-11-09"
   },
   {
+    "id": "uromastyx-nekron-99-nomezee-a-night-of-alternative-and-exper-9512e5d3",
+    "title": "Uromastyx, Nekron 99, Nomezee: a night of alternative and experimental",
+    "start": "2027-01-01T20:00:00-08:00",
+    "end": null,
+    "venue": "Hotel Utah Saloon",
+    "address": "500 4th St, San Francisco, CA 94107",
+    "url": "https://wl.seetickets.us/event/uromastyx-nekron-99-nomezee/712925?afflky=HotelUtahSaloon",
+    "source": "venue:hotel-utah",
+    "tags": [
+      "music"
+    ],
+    "price": "$10",
+    "description": "Three local alternative and experimental acts in the tiny SoMa saloon on New Year's Day. A cheap, low-key first gig of the year; 21+.",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 18,
+    "added": "2026-12-21"
+  },
+  {
     "title": "The Board Walks: Walk & Talk About Life's Big Questions",
     "start": "2027-01-02T08:00:00-08:00",
     "end": "2027-01-02T10:30:00-08:00",
@@ -1738,6 +1756,25 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 17,
     "added": "2026-11-27"
+  },
+  {
+    "id": "5rhythms-sweat-your-prayers-with-majica-alba-the-city-waves-c4174863",
+    "title": "5Rhythms Sweat Your Prayers with Majica Alba (The City Waves)",
+    "start": "2027-01-03T09:00:00-08:00",
+    "end": "2027-01-03T10:45:00-08:00",
+    "venue": "ABADA-Capoeira San Francisco (The City Waves)",
+    "address": "3221 22nd St, San Francisco, CA 94110",
+    "url": "https://momence.com/s/141959852",
+    "source": "venue:the-city-waves",
+    "tags": [
+      "dance",
+      "community"
+    ],
+    "price": "$35",
+    "description": "The first Sunday-morning 5Rhythms practice of 2027: a facilitated wave through Flowing, Staccato, Chaos, Lyrical and Stillness, danced in community. Drop-ins welcome.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 22,
+    "added": "2026-12-21"
   },
   {
     "title": "Lindy in the Park: free swing dancing + beginner lesson",
@@ -2300,6 +2337,24 @@
     "added": "2026-12-20"
   },
   {
+    "id": "speed-dating-at-a-coffee-shop-ages-30-45-jigsaw-dating-d3933b06",
+    "title": "Speed dating at a coffee shop (ages 30-45), Jigsaw Dating",
+    "start": "2027-01-09T12:00:00-08:00",
+    "end": "2027-01-09T14:00:00-08:00",
+    "venue": "Sunset Commons",
+    "address": "1600 Irving St, San Francisco, CA 94122",
+    "url": "https://www.eventbrite.com/e/2006916320740",
+    "source": "listing:jigsaw-dating",
+    "tags": [
+      "community"
+    ],
+    "price": "$33.84",
+    "description": "Daytime speed dating for singles aged 30-45 in an Inner Sunset craft cafe, a calmer setting than the usual bar format.",
+    "neighbourhood": "Inner Sunset",
+    "cycle_minutes": 25,
+    "added": "2026-12-21"
+  },
+  {
     "id": "chinatown-sf-neon-walking-tour-e52ec6ce",
     "title": "Chinatown SF Neon Walking Tour",
     "start": "2027-01-09T16:30:00-08:00",
@@ -2543,6 +2598,24 @@
     "neighbourhood": "North Beach",
     "cycle_minutes": 18,
     "added": "2026-11-22"
+  },
+  {
+    "id": "jazz-nights-at-novela-free-monday-live-jazz-fac1a15e",
+    "title": "Jazz Nights at Novela (free Monday live jazz)",
+    "start": "2027-01-11T19:00:00-08:00",
+    "end": "2027-01-11T22:00:00-08:00",
+    "venue": "Novela",
+    "address": "662 Mission St, San Francisco, CA 94105",
+    "url": "https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425115127",
+    "source": "listing:novela",
+    "tags": [
+      "music"
+    ],
+    "price": "Free (no cover; RSVP on Eventbrite)",
+    "description": "A no-cover Monday night of live jazz in a book-themed SoMa cocktail bar. Walk-ins are welcome, so it is an easy Monday drop-in.",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 16,
+    "added": "2026-12-21"
   },
   {
     "id": "free-bluegrass-jam-concert-at-blondie-s-b9cecea6",
@@ -3413,6 +3486,24 @@
     "id": "berkeley-wednesday-contra-dance-the-flagstones-43b65fb3"
   },
   {
+    "id": "josh-conway-plum-in-the-pit-tour-bcc75ea8",
+    "title": "josh conway: plum in the pit tour",
+    "start": "2027-01-20T20:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/josh-conway/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "Singer-songwriter josh conway headlines the 500-capacity room on Divisadero, eight minutes from home. Doors 7:30pm, all ages.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-21"
+  },
+  {
     "id": "dona-murad-librae-omnivore-books-author-talk-7a85a31d",
     "title": "Dona Murad: Librae (Omnivore Books author talk)",
     "start": "2027-01-21T18:30:00-08:00",
@@ -3487,6 +3578,24 @@
     "added": "2026-11-11"
   },
   {
+    "id": "an-evening-with-the-stinkfoot-orchestra-with-napoleon-murphy-65992850",
+    "title": "An Evening with The Stinkfoot Orchestra, with Napoleon Murphy Brock",
+    "start": "2027-01-21T20:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/the-stinkfoot-orchestra/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "A large Frank Zappa tribute ensemble joined by Napoleon Murphy Brock, who sang and played sax in Zappa's 1970s bands. Partially seated; doors 7:30pm, 21+.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-21"
+  },
+  {
     "id": "judge-john-hodgman-road-court-sf-sketchfest-ce663e2a",
     "title": "Judge John Hodgman: Road Court! (SF Sketchfest)",
     "start": "2027-01-22T19:00:00-08:00",
@@ -3540,6 +3649,25 @@
     "cycle_minutes": 17,
     "added": "2026-10-30",
     "id": "fruition-something-more-the-final-tour-with-rainbow-girls-79b0a721"
+  },
+  {
+    "id": "sf-neo-futurists-the-infinite-wrench-30-plays-in-60-minutes-88028ade",
+    "title": "SF Neo-Futurists: The Infinite Wrench (30 plays in 60 minutes)",
+    "start": "2027-01-22T21:00:00-08:00",
+    "end": "2027-01-22T22:30:00-08:00",
+    "venue": "SF Neo-Futurists",
+    "address": "447 Minna St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/sf-neo-futurists-the-infinite-wrench-tickets-2005428661110",
+    "source": "venue:sf-neo-futurists",
+    "tags": [
+      "theatre",
+      "comedy"
+    ],
+    "price": null,
+    "description": "The Neo-Futurists race through 30 tiny original plays in an hour, in an order the audience chooses by shouting. Personal, political and very silly, in a small SoMa space.",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 14,
+    "added": "2026-12-21"
   },
   {
     "id": "fake-ted-talks-jonathan-coulton-janeane-garofalo-adam-savage-39dc6a63",
@@ -4236,6 +4364,25 @@
     "added": "2026-11-13"
   },
   {
+    "id": "mission-roxie-sf-neon-walking-tour-0c0f42b7",
+    "title": "Mission-Roxie SF Neon Walking Tour",
+    "start": "2027-01-30T17:30:00-08:00",
+    "end": "2027-01-30T19:00:00-08:00",
+    "venue": "Meet outside the Alamo Drafthouse New Mission",
+    "address": "2550 Mission St, San Francisco, CA 94110",
+    "url": "https://www.eventbrite.com/e/mission-roxie-sf-neon-walking-tour-130-tickets-2004694395903",
+    "source": "listing:sf-neon",
+    "tags": [
+      "outdoors",
+      "art"
+    ],
+    "price": null,
+    "description": "A dusk walk through the Mission's vintage theatre marquees and neon signs with the SF Neon guides, starting at the New Mission and taking in the Roxie.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2026-12-21"
+  },
+  {
     "title": "Stamptown at SF Sketchfest 2027, hosted by Zach Zucker",
     "start": "2027-01-30T19:00:00-08:00",
     "end": null,
@@ -4408,6 +4555,24 @@
     "added": "2026-11-24"
   },
   {
+    "id": "jazz-nights-at-novela-free-monday-live-jazz-8f3be4d2",
+    "title": "Jazz Nights at Novela (free Monday live jazz)",
+    "start": "2027-02-01T19:00:00-08:00",
+    "end": "2027-02-01T22:00:00-08:00",
+    "venue": "Novela",
+    "address": "662 Mission St, San Francisco, CA 94105",
+    "url": "https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425118136",
+    "source": "listing:novela",
+    "tags": [
+      "music"
+    ],
+    "price": "Free (no cover; RSVP on Eventbrite)",
+    "description": "A no-cover Monday night of live jazz in a book-themed SoMa cocktail bar. Walk-ins are welcome, so it is an easy Monday drop-in.",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 16,
+    "added": "2026-12-21"
+  },
+  {
     "id": "contact-improvisation-class-jam-at-the-castro-room-851fae3f",
     "title": "Contact Improvisation class + jam at The Castro Room",
     "start": "2027-02-01T19:45:00-08:00",
@@ -4521,6 +4686,24 @@
     "added": "2026-11-15"
   },
   {
+    "id": "nero-s-day-at-disneyland-with-switch-angel-cadbee90",
+    "title": "Nero's Day at Disneyland with Switch Angel",
+    "start": "2027-02-03T20:00:00-08:00",
+    "end": null,
+    "venue": "Great American Music Hall",
+    "address": "859 O'Farrell St, San Francisco, CA 94109",
+    "url": "https://wl.seetickets.us/event/neros-day-at-disneyland/713123?afflky=GreatAmericanMusicHall",
+    "source": "venue:great-american-music-hall",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "Oakland's frantic baroque-electronic project Nero's Day at Disneyland headlines the ornate Tenderloin hall, with Switch Angel. Doors 7pm.",
+    "neighbourhood": "Tenderloin",
+    "cycle_minutes": 8,
+    "added": "2026-12-21"
+  },
+  {
     "title": "Cécile McLorin Salvant",
     "start": "2027-02-04T19:30:00-08:00",
     "end": null,
@@ -4555,6 +4738,25 @@
     "neighbourhood": "Tenderloin",
     "cycle_minutes": 8,
     "added": "2026-11-11"
+  },
+  {
+    "id": "lotus-with-michael-wilbur-of-moon-hooch-c97a7cdb",
+    "title": "Lotus with Michael Wilbur (of Moon Hooch)",
+    "start": "2027-02-04T20:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/lotus/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music",
+      "dance"
+    ],
+    "price": null,
+    "description": "Instrumental jam-electronic band Lotus play a danceable set at the room on Divisadero, with Moon Hooch saxophonist Michael Wilbur opening. Doors 7:30pm, 21+.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-21"
   },
   {
     "id": "cory-doctorow-book-talk-in-conversation-with-wendy-liu-2b66e18c",
