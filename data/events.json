@@ -1576,7 +1576,7 @@
     "end": "2027-01-02T23:00:00-08:00",
     "venue": "Church of 8 Wheels",
     "address": "554 Fillmore St, San Francisco, CA 94117",
-    "url": "https://www.eventbrite.com/e/the-saturday-roller-disco-3rd-session-adults-7-pm-to-11-pm-tickets-1978867998453",
+    "url": "https://www.eventbrite.com/e/the-saturday-roller-disco-3rd-session-adults-only-7pm-to-11-pm-tickets-1978868495941",
     "source": "aggregator:eventbrite",
     "tags": [
       "sport",
@@ -2695,6 +2695,25 @@
     "added": "2026-12-20"
   },
   {
+    "id": "kim-shuck-s-poem-jam-celebrates-iranian-american-poets-10th--3b078e46",
+    "title": "Kim Shuck's Poem Jam celebrates Iranian American poets (10th anniversary)",
+    "start": "2027-01-14T18:00:00-08:00",
+    "end": "2027-01-14T19:15:00-08:00",
+    "venue": "San Francisco Main Library, Latino/Hispanic Community Room",
+    "address": "100 Larkin St, San Francisco, CA 94102",
+    "url": "https://sfpl.org/events/2027/01/14/performance-kim-shucks-poem-jam-celebrates-iranian-american-poets",
+    "source": "venue:sfpl",
+    "tags": [
+      "talk",
+      "community"
+    ],
+    "price": "Free",
+    "description": "Former San Francisco poet laureate Kim Shuck hosts the tenth-anniversary edition of her monthly Poem Jam, this time featuring Iranian American poets. Free and early enough to pair with something later.",
+    "neighbourhood": "Civic Center",
+    "cycle_minutes": 10,
+    "added": "2026-12-22"
+  },
+  {
     "id": "second-thursdays-figure-drawing-at-el-rio-sketchboard-co-db153cc5",
     "title": "Second Thursdays figure drawing at El Rio (Sketchboard Co.)",
     "start": "2027-01-14T18:30:00-08:00",
@@ -2749,6 +2768,25 @@
     "cycle_minutes": 8,
     "added": "2026-10-30",
     "id": "lsd-and-the-search-for-god-with-cryogeyser-6874123f"
+  },
+  {
+    "id": "go-tech-yourself-tech-pitch-comedy-show-at-endgames-94f515ae",
+    "title": "Go Tech Yourself: tech-pitch comedy show at Endgames",
+    "start": "2027-01-14T20:00:00-08:00",
+    "end": "2027-01-14T21:00:00-08:00",
+    "venue": "Endgames Improv Theater",
+    "address": "2989 Mission St, San Francisco, CA 94110",
+    "url": "https://www.eventbrite.com/e/go-tech-yourself-tickets-1993366270174",
+    "source": "venue:endgames-improv",
+    "tags": [
+      "comedy",
+      "tech"
+    ],
+    "price": "$17.35",
+    "description": "Comedians blind-pitch the worst tech and startup ideas they can invent, in a show that sends up the local industry. A small improv theatre in the Mission.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 24,
+    "added": "2026-12-22"
   },
   {
     "id": "cooking-class-authentic-asian-dumplings-cocusocial-7c64935a",
@@ -3372,6 +3410,43 @@
     "neighbourhood": "Noe Valley",
     "cycle_minutes": 25,
     "added": "2026-11-21"
+  },
+  {
+    "id": "new-directions-90-at-city-lights-87f74af4",
+    "title": "New Directions @ 90 at City Lights",
+    "start": "2027-01-21T19:00:00-08:00",
+    "end": "2027-01-21T20:30:00-08:00",
+    "venue": "City Lights Booksellers",
+    "address": "261 Columbus Ave, San Francisco, CA 94133",
+    "url": "https://citylights.com/events/new-directions-90/",
+    "source": "venue:city-lights",
+    "tags": [
+      "talk"
+    ],
+    "price": "Free",
+    "description": "City Lights marks 90 years of the independent publisher New Directions with readings and appearances from its editors and authors. In store, no registration needed.",
+    "neighbourhood": "North Beach",
+    "cycle_minutes": 18,
+    "added": "2026-12-22"
+  },
+  {
+    "id": "bay-curious-trivia-game-night-at-kqed-9daa2468",
+    "title": "Bay Curious Trivia Game Night at KQED",
+    "start": "2027-01-21T19:00:00-08:00",
+    "end": null,
+    "venue": "The Commons at KQED",
+    "address": "2601 Mariposa St, San Francisco, CA 94110",
+    "url": "https://www.kqed.org/event/7190/bay-curious-trivia-3",
+    "source": "venue:kqed",
+    "tags": [
+      "community",
+      "talk"
+    ],
+    "price": "$15",
+    "description": "Team trivia about Bay Area curiosities, hosted by the people behind the Bay Curious podcast. A sociable way to learn local lore as a newcomer.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2026-12-22"
   },
   {
     "id": "vijay-iyer-wadada-leo-smith-an-evening-of-duets-682f4146",
@@ -4046,6 +4121,44 @@
     "added": "2026-12-20"
   },
   {
+    "id": "landing-party-first-encounters-with-ai-at-gray-area-37c3ad05",
+    "title": "Landing Party: First Encounters with AI at Gray Area",
+    "start": "2027-01-28T19:00:00-08:00",
+    "end": "2027-01-28T21:00:00-08:00",
+    "venue": "Gray Area / Grand Theater",
+    "address": "2665 Mission St, San Francisco, CA 94110",
+    "url": "https://grayarea.org/event/landing-party-first-encounters-ai/",
+    "source": "venue:gray-area",
+    "tags": [
+      "talk",
+      "tech",
+      "art"
+    ],
+    "price": null,
+    "description": "Writers from the essay collection First Encounters with AI share a stage with the artists responding to their essays. Seated programme; doors 6:30pm, all ages.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 22,
+    "added": "2026-12-22"
+  },
+  {
+    "id": "the-friend-zone-fast-paced-improv-at-endgames-e8a49372",
+    "title": "the FRIEND ZONE: fast-paced improv at Endgames",
+    "start": "2027-01-28T19:00:00-08:00",
+    "end": "2027-01-28T20:00:00-08:00",
+    "venue": "Endgames Improv Theater",
+    "address": "2989 Mission St, San Francisco, CA 94110",
+    "url": "https://www.eventbrite.com/e/the-friend-zone-tickets-1984506664856",
+    "source": "venue:endgames-improv",
+    "tags": [
+      "comedy"
+    ],
+    "price": "$6.98",
+    "description": "An hour of quick improv comedy built from audience suggestions, at a price that makes it an easy weeknight punt.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 24,
+    "added": "2026-12-22"
+  },
+  {
     "title": "BD in the YUniverse: BD Wong performs Charles Yu stories",
     "start": "2027-01-28T19:30:00-08:00",
     "end": null,
@@ -4573,6 +4686,24 @@
     "id": "c-cile-mclorin-salvant-4edacc80"
   },
   {
+    "id": "trio-boh-mo-chamber-music-san-francisco-8be689d9",
+    "title": "Trio Bohémo (Chamber Music San Francisco)",
+    "start": "2027-02-04T19:30:00-08:00",
+    "end": null,
+    "venue": "Presidio Theatre",
+    "address": "99 Moraga Ave, San Francisco, CA 94129",
+    "url": "https://www.presidiotheatre.org/show-details/trio-bohemo",
+    "source": "venue:presidio-theatre",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "The Czech piano trio plays Dvořák, Christou and Brahms in the restored theatre on the Presidio Main Post.",
+    "neighbourhood": "Presidio",
+    "cycle_minutes": 18,
+    "added": "2026-12-22"
+  },
+  {
     "id": "ajj-at-great-american-music-hall-b9dcfb29",
     "title": "AJJ at Great American Music Hall",
     "start": "2027-02-04T20:00:00-08:00",
@@ -4627,6 +4758,44 @@
     "neighbourhood": "Inner Richmond",
     "cycle_minutes": 13,
     "added": "2026-12-20"
+  },
+  {
+    "id": "bay-area-all-stars-fort-mason-variety-show-kqed-live-6b6293b0",
+    "title": "Bay Area All-Stars: Fort Mason Variety Show (KQED Live)",
+    "start": "2027-02-05T19:00:00-08:00",
+    "end": null,
+    "venue": "Cowell Theater, Fort Mason Center",
+    "address": "2 Marina Blvd, San Francisco, CA 94123",
+    "url": "https://www.kqed.org/event/7202/bay-area-all-stars-fort-mason-variety-show",
+    "source": "venue:kqed",
+    "tags": [
+      "theatre",
+      "music",
+      "talk"
+    ],
+    "price": "$15-$50",
+    "description": "An old-school variety show for 50 years of culture at Fort Mason, with Pamela Z, poets Brenda Hillman and Robert Hass, chef Bryant Terry, comedian Marga Gomez and Smuin Ballet.",
+    "neighbourhood": "Fort Mason",
+    "cycle_minutes": 17,
+    "added": "2026-12-22"
+  },
+  {
+    "id": "daniel-lanois-trio-8c8f103e",
+    "title": "Daniel Lanois Trio",
+    "start": "2027-02-05T19:30:00-08:00",
+    "end": null,
+    "venue": "Presidio Theatre",
+    "address": "99 Moraga Ave, San Francisco, CA 94129",
+    "url": "https://www.presidiotheatre.org/show-details/daniel-lanois-trio",
+    "source": "venue:presidio-theatre",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "The seven-time Grammy-winning producer and songwriter behind records by U2, Bob Dylan and Emmylou Harris plays his own atmospheric music with a trio.",
+    "neighbourhood": "Presidio",
+    "cycle_minutes": 18,
+    "added": "2026-12-22"
   },
   {
     "id": "bachata-lab-friday-bachata-classes-3-levels-social-a055d717",

@@ -1271,10 +1271,10 @@ SUMMARY:Saturday adult roller disco at the Church of 8 Wheels
 DESCRIPTION:The adults-only Saturday night session of SF's roller disco in
   a former church\, four hours of funk and disco on wheels. It's an easy f
  irst Saturday of the year.\nPrice: $24.13\nhttps://www.eventbrite.com/e/t
- he-saturday-roller-disco-3rd-session-adults-7-pm-to-11-pm-tickets-1978867
- 998453
+ he-saturday-roller-disco-3rd-session-adults-only-7pm-to-11-pm-tickets-197
+ 8868495941
 URL:https://www.eventbrite.com/e/the-saturday-roller-disco-3rd-session-adu
- lts-7-pm-to-11-pm-tickets-1978867998453
+ lts-only-7pm-to-11-pm-tickets-1978868495941
 LOCATION:Church of 8 Wheels\, 554 Fillmore St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
@@ -2149,6 +2149,24 @@ URL:https://luma.com/um4zzst9
 LOCATION:The Love Potion Library\, 284 Noe St\, San Francisco\, CA 94114
 END:VEVENT
 BEGIN:VEVENT
+UID:kim-shuck-s-poem-jam-celebrates-iranian-american-poets-10th--3b078e46@
+ sf-events
+DTSTAMP:20270115T020000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T031500Z
+SUMMARY:Kim Shuck's Poem Jam celebrates Iranian American poets (10th anniv
+ ersary)
+DESCRIPTION:Former San Francisco poet laureate Kim Shuck hosts the tenth-a
+ nniversary edition of her monthly Poem Jam\, this time featuring Iranian 
+ American poets. Free and early enough to pair with something later.\nPric
+ e: Free\nhttps://sfpl.org/events/2027/01/14/performance-kim-shucks-poem-j
+ am-celebrates-iranian-american-poets
+URL:https://sfpl.org/events/2027/01/14/performance-kim-shucks-poem-jam-cel
+ ebrates-iranian-american-poets
+LOCATION:San Francisco Main Library\, Latino/Hispanic Community Room\, 100
+  Larkin St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:second-thursdays-figure-drawing-at-el-rio-sketchboard-co-db153cc5@sf-e
  vents
 DTSTAMP:20270115T023000Z
@@ -2192,6 +2210,20 @@ URL:https://wl.seetickets.us/event/lsd-and-the-search-for-god/704583?afflk
  y=GreatAmericanMusicHall
 LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
+END:VEVENT
+BEGIN:VEVENT
+UID:go-tech-yourself-tech-pitch-comedy-show-at-endgames-94f515ae@sf-events
+DTSTAMP:20270115T040000Z
+DTSTART:20270115T040000Z
+DTEND:20270115T050000Z
+SUMMARY:Go Tech Yourself: tech-pitch comedy show at Endgames
+DESCRIPTION:Comedians blind-pitch the worst tech and startup ideas they ca
+ n invent\, in a show that sends up the local industry. A small improv the
+ atre in the Mission.\nPrice: $17.35\nhttps://www.eventbrite.com/e/go-tech
+ -yourself-tickets-1993366270174
+URL:https://www.eventbrite.com/e/go-tech-yourself-tickets-1993366270174
+LOCATION:Endgames Improv Theater\, 2989 Mission St\, San Francisco\, CA 94
+ 110
 END:VEVENT
 BEGIN:VEVENT
 UID:cooking-class-authentic-asian-dumplings-cocusocial-7c64935a@sf-events
@@ -2690,6 +2722,33 @@ URL:https://omnivorebooks.myshopify.com/products/dona-murad-author-event-l
  ibrae-third-culture-recipes-from-a-cult-new-york-bakery
 LOCATION:Omnivore Books on Food\, 3885A Cesar Chavez St\, San Francisco\, 
  CA 94131
+END:VEVENT
+BEGIN:VEVENT
+UID:new-directions-90-at-city-lights-87f74af4@sf-events
+DTSTAMP:20270122T030000Z
+DTSTART:20270122T030000Z
+DTEND:20270122T043000Z
+SUMMARY:New Directions @ 90 at City Lights
+DESCRIPTION:City Lights marks 90 years of the independent publisher New Di
+ rections with readings and appearances from its editors and authors. In s
+ tore\, no registration needed.\nPrice: Free\nhttps://citylights.com/event
+ s/new-directions-90/
+URL:https://citylights.com/events/new-directions-90/
+LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
+ 4133
+END:VEVENT
+BEGIN:VEVENT
+UID:bay-curious-trivia-game-night-at-kqed-9daa2468@sf-events
+DTSTAMP:20270122T030000Z
+DTSTART:20270122T030000Z
+DTEND:20270122T050000Z
+SUMMARY:Bay Curious Trivia Game Night at KQED
+DESCRIPTION:Team trivia about Bay Area curiosities\, hosted by the people 
+ behind the Bay Curious podcast. A sociable way to learn local lore as a n
+ ewcomer.\nPrice: $15\nhttps://www.kqed.org/event/7190/bay-curious-trivia-
+ 3
+URL:https://www.kqed.org/event/7190/bay-curious-trivia-3
+LOCATION:The Commons at KQED\, 2601 Mariposa St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:vijay-iyer-wadada-leo-smith-an-evening-of-duets-682f4146@sf-events
@@ -3226,6 +3285,33 @@ URL:https://www.eventbrite.com/e/dictator-for-a-day-a-special-screening-ti
 LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
+UID:landing-party-first-encounters-with-ai-at-gray-area-37c3ad05@sf-events
+DTSTAMP:20270129T030000Z
+DTSTART:20270129T030000Z
+DTEND:20270129T050000Z
+SUMMARY:Landing Party: First Encounters with AI at Gray Area
+DESCRIPTION:Writers from the essay collection First Encounters with AI sha
+ re a stage with the artists responding to their essays. Seated programme\
+ ; doors 6:30pm\, all ages.\nhttps://grayarea.org/event/landing-party-firs
+ t-encounters-ai/
+URL:https://grayarea.org/event/landing-party-first-encounters-ai/
+LOCATION:Gray Area / Grand Theater\, 2665 Mission St\, San Francisco\, CA 
+ 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:the-friend-zone-fast-paced-improv-at-endgames-e8a49372@sf-events
+DTSTAMP:20270129T030000Z
+DTSTART:20270129T030000Z
+DTEND:20270129T040000Z
+SUMMARY:the FRIEND ZONE: fast-paced improv at Endgames
+DESCRIPTION:An hour of quick improv comedy built from audience suggestions
+ \, at a price that makes it an easy weeknight punt.\nPrice: $6.98\nhttps:
+ //www.eventbrite.com/e/the-friend-zone-tickets-1984506664856
+URL:https://www.eventbrite.com/e/the-friend-zone-tickets-1984506664856
+LOCATION:Endgames Improv Theater\, 2989 Mission St\, San Francisco\, CA 94
+ 110
+END:VEVENT
+BEGIN:VEVENT
 UID:bd-in-the-yuniverse-bd-wong-performs-charles-yu-stories-0ae14ba7@sf-ev
  ents
 DTSTAMP:20270129T033000Z
@@ -3632,6 +3718,18 @@ LOCATION:SFJAZZ Center\, Miner Auditorium\, 201 Franklin St\, San Francisc
  o\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
+UID:trio-boh-mo-chamber-music-san-francisco-8be689d9@sf-events
+DTSTAMP:20270205T033000Z
+DTSTART:20270205T033000Z
+DTEND:20270205T053000Z
+SUMMARY:Trio Bohémo (Chamber Music San Francisco)
+DESCRIPTION:The Czech piano trio plays Dvořák\, Christou and Brahms in t
+ he restored theatre on the Presidio Main Post.\nhttps://www.presidiotheat
+ re.org/show-details/trio-bohemo
+URL:https://www.presidiotheatre.org/show-details/trio-bohemo
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco\, CA 94129
+END:VEVENT
+BEGIN:VEVENT
 UID:ajj-at-great-american-music-hall-b9dcfb29@sf-events
 DTSTAMP:20270205T040000Z
 DTSTART:20270205T040000Z
@@ -3674,6 +3772,35 @@ DESCRIPTION:Cory Doctorow\, author of Enshittification and The Reverse Cen
 URL:https://blog.archive.org/event/cory-doctorow-book-talk-in-conversation
  -with-wendy-liu/
 LOCATION:Internet Archive\, 300 Funston Ave\, San Francisco\, CA 94118
+END:VEVENT
+BEGIN:VEVENT
+UID:bay-area-all-stars-fort-mason-variety-show-kqed-live-6b6293b0@sf-event
+ s
+DTSTAMP:20270206T030000Z
+DTSTART:20270206T030000Z
+DTEND:20270206T050000Z
+SUMMARY:Bay Area All-Stars: Fort Mason Variety Show (KQED Live)
+DESCRIPTION:An old-school variety show for 50 years of culture at Fort Mas
+ on\, with Pamela Z\, poets Brenda Hillman and Robert Hass\, chef Bryant T
+ erry\, comedian Marga Gomez and Smuin Ballet.\nPrice: $15-$50\nhttps://ww
+ w.kqed.org/event/7202/bay-area-all-stars-fort-mason-variety-show
+URL:https://www.kqed.org/event/7202/bay-area-all-stars-fort-mason-variety-
+ show
+LOCATION:Cowell Theater\, Fort Mason Center\, 2 Marina Blvd\, San Francisc
+ o\, CA 94123
+END:VEVENT
+BEGIN:VEVENT
+UID:daniel-lanois-trio-8c8f103e@sf-events
+DTSTAMP:20270206T033000Z
+DTSTART:20270206T033000Z
+DTEND:20270206T053000Z
+SUMMARY:Daniel Lanois Trio
+DESCRIPTION:The seven-time Grammy-winning producer and songwriter behind r
+ ecords by U2\, Bob Dylan and Emmylou Harris plays his own atmospheric mus
+ ic with a trio.\nhttps://www.presidiotheatre.org/show-details/daniel-lano
+ is-trio
+URL:https://www.presidiotheatre.org/show-details/daniel-lanois-trio
+LOCATION:Presidio Theatre\, 99 Moraga Ave\, San Francisco\, CA 94129
 END:VEVENT
 BEGIN:VEVENT
 UID:bachata-lab-friday-bachata-classes-3-levels-social-a055d717@sf-events
