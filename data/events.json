@@ -243,6 +243,25 @@
     "id": "woodchopper-s-ball-live-band-swing-night-55863843"
   },
   {
+    "id": "mission-city-swing-last-west-coast-swing-dance-of-2026-drop--d450e80a",
+    "title": "Mission City Swing: last West Coast Swing dance of 2026 (drop-in classes)",
+    "start": "2026-12-23T19:00:00-08:00",
+    "end": "2026-12-24T00:00:00-08:00",
+    "venue": "Mission City Swing (Russian Center of San Francisco)",
+    "address": "2460 Sutter St, San Francisco, CA 94115",
+    "url": "https://missioncityswing.com/classes/upcoming-class-and-event-schedule/",
+    "source": "venue:mission-city-swing",
+    "tags": [
+      "dance",
+      "class"
+    ],
+    "price": null,
+    "description": "The weekly West Coast Swing night three minutes from home closes the year with drop-in classes at 7pm and 8pm instead of the usual series, then social dancing from 9pm to midnight. The dance is open to everyone.",
+    "neighbourhood": "Lower Pacific Heights",
+    "cycle_minutes": 3,
+    "added": "2026-12-23"
+  },
+  {
     "title": "A Cathedral Christmas (Grace Cathedral Choir of Men and Boys)",
     "start": "2026-12-23T19:30:00-08:00",
     "end": "2026-12-23T21:00:00-08:00",
@@ -456,7 +475,7 @@
       "community",
       "food"
     ],
-    "price": "Free (register; 75 places)",
+    "price": "Free (registration full)",
     "description": "A Christmas Day potluck lunch open to neighbours and newcomers ('everyone is welcome at our table'), with ham, cookies and hot drinks provided. Bringing a side dish is optional, and you need to register ahead because the hall holds 75.",
     "neighbourhood": "Duboce Triangle",
     "cycle_minutes": 12,
@@ -2527,6 +2546,25 @@
     "added": "2026-11-22"
   },
   {
+    "id": "mission-city-swing-new-6-week-west-coast-swing-series-starts-cfba3375",
+    "title": "Mission City Swing: new 6-week West Coast Swing series starts (beginners welcome)",
+    "start": "2027-01-13T20:00:00-08:00",
+    "end": "2027-01-14T00:00:00-08:00",
+    "venue": "Mission City Swing (Russian Center of San Francisco)",
+    "address": "2460 Sutter St, San Francisco, CA 94115",
+    "url": "https://missioncityswing.com/classes/upcoming-class-and-event-schedule/",
+    "source": "venue:mission-city-swing",
+    "tags": [
+      "dance",
+      "class"
+    ],
+    "price": null,
+    "description": "Week 1 of the January-February series: the Fundamentals class for complete beginners runs 8-9pm and can be tried as a drop-in this week only, followed by social dancing 9pm to midnight. Three minutes from home, no partner needed.",
+    "neighbourhood": "Lower Pacific Heights",
+    "cycle_minutes": 3,
+    "added": "2026-12-23"
+  },
+  {
     "id": "mid-week-merriment-skate-rivals-on-ice-at-union-square-de20ecb9",
     "title": "Mid-Week Merriment skate: Rivals on Ice at Union Square",
     "start": "2027-01-13T20:30:00-08:00",
@@ -2827,6 +2865,25 @@
     "added": "2026-11-11"
   },
   {
+    "id": "irish-musicians-for-meca-all-day-benefit-concert-3875bc04",
+    "title": "Irish Musicians for MECA: all-day benefit concert",
+    "start": "2027-01-16T14:00:00-08:00",
+    "end": "2027-01-16T23:00:00-08:00",
+    "venue": "United Irish Cultural Center",
+    "address": "2700 45th Ave, San Francisco, CA 94116",
+    "url": "https://irishcentersf.org/event/irish-musicians-for-meca/",
+    "source": "venue:united-irish-cultural-center",
+    "tags": [
+      "music",
+      "community"
+    ],
+    "price": null,
+    "description": "A special fundraising concert that brings together a large gathering of Irish musicians for an afternoon and evening of traditional music. Out by the zoo: take the L Taraval or allow 45 minutes by bike.",
+    "neighbourhood": "Outer Sunset",
+    "cycle_minutes": 45,
+    "added": "2026-12-23"
+  },
+  {
     "title": "Social & Economic Justice Music and the Arts Festival: evening concert",
     "start": "2027-01-16T19:00:00-08:00",
     "end": null,
@@ -2864,6 +2921,25 @@
     "cycle_minutes": 8,
     "added": "2026-10-31",
     "id": "the-16th-annual-bowie-bash-night-2-band-picks-e9b70c31"
+  },
+  {
+    "id": "sf-folk-music-club-musical-meeting-in-person-singaround-7a8b3a8b",
+    "title": "SF Folk Music Club musical meeting (in-person singaround)",
+    "start": "2027-01-17T13:00:00-08:00",
+    "end": "2027-01-17T17:00:00-08:00",
+    "venue": "San Francisco Folk Music Club",
+    "address": "2001 Oak St, San Francisco, CA 94117",
+    "url": "https://www.sffmc.org/musical-meetings/",
+    "source": "listing:sffmc-folk-calendar",
+    "tags": [
+      "music",
+      "community"
+    ],
+    "price": null,
+    "description": "The folk club's in-person musical meeting: a Sunday afternoon of group singing and acoustic music at 2001 Oak St, by the Panhandle. Check the club's page for the format and what to bring.",
+    "neighbourhood": "Haight-Ashbury",
+    "cycle_minutes": 14,
+    "added": "2026-12-23"
   },
   {
     "id": "contact-improvisation-class-with-dai-wei-at-odc-44906eab",
@@ -3655,6 +3731,25 @@
     "added": "2026-11-23"
   },
   {
+    "id": "tea-mindfulness-workshop-at-tap-twice-tea-ee13c8e1",
+    "title": "Tea & Mindfulness Workshop at Tap Twice Tea",
+    "start": "2027-01-24T13:30:00-08:00",
+    "end": "2027-01-24T15:00:00-08:00",
+    "venue": "Tap Twice Tea",
+    "address": "2822 22nd St, San Francisco, CA 94110",
+    "url": "https://www.eventbrite.com/e/tea-mindfulness-workshop-tickets-2004749515768",
+    "source": "listing:tap-twice-tea",
+    "tags": [
+      "workshop",
+      "food"
+    ],
+    "price": "$71.21",
+    "description": "A small guided session that uses tea preparation and tasting as a mindfulness practice, at the Mission tea studio. A quiet, hands-on Sunday afternoon.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 23,
+    "added": "2026-12-23"
+  },
+  {
     "id": "angela-autumn-throwin-bo-s-live-music-at-the-4-star-3ff24b21",
     "title": "Angela Autumn (Throwin' Bo's live music at the 4 Star)",
     "start": "2027-01-24T20:00:00-08:00",
@@ -3818,6 +3913,24 @@
     "neighbourhood": "Financial District",
     "cycle_minutes": 17,
     "added": "2026-12-20"
+  },
+  {
+    "id": "youth-fountain-with-relate-715db126",
+    "title": "Youth Fountain with Relate",
+    "start": "2027-01-26T20:00:00-08:00",
+    "end": null,
+    "venue": "Café du Nord",
+    "address": "2174 Market St, San Francisco, CA 94114",
+    "url": "https://cafedunord.com/shows/2027-01-26-youth-fountain",
+    "source": "venue:cafe-du-nord",
+    "tags": [
+      "music"
+    ],
+    "price": "$28.30",
+    "description": "Vancouver emo and pop-punk project Youth Fountain plays the small basement room at Café du Nord, with Relate opening. Doors 7pm, all ages.",
+    "neighbourhood": "Upper Market",
+    "cycle_minutes": 13,
+    "added": "2026-12-23"
   },
   {
     "title": "Woodchopper's Ball: live-band swing night",
@@ -4537,6 +4650,24 @@
     "added": "2026-12-21"
   },
   {
+    "id": "mission-city-swing-wednesday-west-coast-swing-dance-ce1c7f78",
+    "title": "Mission City Swing: Wednesday West Coast Swing dance",
+    "start": "2027-02-03T21:00:00-08:00",
+    "end": "2027-02-04T00:00:00-08:00",
+    "venue": "Mission City Swing (Russian Center of San Francisco)",
+    "address": "2460 Sutter St, San Francisco, CA 94115",
+    "url": "https://missioncityswing.com/classes/upcoming-class-and-event-schedule/",
+    "source": "venue:mission-city-swing",
+    "tags": [
+      "dance"
+    ],
+    "price": null,
+    "description": "The weekly West Coast Swing social, open to everyone from 9pm to midnight after the series classes (week 4 of the January-February series). Three minutes from home.",
+    "neighbourhood": "Lower Pacific Heights",
+    "cycle_minutes": 3,
+    "added": "2026-12-23"
+  },
+  {
     "title": "Cécile McLorin Salvant",
     "start": "2027-02-04T19:30:00-08:00",
     "end": null,
@@ -4796,6 +4927,24 @@
     "neighbourhood": "Castro",
     "cycle_minutes": 16,
     "added": "2026-11-11"
+  },
+  {
+    "id": "dopamine-drive-odds-ends-end-at-kilowatt-free-d4cc312d",
+    "title": "Dopamine Drive, Odds & Ends, End at Kilowatt (free)",
+    "start": "2027-02-07T19:00:00-08:00",
+    "end": null,
+    "venue": "Kilowatt",
+    "address": "3160 16th St, San Francisco, CA 94103",
+    "url": "http://www.foopee.com/punk/the-list/by-date.6.html",
+    "source": "listing:the-list",
+    "tags": [
+      "music"
+    ],
+    "price": "Free",
+    "description": "A free Sunday-evening three-band bill at the Mission dive that hosted the first Noise Pop. 21+; listed on The List, so check the bar's page nearer the date.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-23"
   },
   {
     "id": "salsacrazy-mondays-salsa-lesson-salsa-bachata-dancing-fa90192e",

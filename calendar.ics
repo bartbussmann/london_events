@@ -195,6 +195,24 @@ URL:https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-
 LOCATION:Verdi Club\, 2424 Mariposa St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:mission-city-swing-last-west-coast-swing-dance-of-2026-drop--d450e80a@
+ sf-events
+DTSTAMP:20261224T030000Z
+DTSTART:20261224T030000Z
+DTEND:20261224T080000Z
+SUMMARY:Mission City Swing: last West Coast Swing dance of 2026 (drop-in c
+ lasses)
+DESCRIPTION:The weekly West Coast Swing night three minutes from home clos
+ es the year with drop-in classes at 7pm and 8pm instead of the usual seri
+ es\, then social dancing from 9pm to midnight. The dance is open to every
+ one.\nhttps://missioncityswing.com/classes/upcoming-class-and-event-sched
+ ule/
+URL:https://missioncityswing.com/classes/upcoming-class-and-event-schedule
+ /
+LOCATION:Mission City Swing (Russian Center of San Francisco)\, 2460 Sutte
+ r St\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:a-cathedral-christmas-grace-cathedral-choir-of-men-and-boys-b226edbe@s
  f-events
 DTSTAMP:20261224T033000Z
@@ -374,8 +392,8 @@ SUMMARY:Community Christmas Potluck at St. Francis Lutheran Church
 DESCRIPTION:A Christmas Day potluck lunch open to neighbours and newcomers
   ('everyone is welcome at our table')\, with ham\, cookies and hot drinks
   provided. Bringing a side dish is optional\, and you need to register ah
- ead because the hall holds 75.\nPrice: Free (register\; 75 places)\nhttps
- ://www.eventbrite.com/e/community-christmas-potluck-tickets-2004328918751
+ ead because the hall holds 75.\nPrice: Free (registration full)\nhttps://
+ www.eventbrite.com/e/community-christmas-potluck-tickets-2004328918751
 URL:https://www.eventbrite.com/e/community-christmas-potluck-tickets-20043
  28918751
 LOCATION:St. Francis Lutheran Church (Parish Hall)\, 152 Church St\, San F
@@ -2019,6 +2037,24 @@ LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
  4133
 END:VEVENT
 BEGIN:VEVENT
+UID:mission-city-swing-new-6-week-west-coast-swing-series-starts-cfba3375@
+ sf-events
+DTSTAMP:20270114T040000Z
+DTSTART:20270114T040000Z
+DTEND:20270114T080000Z
+SUMMARY:Mission City Swing: new 6-week West Coast Swing series starts (beg
+ inners welcome)
+DESCRIPTION:Week 1 of the January-February series: the Fundamentals class 
+ for complete beginners runs 8-9pm and can be tried as a drop-in this week
+  only\, followed by social dancing 9pm to midnight. Three minutes from ho
+ me\, no partner needed.\nhttps://missioncityswing.com/classes/upcoming-cl
+ ass-and-event-schedule/
+URL:https://missioncityswing.com/classes/upcoming-class-and-event-schedule
+ /
+LOCATION:Mission City Swing (Russian Center of San Francisco)\, 2460 Sutte
+ r St\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:mid-week-merriment-skate-rivals-on-ice-at-union-square-de20ecb9@sf-eve
  nts
 DTSTAMP:20270114T043000Z
@@ -2263,6 +2299,20 @@ URL:https://ybca.org/event/burning-an-illusion-world-of-black-film-1-16-27
 LOCATION:YBCA Screening Room\, 701 Mission St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
+UID:irish-musicians-for-meca-all-day-benefit-concert-3875bc04@sf-events
+DTSTAMP:20270116T220000Z
+DTSTART:20270116T220000Z
+DTEND:20270117T070000Z
+SUMMARY:Irish Musicians for MECA: all-day benefit concert
+DESCRIPTION:A special fundraising concert that brings together a large gat
+ hering of Irish musicians for an afternoon and evening of traditional mus
+ ic. Out by the zoo: take the L Taraval or allow 45 minutes by bike.\nhttp
+ s://irishcentersf.org/event/irish-musicians-for-meca/
+URL:https://irishcentersf.org/event/irish-musicians-for-meca/
+LOCATION:United Irish Cultural Center\, 2700 45th Ave\, San Francisco\, CA
+  94116
+END:VEVENT
+BEGIN:VEVENT
 UID:social-economic-justice-music-and-the-arts-festival-evening--93a93242@
  sf-events
 DTSTAMP:20270117T030000Z
@@ -2292,6 +2342,21 @@ URL:https://wl.seetickets.us/event/the-16th-annual-bowie-bash/707831?afflk
  y=GreatAmericanMusicHall
 LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-folk-music-club-musical-meeting-in-person-singaround-7a8b3a8b@sf-ev
+ ents
+DTSTAMP:20270117T210000Z
+DTSTART:20270117T210000Z
+DTEND:20270118T010000Z
+SUMMARY:SF Folk Music Club musical meeting (in-person singaround)
+DESCRIPTION:The folk club's in-person musical meeting: a Sunday afternoon 
+ of group singing and acoustic music at 2001 Oak St\, by the Panhandle. Ch
+ eck the club's page for the format and what to bring.\nhttps://www.sffmc.
+ org/musical-meetings/
+URL:https://www.sffmc.org/musical-meetings/
+LOCATION:San Francisco Folk Music Club\, 2001 Oak St\, San Francisco\, CA 
+ 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:contact-improvisation-class-with-dai-wei-at-odc-44906eab@sf-events
@@ -2922,6 +2987,20 @@ LOCATION:BATS Annex\, Fort Mason Center\, 2 Marina Blvd\, Bldg B\, San Fra
  ncisco\, CA 94123
 END:VEVENT
 BEGIN:VEVENT
+UID:tea-mindfulness-workshop-at-tap-twice-tea-ee13c8e1@sf-events
+DTSTAMP:20270124T213000Z
+DTSTART:20270124T213000Z
+DTEND:20270124T230000Z
+SUMMARY:Tea & Mindfulness Workshop at Tap Twice Tea
+DESCRIPTION:A small guided session that uses tea preparation and tasting a
+ s a mindfulness practice\, at the Mission tea studio. A quiet\, hands-on 
+ Sunday afternoon.\nPrice: $71.21\nhttps://www.eventbrite.com/e/tea-mindfu
+ lness-workshop-tickets-2004749515768
+URL:https://www.eventbrite.com/e/tea-mindfulness-workshop-tickets-20047495
+ 15768
+LOCATION:Tap Twice Tea\, 2822 22nd St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
 UID:angela-autumn-throwin-bo-s-live-music-at-the-4-star-3ff24b21@sf-events
 DTSTAMP:20270125T040000Z
 DTSTART:20270125T040000Z
@@ -3054,6 +3133,19 @@ DESCRIPTION:San Francisco's home-grown sketch company marks 30 years with
 URL:http://sfsketchfest2027.sched.com/event/c34fb336fd899b55ca5eb188d8d243
  10
 LOCATION:Barbary Stage\, 215 Jackson St\, San Francisco\, CA 94111
+END:VEVENT
+BEGIN:VEVENT
+UID:youth-fountain-with-relate-715db126@sf-events
+DTSTAMP:20270127T040000Z
+DTSTART:20270127T040000Z
+DTEND:20270127T060000Z
+SUMMARY:Youth Fountain with Relate
+DESCRIPTION:Vancouver emo and pop-punk project Youth Fountain plays the sm
+ all basement room at Café du Nord\, with Relate opening. Doors 7pm\, all
+  ages.\nPrice: $28.30\nhttps://cafedunord.com/shows/2027-01-26-youth-foun
+ tain
+URL:https://cafedunord.com/shows/2027-01-26-youth-fountain
+LOCATION:Café du Nord\, 2174 Market St\, San Francisco\, CA 94114
 END:VEVENT
 BEGIN:VEVENT
 UID:woodchopper-s-ball-live-band-swing-night-c9c122f3@sf-events
@@ -3603,6 +3695,21 @@ LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
 END:VEVENT
 BEGIN:VEVENT
+UID:mission-city-swing-wednesday-west-coast-swing-dance-ce1c7f78@sf-events
+DTSTAMP:20270204T050000Z
+DTSTART:20270204T050000Z
+DTEND:20270204T080000Z
+SUMMARY:Mission City Swing: Wednesday West Coast Swing dance
+DESCRIPTION:The weekly West Coast Swing social\, open to everyone from 9pm
+  to midnight after the series classes (week 4 of the January-February ser
+ ies). Three minutes from home.\nhttps://missioncityswing.com/classes/upco
+ ming-class-and-event-schedule/
+URL:https://missioncityswing.com/classes/upcoming-class-and-event-schedule
+ /
+LOCATION:Mission City Swing (Russian Center of San Francisco)\, 2460 Sutte
+ r St\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:c-cile-mclorin-salvant-4edacc80@sf-events
 DTSTAMP:20270205T033000Z
 DTSTART:20270205T033000Z
@@ -3797,6 +3904,19 @@ DESCRIPTION:The Montreal indie-rock band behind Apologies to the Queen Mar
  ade
 URL:https://thecastro.com/events/wolf-parade
 LOCATION:Castro Theatre\, 429 Castro St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
+UID:dopamine-drive-odds-ends-end-at-kilowatt-free-d4cc312d@sf-events
+DTSTAMP:20270208T030000Z
+DTSTART:20270208T030000Z
+DTEND:20270208T050000Z
+SUMMARY:Dopamine Drive\, Odds & Ends\, End at Kilowatt (free)
+DESCRIPTION:A free Sunday-evening three-band bill at the Mission dive that
+  hosted the first Noise Pop. 21+\; listed on The List\, so check the bar'
+ s page nearer the date.\nPrice: Free\nhttp://www.foopee.com/punk/the-list
+ /by-date.6.html
+URL:http://www.foopee.com/punk/the-list/by-date.6.html
+LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
 UID:salsacrazy-mondays-salsa-lesson-salsa-bachata-dancing-fa90192e@sf-even
