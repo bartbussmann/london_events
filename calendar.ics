@@ -239,9 +239,9 @@ SUMMARY:A Christmas Swingin' Spectacular with Lavay Smith & Her Red Hot Sk
  illet Lickers
 DESCRIPTION:SF's favourite swing band (eight pieces\, four horns) plays a 
  Christmas Eve show in the downtown blues club. It's a festive\, non-club 
- option for the evening.\nPrice: $39.11-$65.75\nhttps://www.eventbrite.com
- /e/a-christmas-swingin-spectacular-with-lavay-smith-and-her-red-hot-skill
- et-lickers-tickets-2001809921362
+ option for the evening.\nPrice: $39.11-$65.75 (sold out)\nhttps://www.eve
+ ntbrite.com/e/a-christmas-swingin-spectacular-with-lavay-smith-and-her-re
+ d-hot-skillet-lickers-tickets-2001809921362
 URL:https://www.eventbrite.com/e/a-christmas-swingin-spectacular-with-lava
  y-smith-and-her-red-hot-skillet-lickers-tickets-2001809921362
 LOCATION:Biscuits & Blues\, 401 Mason St\, San Francisco\, CA 94102
@@ -262,20 +262,6 @@ URL:https://wl.seetickets.us/event/oakland-interfaith-gospel-choir-early-s
  how/705284?afflky=GreatAmericanMusicHall
 LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
-END:VEVENT
-BEGIN:VEVENT
-UID:milonga-malevaje-christmas-eve-tango-994d22c1@sf-events
-DTSTAMP:20261225T040000Z
-DTSTART:20261225T040000Z
-DTEND:20261225T073000Z
-SUMMARY:Milonga Malevaje (Christmas Eve tango)
-DESCRIPTION:The Verdi Club's weekly Thursday Argentine tango milonga on it
- s big hardwood floor. It's still listed on Christmas Eve\, so it's an opt
- ion for anyone staying in town over the holidays.\nPrice: $20\nhttps://ww
- w.verdiclub.net/events/milonga-malevaje-78-2-2-2-2/2026-12-24/
-URL:https://www.verdiclub.net/events/milonga-malevaje-78-2-2-2-2/2026-12-2
- 4/
-LOCATION:Verdi Club\, 2424 Mariposa St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-interfaith-gospel-choir-christmas-eve-late-show-30a44fb7@sf-ev
@@ -374,6 +360,21 @@ DESCRIPTION:The 34th year of Jewish stand-up on Christmas in a Chinese res
 URL:https://www.cityboxoffice.com/KungPao
 LOCATION:Imperial Palace Restaurant\, 818 Washington St\, San Francisco\, 
  CA 94108
+END:VEVENT
+BEGIN:VEVENT
+UID:marshall-law-band-christmas-night-blues-show-8001850d@sf-events
+DTSTAMP:20261226T050000Z
+DTSTART:20261226T050000Z
+DTEND:20261226T093000Z
+SUMMARY:Marshall Law Band: Christmas night blues show
+DESCRIPTION:A live blues band on Christmas night at the Fillmore club two 
+ minutes from home\, for anyone in town without family plans. Doors 8pm\, 
+ music from 9pm until about 1:30am\; 21+.\nPrice: $10\nhttps://boomboomroo
+ m.com/event/marshall-law-band-x-mas-night-blues-show/client-club-demo/san
+ -francisco-california/
+URL:https://boomboomroom.com/event/marshall-law-band-x-mas-night-blues-sho
+ w/client-club-demo/san-francisco-california/
+LOCATION:Boom Boom Room\, 1601 Fillmore St\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
 UID:the-board-walks-walk-talk-about-life-s-big-questions-ec695e7d@sf-event
@@ -1118,6 +1119,24 @@ DESCRIPTION:The New Orleans brass-funk institution plays a full evening fo
  m/music/
 URL:https://thechapelsf.com/music/
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:starchild-jr-the-p-fam-jam-with-parliament-funkadelic-alumni-2b674bcd@
+ sf-events
+DTSTAMP:20270103T053000Z
+DTSTART:20270103T053000Z
+DTEND:20270103T100000Z
+SUMMARY:Starchild Jr. & The P Fam Jam\, with Parliament-Funkadelic alumni
+DESCRIPTION:A P-Funk jam led by Starchild Jr. with Michael "Kidd Funkadeli
+ c" Hampton\, Lige Curry and Greg Thomas of Parliament-Funkadelic. A late\
+ , danceable funk night two minutes from home\; doors 8pm\, 21+.\nPrice: $
+ 17 adv / $20 door\nhttps://boomboomroom.com/event/starchild-jr-the-p-fam-
+ jam-kidd-funkadelic-hampton-lige-curry-greg-thomas-of-parliament-funkadel
+ ic/client-club-demo/san-francisco-california/
+URL:https://boomboomroom.com/event/starchild-jr-the-p-fam-jam-kidd-funkade
+ lic-hampton-lige-curry-greg-thomas-of-parliament-funkadelic/client-club-d
+ emo/san-francisco-california/
+LOCATION:Boom Boom Room\, 1601 Fillmore St\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
 UID:5rhythms-sweat-your-prayers-with-majica-alba-the-city-waves-c4174863@s
@@ -2160,6 +2179,22 @@ URL:https://www.eventbrite.com/e/tea-class-tasting-tickets-2004749079463
 LOCATION:Tap Twice Tea\, 2822 22nd St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:objects-usa-free-closing-weekend-at-the-museum-of-craft-and--58d40081@
+ sf-events
+DTSTAMP:20270116T200000Z
+DTSTART:20270116T200000Z
+DTEND:20270117T010000Z
+SUMMARY:OBJECTS: USA free closing weekend at the Museum of Craft and Desig
+ n
+DESCRIPTION:Free admission for the last two days of the OBJECTS: USA craft
+  exhibition\, Saturday and Sunday from noon to 5pm. A good excuse for a D
+ ogpatch afternoon.\nPrice: Free\nhttps://sfmcd.org/event-listing/objects-
+ usa-free-closing-weekend/
+URL:https://sfmcd.org/event-listing/objects-usa-free-closing-weekend/
+LOCATION:Museum of Craft and Design\, 2569 3rd St\, San Francisco\, CA 941
+ 07
+END:VEVENT
+BEGIN:VEVENT
 UID:green-exercise-ocean-hike-lands-end-coastal-trail-meetup-gro-0fb9b294@
  sf-events
 DTSTAMP:20270116T210000Z
@@ -2405,6 +2440,20 @@ DESCRIPTION:The SF International Arts Festival's free MLK Day concert cele
 URL:https://sf.funcheap.com/lift-voice-free-mlk-day-gospelblues-concert-sf
  s-castro-theatre-2027/
 LOCATION:Castro Theatre\, 429 Castro St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
+UID:singin-in-the-rain-at-the-vogue-830b52e0@sf-events
+DTSTAMP:20270119T033000Z
+DTSTART:20270119T033000Z
+DTEND:20270119T053000Z
+SUMMARY:Singin' in the Rain at the Vogue
+DESCRIPTION:The 1952 Gene Kelly musical on the big screen at the single-sc
+ reen neighbourhood cinema\, eight minutes from home. An easy plan for the
+  Monday holiday evening.\nhttps://www.voguemovies.com/calendar-of-events/
+ singin-in-the-rain-january-18
+URL:https://www.voguemovies.com/calendar-of-events/singin-in-the-rain-janu
+ ary-18
+LOCATION:Vogue Theatre\, 3290 Sacramento St\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
 UID:tara-clerkin-trio-334069e5@sf-events
@@ -3328,6 +3377,19 @@ URL:https://wl.seetickets.us/event/ty-segall/707701?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:jim-e-brown-with-faux-real-db349d6c@sf-events
+DTSTAMP:20270130T050000Z
+DTSTART:20270130T050000Z
+DTEND:20270130T070000Z
+SUMMARY:Jim E. Brown with Faux Real
+DESCRIPTION:Deadpan Manchester cult songwriter Jim E. Brown brings his ble
+ akly funny songs to the room on Divisadero\, with art-pop duo Faux Real o
+ pening. Doors 8:30pm\, 21+.\nPrice: $41.74\nhttps://www.theindependentsf.
+ com/tm-event/jim-e-brown/
+URL:https://www.theindependentsf.com/tm-event/jim-e-brown/
+LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
+END:VEVENT
+BEGIN:VEVENT
 UID:heart-throb-slasher-an-improvised-80s-horror-movie-with-lane-d298bbe6@
  sf-events
 DTSTAMP:20270131T000000Z
@@ -3482,6 +3544,20 @@ LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
 END:VEVENT
 BEGIN:VEVENT
+UID:elephant-stone-and-stevenson-ranch-davidians-at-kilowatt-9dbe4681@sf-e
+ vents
+DTSTAMP:20270201T030000Z
+DTSTART:20270201T030000Z
+DTEND:20270201T050000Z
+SUMMARY:Elephant Stone and Stevenson Ranch Davidians at Kilowatt
+DESCRIPTION:Montreal psych-pop band Elephant Stone\, known for weaving sit
+ ar into their songs\, play the small Mission bar with Los Angeles psych g
+ roup Stevenson Ranch Davidians.\nPrice: $24.72\nhttps://kilowattbar.com/e
+ vents
+URL:https://kilowattbar.com/events
+LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
 UID:dark-alleys-darkwave-night-with-free-bowling-at-mission-bowl-5dc1bd32@
  sf-events
 DTSTAMP:20270202T020000Z
@@ -3532,6 +3608,21 @@ DESCRIPTION:The Minnesota dream-pop duo Vansire\, with indie songwriter El
  e: ~$41\nhttps://bimbos365club.com/tm-event/vansire/
 URL:https://bimbos365club.com/tm-event/vansire/
 LOCATION:Bimbo's 365 Club\, 1025 Columbus Ave\, San Francisco\, CA 94133
+END:VEVENT
+BEGIN:VEVENT
+UID:cameron-winter-at-carnegie-hall-concert-film-at-the-balboa-b300f60b@sf
+ -events
+DTSTAMP:20270202T040000Z
+DTSTART:20270202T040000Z
+DTEND:20270202T060000Z
+SUMMARY:Cameron Winter at Carnegie Hall (concert film) at the Balboa
+DESCRIPTION:A big-screen showing of the Geese frontman's solo Carnegie Hal
+ l concert at the Outer Richmond neighbourhood cinema. Also screens 29 Jan
+  and 2 Feb.\nhttps://www.balboamovies.com/calendar-of-events/cameron-wint
+ er-at-carnegie-hall-february-1
+URL:https://www.balboamovies.com/calendar-of-events/cameron-winter-at-carn
+ egie-hall-february-1
+LOCATION:Balboa Theatre\, 3630 Balboa St\, San Francisco\, CA 94121
 END:VEVENT
 BEGIN:VEVENT
 UID:alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-5da8e03c@
@@ -3789,6 +3880,18 @@ DESCRIPTION:The final performance of Bill English's production of Jonathan
  n/rent/
 URL:https://sfplayhouse.org/2026-2027-season/rent/
 LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:romare-live-dj-oblivion-a71cf0f3@sf-events
+DTSTAMP:20270207T050000Z
+DTSTART:20270207T050000Z
+DTEND:20270207T070000Z
+SUMMARY:Romare (live + DJ): Oblivion
+DESCRIPTION:London producer Romare plays a live and DJ set of sample-rich\
+ , jazz- and soul-inflected electronic music. Doors 8:30pm\, 18+.\nPrice: 
+ $39.68\nhttps://www.theindependentsf.com/tm-event/romare-live-dj/
+URL:https://www.theindependentsf.com/tm-event/romare-live-dj/
+LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:sf-salsa-social-beginner-class-salsa-mambo-dancing-80acbaac@sf-events

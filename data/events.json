@@ -291,7 +291,7 @@
     "tags": [
       "music"
     ],
-    "price": "$39.11-$65.75",
+    "price": "$39.11-$65.75 (sold out)",
     "description": "SF's favourite swing band (eight pieces, four horns) plays a Christmas Eve show in the downtown blues club. It's a festive, non-club option for the evening.",
     "neighbourhood": "Union Square",
     "cycle_minutes": 12,
@@ -314,24 +314,6 @@
     "cycle_minutes": 8,
     "added": "2026-10-29",
     "id": "oakland-interfaith-gospel-choir-christmas-eve-early-show-8e927c98"
-  },
-  {
-    "title": "Milonga Malevaje (Christmas Eve tango)",
-    "start": "2026-12-24T20:00:00-08:00",
-    "end": "2026-12-24T23:30:00-08:00",
-    "venue": "Verdi Club",
-    "address": "2424 Mariposa St, San Francisco, CA 94110",
-    "url": "https://www.verdiclub.net/events/milonga-malevaje-78-2-2-2-2/2026-12-24/",
-    "source": "venue:verdi-club",
-    "tags": [
-      "dance"
-    ],
-    "price": "$20",
-    "description": "The Verdi Club's weekly Thursday Argentine tango milonga on its big hardwood floor. It's still listed on Christmas Eve, so it's an option for anyone staying in town over the holidays.",
-    "neighbourhood": "Mission",
-    "cycle_minutes": 20,
-    "added": "2026-10-30",
-    "id": "milonga-malevaje-christmas-eve-tango-994d22c1"
   },
   {
     "title": "Oakland Interfaith Gospel Choir: Christmas Eve (late show)",
@@ -445,6 +427,25 @@
     "cycle_minutes": 17,
     "added": "2026-10-29",
     "id": "kung-pao-kosher-comedy-christmas-day-cocktail-show-e5ad9968"
+  },
+  {
+    "id": "marshall-law-band-christmas-night-blues-show-8001850d",
+    "title": "Marshall Law Band: Christmas night blues show",
+    "start": "2026-12-25T21:00:00-08:00",
+    "end": "2026-12-26T01:30:00-08:00",
+    "venue": "Boom Boom Room",
+    "address": "1601 Fillmore St, San Francisco, CA 94115",
+    "url": "https://boomboomroom.com/event/marshall-law-band-x-mas-night-blues-show/client-club-demo/san-francisco-california/",
+    "source": "venue:boom-boom-room",
+    "tags": [
+      "music",
+      "dance"
+    ],
+    "price": "$10",
+    "description": "A live blues band on Christmas night at the Fillmore club two minutes from home, for anyone in town without family plans. Doors 8pm, music from 9pm until about 1:30am; 21+.",
+    "neighbourhood": "Fillmore",
+    "cycle_minutes": 2,
+    "added": "2026-12-24"
   },
   {
     "title": "The Board Walks: Walk & Talk About Life's Big Questions",
@@ -1384,6 +1385,25 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 17,
     "added": "2026-11-27"
+  },
+  {
+    "id": "starchild-jr-the-p-fam-jam-with-parliament-funkadelic-alumni-2b674bcd",
+    "title": "Starchild Jr. & The P Fam Jam, with Parliament-Funkadelic alumni",
+    "start": "2027-01-02T21:30:00-08:00",
+    "end": "2027-01-03T02:00:00-08:00",
+    "venue": "Boom Boom Room",
+    "address": "1601 Fillmore St, San Francisco, CA 94115",
+    "url": "https://boomboomroom.com/event/starchild-jr-the-p-fam-jam-kidd-funkadelic-hampton-lige-curry-greg-thomas-of-parliament-funkadelic/client-club-demo/san-francisco-california/",
+    "source": "venue:boom-boom-room",
+    "tags": [
+      "music",
+      "dance"
+    ],
+    "price": "$17 adv / $20 door",
+    "description": "A P-Funk jam led by Starchild Jr. with Michael \"Kidd Funkadelic\" Hampton, Lige Curry and Greg Thomas of Parliament-Funkadelic. A late, danceable funk night two minutes from home; doors 8pm, 21+.",
+    "neighbourhood": "Fillmore",
+    "cycle_minutes": 2,
+    "added": "2026-12-24"
   },
   {
     "id": "5rhythms-sweat-your-prayers-with-majica-alba-the-city-waves-c4174863",
@@ -2698,6 +2718,24 @@
     "added": "2026-11-21"
   },
   {
+    "id": "objects-usa-free-closing-weekend-at-the-museum-of-craft-and--58d40081",
+    "title": "OBJECTS: USA free closing weekend at the Museum of Craft and Design",
+    "start": "2027-01-16T12:00:00-08:00",
+    "end": "2027-01-16T17:00:00-08:00",
+    "venue": "Museum of Craft and Design",
+    "address": "2569 3rd St, San Francisco, CA 94107",
+    "url": "https://sfmcd.org/event-listing/objects-usa-free-closing-weekend/",
+    "source": "venue:museum-of-craft-and-design",
+    "tags": [
+      "art"
+    ],
+    "price": "Free",
+    "description": "Free admission for the last two days of the OBJECTS: USA craft exhibition, Saturday and Sunday from noon to 5pm. A good excuse for a Dogpatch afternoon.",
+    "neighbourhood": "Dogpatch",
+    "cycle_minutes": 29,
+    "added": "2026-12-24"
+  },
+  {
     "title": "Green Exercise ocean hike: Lands End coastal trail (Meetup group hike)",
     "start": "2027-01-16T13:00:00-08:00",
     "end": "2027-01-16T16:30:00-08:00",
@@ -3001,6 +3039,24 @@
     "neighbourhood": "Castro",
     "cycle_minutes": 16,
     "added": "2026-11-23"
+  },
+  {
+    "id": "singin-in-the-rain-at-the-vogue-830b52e0",
+    "title": "Singin' in the Rain at the Vogue",
+    "start": "2027-01-18T19:30:00-08:00",
+    "end": null,
+    "venue": "Vogue Theatre",
+    "address": "3290 Sacramento St, San Francisco, CA 94115",
+    "url": "https://www.voguemovies.com/calendar-of-events/singin-in-the-rain-january-18",
+    "source": "venue:cinemasf-vogue",
+    "tags": [
+      "film"
+    ],
+    "price": null,
+    "description": "The 1952 Gene Kelly musical on the big screen at the single-screen neighbourhood cinema, eight minutes from home. An easy plan for the Monday holiday evening.",
+    "neighbourhood": "Presidio Heights",
+    "cycle_minutes": 8,
+    "added": "2026-12-24"
   },
   {
     "title": "Tara Clerkin Trio",
@@ -4179,6 +4235,25 @@
     "id": "ty-segall-27832b2f"
   },
   {
+    "id": "jim-e-brown-with-faux-real-db349d6c",
+    "title": "Jim E. Brown with Faux Real",
+    "start": "2027-01-29T21:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/jim-e-brown/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music",
+      "comedy"
+    ],
+    "price": "$41.74",
+    "description": "Deadpan Manchester cult songwriter Jim E. Brown brings his bleakly funny songs to the room on Divisadero, with art-pop duo Faux Real opening. Doors 8:30pm, 21+.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-24"
+  },
+  {
     "id": "heart-throb-slasher-an-improvised-80s-horror-movie-with-lane-d298bbe6",
     "title": "Heart-Throb Slasher: an improvised 80s horror movie with Lane Moore (SF Sketchfest)",
     "start": "2027-01-30T16:00:00-08:00",
@@ -4371,6 +4446,24 @@
     "added": "2026-12-20"
   },
   {
+    "id": "elephant-stone-and-stevenson-ranch-davidians-at-kilowatt-9dbe4681",
+    "title": "Elephant Stone and Stevenson Ranch Davidians at Kilowatt",
+    "start": "2027-01-31T19:00:00-08:00",
+    "end": null,
+    "venue": "Kilowatt",
+    "address": "3160 16th St, San Francisco, CA 94103",
+    "url": "https://kilowattbar.com/events",
+    "source": "venue:kilowatt",
+    "tags": [
+      "music"
+    ],
+    "price": "$24.72",
+    "description": "Montreal psych-pop band Elephant Stone, known for weaving sitar into their songs, play the small Mission bar with Los Angeles psych group Stevenson Ranch Davidians.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-24"
+  },
+  {
     "id": "dark-alleys-darkwave-night-with-free-bowling-at-mission-bowl-5dc1bd32",
     "title": "Dark Alleys: darkwave night with free bowling at Mission Bowling Club",
     "start": "2027-02-01T18:00:00-08:00",
@@ -4443,6 +4536,25 @@
     "cycle_minutes": 18,
     "added": "2026-11-06",
     "id": "vansire-with-eliza-mclamb-a70cbeff"
+  },
+  {
+    "id": "cameron-winter-at-carnegie-hall-concert-film-at-the-balboa-b300f60b",
+    "title": "Cameron Winter at Carnegie Hall (concert film) at the Balboa",
+    "start": "2027-02-01T20:00:00-08:00",
+    "end": null,
+    "venue": "Balboa Theatre",
+    "address": "3630 Balboa St, San Francisco, CA 94121",
+    "url": "https://www.balboamovies.com/calendar-of-events/cameron-winter-at-carnegie-hall-february-1",
+    "source": "venue:balboa",
+    "tags": [
+      "film",
+      "music"
+    ],
+    "price": null,
+    "description": "A big-screen showing of the Geese frontman's solo Carnegie Hall concert at the Outer Richmond neighbourhood cinema. Also screens 29 Jan and 2 Feb.",
+    "neighbourhood": "Outer Richmond",
+    "cycle_minutes": 30,
+    "added": "2026-12-24"
   },
   {
     "id": "alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-5da8e03c",
@@ -4779,6 +4891,25 @@
     "neighbourhood": "Union Square",
     "cycle_minutes": 13,
     "added": "2026-11-11"
+  },
+  {
+    "id": "romare-live-dj-oblivion-a71cf0f3",
+    "title": "Romare (live + DJ): Oblivion",
+    "start": "2027-02-06T21:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/romare-live-dj/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music",
+      "dance"
+    ],
+    "price": "$39.68",
+    "description": "London producer Romare plays a live and DJ set of sample-rich, jazz- and soul-inflected electronic music. Doors 8:30pm, 18+.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-24"
   },
   {
     "title": "SF Salsa Social: beginner class + salsa & mambo dancing",
