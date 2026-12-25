@@ -595,20 +595,6 @@ URL:https://www.eventbrite.com/e/tuesday-skate-theme-nights-8-pm-to-1000-p
 LOCATION:Church of 8 Wheels\, 554 Fillmore St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
-UID:woodchopper-s-ball-live-band-swing-night-39d48e02@sf-events
-DTSTAMP:20261230T050000Z
-DTSTART:20261230T050000Z
-DTEND:20261230T073000Z
-SUMMARY:Woodchopper's Ball: live-band swing night
-DESCRIPTION:The year's last Woodchopper's Ball at the Verdi Club: live swi
- ng band\, a drop-in beginner lesson 9-9:15pm\, and no partner needed.\nPr
- ice: $20 cash\nhttps://www.verdiclub.net/events/the-woodchoppers-ball-42-
- 3-2/2026-12-29/
-URL:https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-
- 29/
-LOCATION:Verdi Club\, 2424 Mariposa St\, San Francisco\, CA 94110
-END:VEVENT
-BEGIN:VEVENT
 UID:man-or-astro-man-with-the-subsonics-38beca91@sf-events
 DTSTAMP:20261230T050000Z
 DTSTART:20261230T050000Z
@@ -1931,6 +1917,20 @@ LOCATION:San Francisco Main Library\, Latino/Hispanic Community Room\, 100
   Larkin St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
+UID:after-dark-wondrous-fungus-at-the-exploratorium-d1128783@sf-events
+DTSTAMP:20270115T020000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T060000Z
+SUMMARY:After Dark: Wondrous Fungus at the Exploratorium
+DESCRIPTION:The adults-only Thursday night at the Exploratorium turns to f
+ ungi for an evening of spores\, stalks and species\, alongside the 650 ha
+ nds-on exhibits. 18+.\nhttps://www.exploratorium.edu/visit/calendar/after
+ -dark
+URL:https://www.exploratorium.edu/visit/calendar/after-dark
+LOCATION:Exploratorium\, Pier 15\, The Embarcadero\, San Francisco\, CA 94
+ 111
+END:VEVENT
+BEGIN:VEVENT
 UID:second-thursdays-figure-drawing-at-el-rio-sketchboard-co-db153cc5@sf-e
  vents
 DTSTAMP:20270115T023000Z
@@ -2572,6 +2572,22 @@ DESCRIPTION:Team trivia about Bay Area curiosities\, hosted by the people
  3
 URL:https://www.kqed.org/event/7190/bay-curious-trivia-3
 LOCATION:The Commons at KQED\, 2601 Mariposa St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:swipe-right-irl-speed-dating-ages-25-45-2af20e77@sf-events
+DTSTAMP:20270122T030000Z
+DTSTART:20270122T030000Z
+DTEND:20270122T050000Z
+SUMMARY:Swipe Right IRL speed dating (ages 25-45)
+DESCRIPTION:Speed dating for singles aged 25-45 at an Excelsior bar\, run 
+ by Bay Area Speed Dating\, Mixers & Matchmaking. It is a long ride south:
+  the 14 Mission bus or BART to Balboa Park is easier.\nPrice: $28.52-$33.
+ 85\nhttps://www.eventbrite.com/e/swipe-right-irl-speed-dating-singles-age
+ s-25-45-tickets-2007652951021
+URL:https://www.eventbrite.com/e/swipe-right-irl-speed-dating-singles-ages
+ -25-45-tickets-2007652951021
+LOCATION:Bottoms Up Bar & Lounge\, 4704 Mission St\, San Francisco\, CA 94
+ 112
 END:VEVENT
 BEGIN:VEVENT
 UID:vijay-iyer-wadada-leo-smith-an-evening-of-duets-682f4146@sf-events
@@ -3553,6 +3569,21 @@ URL:https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2027-02-
 LOCATION:Verdi Club\, 2424 Mariposa St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:what-is-conservatism-with-prof-brian-weiner-manny-s-52a49df8@sf-events
+DTSTAMP:20270204T020000Z
+DTSTART:20270204T020000Z
+DTEND:20270204T030000Z
+SUMMARY:What Is Conservatism? with Prof. Brian Weiner (Manny's)
+DESCRIPTION:The second talk in USF professor Brian Weiner's political ideo
+ logies series at Manny's\, following the liberalism session on 27 Jan. A 
+ short\, accessible primer in the Mission's civic cafe.\nPrice: $15.45-$46
+ .35\nhttps://www.eventbrite.com/e/what-is-conservatism-w-prof-brian-weine
+ r-tickets-2005819032722
+URL:https://www.eventbrite.com/e/what-is-conservatism-w-prof-brian-weiner-
+ tickets-2005819032722
+LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
 UID:figure-drawing-at-monument-sf-sketchboard-co-8dcb1a9f@sf-events
 DTSTAMP:20270204T023000Z
 DTSTART:20270204T023000Z
@@ -3863,6 +3894,19 @@ URL:https://www.voguemovies.com/calendar-of-events/national-theatre-live-h
 LOCATION:Vogue Theatre\, 3290 Sacramento St\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
+UID:melia-di-kodani-the-rogue-wave-city-lights-78798e56@sf-events
+DTSTAMP:20270210T030000Z
+DTSTART:20270210T030000Z
+DTEND:20270210T043000Z
+SUMMARY:Melia di Kodani: The Rogue Wave (City Lights)
+DESCRIPTION:Launch reading for The Rogue Wave\, the debut novel by Melia d
+ i Kodani\, in store at City Lights. Free and open to the public.\nPrice: 
+ Free\nhttps://citylights.com/events/melia-di-kodani/
+URL:https://citylights.com/events/melia-di-kodani/
+LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
+ 4133
+END:VEVENT
+BEGIN:VEVENT
 UID:andrea-gibson-s-love-letter-from-the-afterlife-film-live-orc-24ca2485@
  sf-events
 DTSTAMP:20270210T033000Z
@@ -3891,6 +3935,18 @@ DESCRIPTION:New Orleans' Rebirth Brass Band plays Mardi Gras night\, with
 URL:https://wl.seetickets.us/event/fat-tuesday-celebration-with-rebirth-br
  ass-band/701503?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:what-is-socialism-with-prof-brian-weiner-manny-s-f06a5c89@sf-events
+DTSTAMP:20270211T020000Z
+DTSTART:20270211T020000Z
+DTEND:20270211T040000Z
+SUMMARY:What Is Socialism? with Prof. Brian Weiner (Manny's)
+DESCRIPTION:The third talk in USF professor Brian Weiner's political ideol
+ ogies series at Manny's\, after liberalism and conservatism.\nhttps://www
+ .eventbrite.com/e/2005819547261
+URL:https://www.eventbrite.com/e/2005819547261
+LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-at-manny-s-210ee1e4@sf-events
@@ -4007,6 +4063,34 @@ DESCRIPTION:Sub Pop's Lael Neale plays her hypnotic\, omnichord-driven ind
  eetickets.us/event/lael-neale/707903?afflky=TheChapel
 URL:https://wl.seetickets.us/event/lael-neale/707903?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-chocolate-pairing-at-tap-twice-tea-13-feb-ec1b9751@sf-events
+DTSTAMP:20270213T213000Z
+DTSTART:20270213T213000Z
+DTEND:20270213T233000Z
+SUMMARY:Tea & Chocolate Pairing at Tap Twice Tea (13 Feb)
+DESCRIPTION:A guided tasting that pairs several teas with craft chocolate 
+ at the small Mission tea studio. A good Valentine-weekend afternoon optio
+ n\; check the listing for the price.\nhttps://www.eventbrite.com/e/200474
+ 9341246
+URL:https://www.eventbrite.com/e/2004749341246
+LOCATION:Tap Twice Tea\, 2822 22nd St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:chinatown-sf-neon-walking-tour-13-feb-6198187e@sf-events
+DTSTAMP:20270214T004500Z
+DTSTART:20270214T004500Z
+DTEND:20270214T021500Z
+SUMMARY:Chinatown SF Neon Walking Tour (13 Feb)
+DESCRIPTION:A dusk walk through Chinatown's back alleys looking for glowin
+ g neon and faded ghost signs\, with the stories behind them\, led by the 
+ SF Neon guides.\nPrice: $19.72-$38.12\nhttps://www.eventbrite.com/e/china
+ town-sf-neon-walking-tour-213-tickets-2007184970278
+URL:https://www.eventbrite.com/e/chinatown-sf-neon-walking-tour-213-ticket
+ s-2007184970278
+LOCATION:Chinatown YMCA (meeting point\, on the sidewalk)\, 855 Sacramento
+  St\, San Francisco\, CA 94108
 END:VEVENT
 BEGIN:VEVENT
 UID:richard-thompson-band-with-clayton-linthicum-and-quinn-bacha-fcb9ecbb@
@@ -4448,6 +4532,22 @@ URL:https://www.commonwealthclub.org/events/2027-02-25/timnit-gebru-rise-a
  i-and-radicalization-tech-idealist
 LOCATION:Commonwealth Club World Affairs\, 110 The Embarcadero\, San Franc
  isco\, CA 94105
+END:VEVENT
+BEGIN:VEVENT
+UID:robin-carhart-harris-how-psychedelics-work-city-lights-cae12eaa@sf-eve
+ nts
+DTSTAMP:20270226T030000Z
+DTSTART:20270226T030000Z
+DTEND:20270226T043000Z
+SUMMARY:Robin Carhart-Harris: How Psychedelics Work (City Lights)
+DESCRIPTION:One of the leading researchers on psychedelics and the brain d
+ iscusses his new book How Psychedelics Work\, in store at City Lights. Fr
+ ee and open to the public.\nPrice: Free\nhttps://citylights.com/events/ro
+ bin-carhart-harris-how-psychedelics-work/
+URL:https://citylights.com/events/robin-carhart-harris-how-psychedelics-wo
+ rk/
+LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
+ 4133
 END:VEVENT
 BEGIN:VEVENT
 UID:asaf-avidan-into-the-great-abyss-solo-tour-9198d3b4@sf-events

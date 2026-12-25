@@ -729,25 +729,6 @@
     "added": "2026-11-15"
   },
   {
-    "title": "Woodchopper's Ball: live-band swing night",
-    "start": "2026-12-29T21:00:00-08:00",
-    "end": "2026-12-29T23:30:00-08:00",
-    "venue": "Verdi Club",
-    "address": "2424 Mariposa St, San Francisco, CA 94110",
-    "url": "https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-29/",
-    "source": "venue:verdi-club",
-    "tags": [
-      "dance",
-      "music"
-    ],
-    "price": "$20 cash",
-    "description": "The year's last Woodchopper's Ball at the Verdi Club: live swing band, a drop-in beginner lesson 9-9:15pm, and no partner needed.",
-    "neighbourhood": "Mission",
-    "cycle_minutes": 20,
-    "added": "2026-10-29",
-    "id": "woodchopper-s-ball-live-band-swing-night-39d48e02"
-  },
-  {
     "id": "man-or-astro-man-with-the-subsonics-38beca91",
     "title": "Man or Astro-man? with The Subsonics",
     "start": "2026-12-29T21:00:00-08:00",
@@ -2398,6 +2379,25 @@
     "added": "2026-12-22"
   },
   {
+    "id": "after-dark-wondrous-fungus-at-the-exploratorium-d1128783",
+    "title": "After Dark: Wondrous Fungus at the Exploratorium",
+    "start": "2027-01-14T18:00:00-08:00",
+    "end": "2027-01-14T22:00:00-08:00",
+    "venue": "Exploratorium",
+    "address": "Pier 15, The Embarcadero, San Francisco, CA 94111",
+    "url": "https://www.exploratorium.edu/visit/calendar/after-dark",
+    "source": "venue:exploratorium",
+    "tags": [
+      "talk",
+      "art"
+    ],
+    "price": null,
+    "description": "The adults-only Thursday night at the Exploratorium turns to fungi for an evening of spores, stalks and species, alongside the 650 hands-on exhibits. 18+.",
+    "neighbourhood": "Embarcadero",
+    "cycle_minutes": 22,
+    "added": "2026-12-25"
+  },
+  {
     "id": "second-thursdays-figure-drawing-at-el-rio-sketchboard-co-db153cc5",
     "title": "Second Thursdays figure drawing at El Rio (Sketchboard Co.)",
     "start": "2027-01-14T18:30:00-08:00",
@@ -3205,6 +3205,24 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 20,
     "added": "2026-12-22"
+  },
+  {
+    "id": "swipe-right-irl-speed-dating-ages-25-45-2af20e77",
+    "title": "Swipe Right IRL speed dating (ages 25-45)",
+    "start": "2027-01-21T19:00:00-08:00",
+    "end": "2027-01-21T21:00:00-08:00",
+    "venue": "Bottoms Up Bar & Lounge",
+    "address": "4704 Mission St, San Francisco, CA 94112",
+    "url": "https://www.eventbrite.com/e/swipe-right-irl-speed-dating-singles-ages-25-45-tickets-2007652951021",
+    "source": "listing:bay-area-speed-dating",
+    "tags": [
+      "community"
+    ],
+    "price": "$28.52-$33.85",
+    "description": "Speed dating for singles aged 25-45 at an Excelsior bar, run by Bay Area Speed Dating, Mixers & Matchmaking. It is a long ride south: the 14 Mission bus or BART to Balboa Park is easier.",
+    "neighbourhood": "Excelsior",
+    "cycle_minutes": 40,
+    "added": "2026-12-25"
   },
   {
     "id": "vijay-iyer-wadada-leo-smith-an-evening-of-duets-682f4146",
@@ -4463,6 +4481,25 @@
     "id": "woodchopper-s-ball-live-band-swing-night-a2aca028"
   },
   {
+    "id": "what-is-conservatism-with-prof-brian-weiner-manny-s-52a49df8",
+    "title": "What Is Conservatism? with Prof. Brian Weiner (Manny's)",
+    "start": "2027-02-03T18:00:00-08:00",
+    "end": "2027-02-03T19:00:00-08:00",
+    "venue": "Manny's",
+    "address": "3092 16th St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/what-is-conservatism-w-prof-brian-weiner-tickets-2005819032722",
+    "source": "venue:mannys",
+    "tags": [
+      "talk",
+      "community"
+    ],
+    "price": "$15.45-$46.35",
+    "description": "The second talk in USF professor Brian Weiner's political ideologies series at Manny's, following the liberalism session on 27 Jan. A short, accessible primer in the Mission's civic cafe.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-25"
+  },
+  {
     "id": "figure-drawing-at-monument-sf-sketchboard-co-8dcb1a9f",
     "title": "Figure drawing at Monument SF (Sketchboard Co.)",
     "start": "2027-02-03T18:30:00-08:00",
@@ -4873,6 +4910,24 @@
     "added": "2026-11-11"
   },
   {
+    "id": "melia-di-kodani-the-rogue-wave-city-lights-78798e56",
+    "title": "Melia di Kodani: The Rogue Wave (City Lights)",
+    "start": "2027-02-09T19:00:00-08:00",
+    "end": "2027-02-09T20:30:00-08:00",
+    "venue": "City Lights Booksellers",
+    "address": "261 Columbus Ave, San Francisco, CA 94133",
+    "url": "https://citylights.com/events/melia-di-kodani/",
+    "source": "venue:city-lights",
+    "tags": [
+      "talk"
+    ],
+    "price": "Free",
+    "description": "Launch reading for The Rogue Wave, the debut novel by Melia di Kodani, in store at City Lights. Free and open to the public.",
+    "neighbourhood": "North Beach",
+    "cycle_minutes": 18,
+    "added": "2026-12-25"
+  },
+  {
     "id": "andrea-gibson-s-love-letter-from-the-afterlife-film-live-orc-24ca2485",
     "title": "Andrea Gibson's Love Letter From The Afterlife (film + live orchestra)",
     "start": "2027-02-09T19:30:00-08:00",
@@ -4910,6 +4965,25 @@
     "cycle_minutes": 17,
     "added": "2026-11-06",
     "id": "fat-tuesday-celebration-with-rebirth-brass-band-10712cbe"
+  },
+  {
+    "id": "what-is-socialism-with-prof-brian-weiner-manny-s-f06a5c89",
+    "title": "What Is Socialism? with Prof. Brian Weiner (Manny's)",
+    "start": "2027-02-10T18:00:00-08:00",
+    "end": null,
+    "venue": "Manny's",
+    "address": "3092 16th St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/2005819547261",
+    "source": "venue:mannys",
+    "tags": [
+      "talk",
+      "community"
+    ],
+    "price": null,
+    "description": "The third talk in USF professor Brian Weiner's political ideologies series at Manny's, after liberalism and conservatism.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-25"
   },
   {
     "id": "trivia-night-at-manny-s-210ee1e4",
@@ -5059,6 +5133,44 @@
     "cycle_minutes": 17,
     "added": "2026-11-06",
     "id": "lael-neale-with-spacemoth-solo-5ea3da75"
+  },
+  {
+    "id": "tea-chocolate-pairing-at-tap-twice-tea-13-feb-ec1b9751",
+    "title": "Tea & Chocolate Pairing at Tap Twice Tea (13 Feb)",
+    "start": "2027-02-13T13:30:00-08:00",
+    "end": null,
+    "venue": "Tap Twice Tea",
+    "address": "2822 22nd St, San Francisco, CA 94110",
+    "url": "https://www.eventbrite.com/e/2004749341246",
+    "source": "listing:tap-twice-tea",
+    "tags": [
+      "food",
+      "class"
+    ],
+    "price": null,
+    "description": "A guided tasting that pairs several teas with craft chocolate at the small Mission tea studio. A good Valentine-weekend afternoon option; check the listing for the price.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 23,
+    "added": "2026-12-25"
+  },
+  {
+    "id": "chinatown-sf-neon-walking-tour-13-feb-6198187e",
+    "title": "Chinatown SF Neon Walking Tour (13 Feb)",
+    "start": "2027-02-13T16:45:00-08:00",
+    "end": "2027-02-13T18:15:00-08:00",
+    "venue": "Chinatown YMCA (meeting point, on the sidewalk)",
+    "address": "855 Sacramento St, San Francisco, CA 94108",
+    "url": "https://www.eventbrite.com/e/chinatown-sf-neon-walking-tour-213-tickets-2007184970278",
+    "source": "listing:sf-neon",
+    "tags": [
+      "outdoors",
+      "art"
+    ],
+    "price": "$19.72-$38.12",
+    "description": "A dusk walk through Chinatown's back alleys looking for glowing neon and faded ghost signs, with the stories behind them, led by the SF Neon guides.",
+    "neighbourhood": "Chinatown",
+    "cycle_minutes": 17,
+    "added": "2026-12-25"
   },
   {
     "title": "Richard Thompson & Band with Clayton Linthicum and Quinn Bachand",
@@ -5615,6 +5727,24 @@
     "cycle_minutes": 22,
     "added": "2026-11-06",
     "id": "timnit-gebru-the-rise-of-ai-and-the-radicalization-of-a-tech-27ab1685"
+  },
+  {
+    "id": "robin-carhart-harris-how-psychedelics-work-city-lights-cae12eaa",
+    "title": "Robin Carhart-Harris: How Psychedelics Work (City Lights)",
+    "start": "2027-02-25T19:00:00-08:00",
+    "end": "2027-02-25T20:30:00-08:00",
+    "venue": "City Lights Booksellers",
+    "address": "261 Columbus Ave, San Francisco, CA 94133",
+    "url": "https://citylights.com/events/robin-carhart-harris-how-psychedelics-work/",
+    "source": "venue:city-lights",
+    "tags": [
+      "talk"
+    ],
+    "price": "Free",
+    "description": "One of the leading researchers on psychedelics and the brain discusses his new book How Psychedelics Work, in store at City Lights. Free and open to the public.",
+    "neighbourhood": "North Beach",
+    "cycle_minutes": 18,
+    "added": "2026-12-25"
   },
   {
     "title": "Asaf Avidan: Into the Great Abyss solo tour",
