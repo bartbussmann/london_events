@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-26",
   "courses": [
     {
       "title": "Adult group classes and ensembles (winter quarter)",
@@ -28,7 +28,7 @@
       "venue": "Neck of the Woods, 406 Clement St",
       "neighbourhood": "Inner Richmond",
       "cycle_minutes": 13,
-      "price": "$120 until 21 Dec, rising to $160 by 4 Jan",
+      "price": "$140 until 28 Dec, $160 until 4 Jan; $200 at the door if space",
       "url": "https://www.eventbrite.com/e/salsa-classes-january-2027-4-week-progressive-salsa-dance-lessons-sf-tickets-2003676275678",
       "description": "Progressive beginner salsa course with a social dance after every class. No partner or experience needed; 21+.",
       "registration_note": "A new four-week course runs most months"
@@ -63,7 +63,7 @@
       "price": "From $940 all-inclusive (sleeping-bag space)",
       "url": "https://esalen.org/workshops/the-art-of-repair-the-practice-of-relational-healing-010427",
       "description": "Five days on a conflict-repair process mixing authentic relating, attunement practice, nervous-system work, movement and play. About three hours' drive south.",
-      "registration_note": "Runs on weekdays"
+      "registration_note": "Runs on weekdays; may be full, check the page for a waitlist"
     },
     {
       "title": "All Things Coffee: pour-over set in ceramics and wood",
@@ -98,6 +98,22 @@
       "registration_note": null
     },
     {
+      "title": "Beginning Balboa and Solo Jazz: four-week series at the Woodchopper's Ball",
+      "provider": "Hep Jen",
+      "category": "dance",
+      "format": "weekly course",
+      "start": "2027-01-05",
+      "end": "2027-01-26",
+      "schedule": "4 Tuesdays: Beginning Balboa 8-9pm, Solo Jazz 9-10pm, live band until 11:30pm",
+      "venue": "The Verdi Club, 2424 Mariposa St",
+      "neighbourhood": "Mission",
+      "cycle_minutes": 20,
+      "price": "$95 by 3 Jan, then $110; $50 for each extra series",
+      "url": "https://www.hepjen.com/tuesdays.html",
+      "description": "Upstairs classes on the same Tuesday swing night as the Lindy series. Balboa clashes with Beginning Lindy, but the Solo Jazz hour can be added to it for $50.",
+      "registration_note": "A new series starts the first Tuesday of every month"
+    },
+    {
       "title": "Beginning Lindy Hop: four-week series at the Woodchopper's Ball",
       "provider": "Hep Jen & Ken",
       "category": "dance",
@@ -112,6 +128,22 @@
       "url": "https://www.hepjen.com/tuesdays.html",
       "description": "Progressive beginner Lindy Hop course with a live-band social after every class. No partner needed, since partners rotate.",
       "registration_note": "A new series starts the first Tuesday of every month"
+    },
+    {
+      "title": "Foundation 1: Mindset & Skillset",
+      "provider": "BATS Improv School",
+      "category": "improv",
+      "format": "weekly course",
+      "start": "2027-01-05",
+      "end": "2027-02-09",
+      "schedule": "6 Tuesdays, 7-10pm; a second section starts Mon 25 Jan",
+      "venue": "BATS Improv, Fort Mason Building B",
+      "neighbourhood": "Fort Mason",
+      "cycle_minutes": 17,
+      "price": "$399",
+      "url": "https://www.eventbrite.com/e/foundation-1-mindset-skillset-with-john-remak-sch-tickets-2007782297901",
+      "description": "The entry course at San Francisco's long-running narrative improv company, which bills its school as 'meet your new community'.",
+      "registration_note": "Capped at 16; the 25 Jan section has no booking link yet"
     },
     {
       "title": "Improv 101: Group Dynamics",
@@ -188,9 +220,9 @@
       "venue": "Esalen Institute, Big Sur",
       "neighbourhood": "Big Sur",
       "cycle_minutes": null,
-      "price": null,
+      "price": "From $940 all-inclusive (sleeping-bag space)",
       "url": "https://www.esalen.org/workshops/into-the-field-of-possibility-ritual-and-dance-to-set-your-year-free-010827",
-      "description": "New-year conscious dance and ritual weekend at Esalen. Only the title and dates were confirmed, so check the leader, price and availability on the page.",
+      "description": "New-year conscious dance and ritual weekend at Esalen. Dates and rates confirmed; availability looked close to full on 26 Dec, so check the page. About three hours' drive south.",
       "registration_note": null
     },
     {
@@ -239,7 +271,7 @@
       "price": "$360",
       "url": "https://www.writingsalons.com/class/creative-nonfiction-workshop-winter-2027/",
       "description": "Small in-person workshop, nine people at most, on turning personal experience into essays and memoir.",
-      "registration_note": "3 seats left when checked; register by 9 Jan"
+      "registration_note": "2 seats left when checked on 26 Dec; register by 9 Jan"
     },
     {
       "title": "Beginner Stand-Up Comedy Class",
@@ -322,6 +354,22 @@
       "registration_note": "Shorter four- and five-week packages start 4 and 7 Jan; no refunds"
     },
     {
+      "title": "West Coast Swing Fundamentals",
+      "provider": "Mission City Swing",
+      "category": "dance",
+      "format": "weekly course",
+      "start": "2027-01-13",
+      "end": "2027-02-24",
+      "schedule": "6 Wednesdays, 8-9pm (no class 10 Feb), then social dancing 9pm to midnight; next series starts 3 Mar",
+      "venue": "Mission City Swing, 2460 Sutter St",
+      "neighbourhood": "Lower Pacific Heights",
+      "cycle_minutes": 3,
+      "price": null,
+      "url": "https://missioncityswing.com/classes/upcoming-class-and-event-schedule/",
+      "description": "Non-profit West Coast Swing school three minutes from home, with a levelled path from Fundamentals upward and social dancing every Wednesday. For complete beginners, no audition.",
+      "registration_note": "Drop-in allowed in week 1 only; pre-register on the site or just turn up on 13 Jan"
+    },
+    {
       "title": "Darkroom Essentials & Processes (six weeks)",
       "provider": "Harvey Milk Photo Center",
       "category": "making",
@@ -386,6 +434,22 @@
       "registration_note": null
     },
     {
+      "title": "Samba Dance Fundamentals Workshop",
+      "provider": "Sambaxé Dance Company",
+      "category": "dance",
+      "format": "three-week series",
+      "start": "2027-01-16",
+      "end": "2027-01-30",
+      "schedule": "3 Saturdays, 12-1:30pm; drop-ins welcome",
+      "venue": "La Scuola, San Carlos Gym, 741 South Van Ness Ave",
+      "neighbourhood": "Mission",
+      "cycle_minutes": 19,
+      "price": "$17.50-$90",
+      "url": "https://www.eventbrite.com/e/samba-dance-fundamentals-workshop-saturdays-january-16-23-30-tickets-2007780540645",
+      "description": "Three Saturday lunchtime classes in samba fundamentals taught by Raffaella Falchi-Macias. Take one class or all three.",
+      "registration_note": null
+    },
+    {
       "title": "Acoustic guitar and ukulele group classes (winter term)",
       "provider": "Blue Bear School of Music",
       "category": "music",
@@ -447,7 +511,7 @@
       "price": "$675",
       "url": "https://18reasons.org/products/seafood-101-three-week-series",
       "description": "Hands-on series at the Mission's non-profit teaching kitchen: butcher a whole trout, shuck and cook shellfish, then finish with a seafood feast. Small and communal.",
-      "registration_note": null
+      "registration_note": "8 places left when checked on 26 Dec"
     },
     {
       "title": "Life Drawing, evening (five weeks)",
@@ -495,6 +559,22 @@
       "price": "$425",
       "url": "https://www.civickitchensf.com/classes/id/1526/croissant-kouign-amann-workshop",
       "description": "A weekend of laminated dough with a certified executive pastry chef, making croissants and kouign amann from scratch.",
+      "registration_note": "Sold out; join the waitlist on the class page"
+    },
+    {
+      "title": "Sketch Writing 101",
+      "provider": "Endgames Improv",
+      "category": "improv",
+      "format": "weekly course",
+      "start": "2027-01-25",
+      "end": "2027-03-15",
+      "schedule": "8 Mondays, 7-10pm",
+      "venue": "Endgames Training Center",
+      "neighbourhood": "Mission",
+      "cycle_minutes": 24,
+      "price": "$389",
+      "url": "https://endgamesimprov.com/classes",
+      "description": "Introductory sketch comedy writing course at Endgames, no experience needed and capped at 16. An alternative to the Killing My Lobster course if Mondays suit better.",
       "registration_note": null
     },
     {
@@ -748,10 +828,10 @@
       "venue": "Green Mountain Retreat, Los Gatos",
       "neighbourhood": "Santa Cruz Mountains",
       "cycle_minutes": null,
-      "price": "$250 deposit; full fee on the registration page",
+      "price": "$1,500 with room, board and tuition; $1,140 tenting; $250 deposit",
       "url": "https://heydays.bacds.org",
       "description": "A residential week of English country dancing, singing and music-making in the Santa Cruz mountains, the nearest thing here to a week of ceilidhs.",
-      "registration_note": "Registration opens 4 Jan; lottery for applications in by 4 Feb"
+      "registration_note": "Registration opens 4 Jan; lottery for applications in by 4 Feb, results 15 Feb"
     },
     {
       "title": "Balkan Music & Dance Workshop",
@@ -959,7 +1039,7 @@
       "price": "$10 (free for Commons members)",
       "url": "https://lu.ma/the-ttnn",
       "description": "A weekly circling and T-group-style lab led by a long-time circling facilitator. The closest thing to a regular in-person circling practice in the city.",
-      "registration_note": "RSVP per session on Luma"
+      "registration_note": "RSVP per session on Luma; no session after 21 Dec was listed yet on 26 Dec, so check the Commons calendar for the January restart"
     },
     {
       "title": "Fall Frolick: English dance weekend",
@@ -976,22 +1056,6 @@
       "url": "https://www.bacds.org/camps/fallweekend/",
       "description": "English country dance weekend with a strong music and singing track in Sonoma wine country, for novices and experienced dancers alike.",
       "registration_note": "2027 dates not yet announced; lottery if oversubscribed"
-    },
-    {
-      "title": "Foundation 1: Mindset & Skillset",
-      "provider": "BATS Improv School",
-      "category": "improv",
-      "format": "weekly course",
-      "start": null,
-      "end": null,
-      "schedule": "Multi-week course, first of six levels",
-      "venue": "BATS Improv, Fort Mason",
-      "neighbourhood": "Fort Mason",
-      "cycle_minutes": 17,
-      "price": null,
-      "url": "https://www.improv.org/school/",
-      "description": "The entry course at San Francisco's long-running narrative improv company, which bills its school as 'meet your new community'.",
-      "registration_note": "2027 sections 'coming soon'"
     },
     {
       "title": "Inkhaven Residency (next cohort)",
@@ -1040,22 +1104,6 @@
       "url": "https://manifest.is/",
       "description": "Forecasting and prediction-markets festival with talks, bets and debates, held on the rationalist campus in Berkeley.",
       "registration_note": "2027 dates not yet announced"
-    },
-    {
-      "title": "West Coast Swing Fundamentals",
-      "provider": "Mission City Swing",
-      "category": "dance",
-      "format": "six-week series",
-      "start": null,
-      "end": null,
-      "schedule": "Wednesdays 8-9pm in back-to-back six-week progressive series; join in week 1 or 2",
-      "venue": "Mission City Swing, 2460 Sutter St",
-      "neighbourhood": "Lower Pacific Heights",
-      "cycle_minutes": 3,
-      "price": null,
-      "url": "https://missioncityswing.com/classes/",
-      "description": "Non-profit West Coast Swing school three minutes from home, with a levelled path from Fundamentals upward and social dancing every Wednesday. For complete beginners, no audition.",
-      "registration_note": "Next series start date not confirmed (their schedule page was rate-limited); pre-register on the site or just turn up"
     },
     {
       "title": "Young Urban Zen",
