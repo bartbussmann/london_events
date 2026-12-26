@@ -1,5 +1,11 @@
 [
   {
+    "ran_at": "2026-12-26T06:45:00-08:00",
+    "added": 8,
+    "considered": 130,
+    "notes": "Part 1: no new feed imports; Project-a-thon (5 Jan) still waitlist; pruned 6. Part 2: freshness check of 62 events 26 Dec-6 Jan - nothing changed on reachable pages. 8 adds: Boom Boom Room karaoke (29 Dec), Acme Rocket Quintet at the Make-Out Room (2 Jan), Asian Art Museum free first Sunday with Ruth Asawa Day (3 Jan), Bistro Moustache French cafe music at Scopo Divino (11 Jan, 8 Feb; 5 min from home), SF History Association monthly talk at 2266 California St (26 Jan; 7 min from home; 2027 dates are the last Tuesday of each month except December), Chinese New Year Flower Market Fair (30-31 Jan), Sketchboard figure drawing at El Rio (11 Feb). Skipped after checking: SF History Night on 29 Dec (no December meeting), Cyberpunk Cinema at The Knockout (listing last checked 2019), Happy Endings 12 Jan (already listed). Make-Out Room month view and Sketchboard's Square schedule both load in headless Chromium. Read today: near-home block, Make-Out Room January, Sketchboard, Kilowatt, Funcheap for 29 Dec/4-5 Jan/2, 7, 8 Feb, Asian Art Museum calendar, SF History Association, Bistro Moustache calendar, chineseparade.com (parade is Sat 20 Feb 2027; start time not on the official page yet, so not added). Keyword searches (4): 2 Feb events, Rickshaw Stop February, Alexander Technique intro, Lunar New Year 2027 - only the flower fair was verifiable. Courses page weekly refresh: see the following entry or commit. Unreachable: bottomofthehill.com and theploughandstars.com (TLS reset), sfjazz.org (403), voguemovies.com (429), rickshawstop.com (Cloudflare)."
+  },
+  {
     "ran_at": "2026-12-25T06:45:00-08:00",
     "added": 8,
     "considered": 120,
@@ -172,11 +178,5 @@
     "added": 45,
     "considered": 318,
     "notes": "Part 1: pruned 5; curated AI swarms discussion 17 Nov (address on Luma); suppressed a Friday-daytime hackathon + AISF duplicate. MUSIC RE-POLL (21, to 31 Jan): Hotel Utah indie-pop 7 Nov + local roots 14 Nov; Alex Cameron 7 Nov; Foy Vance 8 Nov; Other Lives 13 Nov; rumba flamenca 13 Nov + Flamenco Libre matinee 22 Nov at The Lost Church; Rodrigo y Gabriela Castro 15 Nov; Kate Nash 15 Nov; Make-Out Room free jazz 17 Nov + songwriter round-robin 24 Nov; HUG (Devendra Banhart/Gyan Riley) Bimbo's 20 Nov; Elijah Fox 3 Dec; Zorn/Medeski/Lombardo matinee 6 Dec; Willi Carlisle 14 Dec; Deep Thicket Dwellers 17 Dec; Swirlies 9 Jan; Bebel Gilberto Tanto Tempo 25th 25 Jan. FEBRUARY 2027 OPENED (23): Cecile McLorin Salvant SFJAZZ 4 Feb; Fat Tuesday w/ Rebirth Brass Band 9 Feb; Salsa Rueda Festival 11-14 Feb; Richard Thompson Castro 13 Feb; Valentine's Day Lindy + bachata social; Noise Pop 2027 (18-28 Feb) picks: Jess Williamson, Cut Worms, Here We Go Magic, Caroline Rose; Fink 19 Feb; CHINESE NEW YEAR PARADE Sat 20 Feb 5:15pm from 2nd & Market (3 min from home); Deerhoof 24 Feb; Asaf Avidan 25 Feb; Timnit Gebru Commonwealth 25 Feb; Woodchopper's/milonga/salsa Feb dates. HELD: Chinese New Year Flower Market Fair 30-31 Jan (hours unpublished; re-add when posted). Bottom of the Hill owners leaving after 35 years (venue continues). Blocked: Rickshaw Stop + SFJAZZ calendar API (Cloudflare), ticketweb 506, tixr 403. SOLD OUT: Two Gallants Feb 9-11, Olafur Arnalds 11-12 Nov, Thao 8 Nov."
-  },
-  {
-    "ran_at": "2026-11-05T08:30:00-08:00",
-    "added": 23,
-    "considered": 165,
-    "notes": "Part 1: pruned 3; feeds 0 new. DANCE DEEP-DIVE (20 dance + 3 other): 5Rhythms City Waves Wild Release 6 + 13 Nov and Sweat Your Prayers 8 Nov; Hello! Bachata & Kizomba daytime social Verdi Club 8 Nov; Cat's Corner Wednesday swing (9pm lesson, live band, North Beach) 18 Nov + 2 Dec; Ashkenaz Balkan folk dance 11 Nov (East Bay exception); East Bay square dance w/ Evie Ladin 18 Dec (East Bay exception); dance-improv workshop PUSH (SoMa) 22 Nov; La Pista tango intro 2 Dec; SF Salsa Social Verdi Club 6 Dec + 3 Jan; Intro to Bachata & Salsa 11 Dec; SALSON live salsa/bachata holiday party 12 Dec; SalsaCrazy 21 Dec + 4 + 25 Jan; Bachata Tuesday 29 Dec; Bachata Lab Fridays 15 + 29 Jan. Gap-fill: Hayes Valley Comedy 22 Dec + 6 Jan; Critical Mass Christmas Day (Funcheap recurring listing only). JUDGE SKIPS: Dance Fridays Christmas night (auto-generated instance, may not run), Berkeley square dance 20 Nov + Ashkenaz tango 17 Dec (too many East Bay). sources.yaml +4 (City Waves 5Rhythms, Cat's Corner, Ashkenaz, Eventbrite Latin-dance organizer IDs). STILL EMPTY: Wed 13 Jan. NOT YET POSTED: MOVEMENT Dec/Jan, BACDS SF Dec 23/Jan contras, Cat's Corner after 2 Dec. No verifiable SF West Coast Swing social. Blocked: dancersgroup.org, sfsketchfest.com (HTTP/2), verdiclub.net API (resets today), lindylist.com."
   }
 ]

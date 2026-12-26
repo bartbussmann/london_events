@@ -619,6 +619,25 @@
     "added": "2026-11-15"
   },
   {
+    "id": "karaoke-tuesday-at-the-boom-boom-room-free-3bbdc900",
+    "title": "Karaoke Tuesday at the Boom Boom Room (free)",
+    "start": "2026-12-29T20:00:00-08:00",
+    "end": null,
+    "venue": "Boom Boom Room",
+    "address": "1601 Fillmore St, San Francisco, CA 94115",
+    "url": "https://boomboomroom.com/",
+    "source": "venue:boom-boom-room",
+    "tags": [
+      "music",
+      "community"
+    ],
+    "price": "Free",
+    "description": "The weekly no-cover karaoke night at the Fillmore club two minutes from home, hosted by Darnell of Elite Karaoke. Doors 6:30pm, singing from 8pm; 21+.",
+    "neighbourhood": "Fillmore",
+    "cycle_minutes": 2,
+    "added": "2026-12-26"
+  },
+  {
     "id": "man-or-astro-man-with-the-subsonics-38beca91",
     "title": "Man or Astro-man? with The Subsonics",
     "start": "2026-12-29T21:00:00-08:00",
@@ -1087,6 +1106,24 @@
     "added": "2026-11-21"
   },
   {
+    "id": "acme-rocket-quintet-stoo-odom-roger-kunkel-at-the-make-out-r-55d9548d",
+    "title": "Acme Rocket Quintet + Stoo Odom & Roger Kunkel at the Make-Out Room",
+    "start": "2027-01-02T18:30:00-08:00",
+    "end": "2027-01-02T21:30:00-08:00",
+    "venue": "Make-Out Room",
+    "address": "3225 22nd St, San Francisco, CA 94110",
+    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=makeoutroom&op=cal&month=1&year=2027",
+    "source": "venue:make-out-room",
+    "tags": [
+      "music"
+    ],
+    "price": "$15",
+    "description": "An early Saturday live show in the small Mission bar: instrumental jazz-rock from Acme Rocket Quintet, plus a set by Stoo Odom and Roger Kunkel.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2026-12-26"
+  },
+  {
     "id": "saturday-adult-roller-disco-at-the-church-of-8-wheels-4d81d32f",
     "title": "Saturday adult roller disco at the Church of 8 Wheels",
     "start": "2027-01-02T19:00:00-08:00",
@@ -1162,6 +1199,24 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 22,
     "added": "2026-12-21"
+  },
+  {
+    "id": "free-first-sunday-at-the-asian-art-museum-ruth-asawa-day-da47dddb",
+    "title": "Free First Sunday at the Asian Art Museum (Ruth Asawa Day)",
+    "start": "2027-01-03T10:00:00-08:00",
+    "end": "2027-01-03T17:00:00-08:00",
+    "venue": "Asian Art Museum",
+    "address": "200 Larkin St, San Francisco, CA 94102",
+    "url": "https://calendar.asianart.org/",
+    "source": "venue:asian-art-museum",
+    "tags": [
+      "art"
+    ],
+    "price": "Free",
+    "description": "Free general admission all day, with a Ruth Asawa Day programme at 2pm marking the San Francisco sculptor. A ten-minute ride to Civic Center.",
+    "neighbourhood": "Civic Center",
+    "cycle_minutes": 10,
+    "added": "2026-12-26"
   },
   {
     "title": "Lindy in the Park: free swing dancing + beginner lesson",
@@ -1928,6 +1983,25 @@
     "cycle_minutes": 17,
     "added": "2026-10-30",
     "id": "nora-brown-with-stephanie-coleman-65eb5243"
+  },
+  {
+    "id": "bistro-moustache-french-caf-songs-and-gypsy-jazz-at-scopo-di-19c08029",
+    "title": "Bistro Moustache: French café songs and gypsy jazz at Scopo Divino",
+    "start": "2027-01-11T17:00:00-08:00",
+    "end": "2027-01-11T20:00:00-08:00",
+    "venue": "Scopo Divino",
+    "address": "2800 California St #101, San Francisco, CA 94115",
+    "url": "https://www.bistromoustache.com/calendar",
+    "source": "venue:scopo-divino",
+    "tags": [
+      "music",
+      "food"
+    ],
+    "price": "Free (no cover)",
+    "description": "French café band Bistro Moustache plays chanson, musette, gypsy jazz and swing at the neighbourhood wine bar, five minutes from home. No cover; it runs 5pm to 8pm, so it works as an after-work drop-in.",
+    "neighbourhood": "Lower Pacific Heights",
+    "cycle_minutes": 5,
+    "added": "2026-12-26"
   },
   {
     "title": "SalsaCrazy Mondays: salsa lesson + salsa/bachata social",
@@ -3598,6 +3672,25 @@
     "added": "2026-11-10"
   },
   {
+    "id": "sf-history-night-san-francisco-history-association-monthly-t-ff9fd1a4",
+    "title": "SF History Night: San Francisco History Association monthly talk",
+    "start": "2027-01-26T19:00:00-08:00",
+    "end": "2027-01-26T22:00:00-08:00",
+    "venue": "Newman Hall, Congregation Sherith Israel",
+    "address": "2266 California St, San Francisco, CA 94115",
+    "url": "http://sanfranciscohistory.org/",
+    "source": "listing:sf-history-association",
+    "tags": [
+      "talk",
+      "community"
+    ],
+    "price": null,
+    "description": "The History Association's monthly illustrated talk by a local historian, with light refreshments, on the last Tuesday of the month. Doors 7pm, programme about 7:45pm; seven minutes from home and a good way to learn the city.",
+    "neighbourhood": "Pacific Heights",
+    "cycle_minutes": 7,
+    "added": "2026-12-26"
+  },
+  {
     "id": "am-i-the-a-hole-courtroom-comedy-show-sf-sketchfest-65b914d3",
     "title": "Am I the A*Hole? Courtroom Comedy Show (SF Sketchfest)",
     "start": "2027-01-26T19:30:00-08:00",
@@ -4028,6 +4121,26 @@
     "neighbourhood": "NoPa",
     "cycle_minutes": 8,
     "added": "2026-12-24"
+  },
+  {
+    "id": "chinese-new-year-flower-market-fair-bf48792d",
+    "title": "Chinese New Year Flower Market Fair",
+    "start": "2027-01-30T10:00:00-08:00",
+    "end": "2027-01-30T18:00:00-08:00",
+    "venue": "Grant Ave between Clay and Broadway",
+    "address": "Grant Ave & Clay St, San Francisco, CA 94108",
+    "url": "https://www.goldengate.org/events/chinese-new-year-flower-market-fair/?F_m=1&F_y=2027",
+    "source": "keyword-search",
+    "tags": [
+      "market",
+      "festival",
+      "outdoors"
+    ],
+    "price": "Free",
+    "description": "Chinatown's street fair on the weekend before Lunar New Year: stalls of flowers, fruit and sweets for the new year, with acrobats, folk dancers and opera on stage. Also runs Sunday 31 Jan.",
+    "neighbourhood": "Chinatown",
+    "cycle_minutes": 17,
+    "added": "2026-12-26"
   },
   {
     "id": "heart-throb-slasher-an-improvised-80s-horror-movie-with-lane-d298bbe6",
@@ -4762,6 +4875,25 @@
     "added": "2026-12-23"
   },
   {
+    "id": "bistro-moustache-french-caf-songs-and-gypsy-jazz-at-scopo-di-8e7a0881",
+    "title": "Bistro Moustache: French café songs and gypsy jazz at Scopo Divino",
+    "start": "2027-02-08T17:00:00-08:00",
+    "end": "2027-02-08T20:00:00-08:00",
+    "venue": "Scopo Divino",
+    "address": "2800 California St #101, San Francisco, CA 94115",
+    "url": "https://www.bistromoustache.com/calendar",
+    "source": "venue:scopo-divino",
+    "tags": [
+      "music",
+      "food"
+    ],
+    "price": "Free (no cover)",
+    "description": "French café band Bistro Moustache plays chanson, musette, gypsy jazz and swing at the neighbourhood wine bar, five minutes from home. No cover; it runs 5pm to 8pm, so it works as an after-work drop-in.",
+    "neighbourhood": "Lower Pacific Heights",
+    "cycle_minutes": 5,
+    "added": "2026-12-26"
+  },
+  {
     "id": "salsacrazy-mondays-salsa-lesson-salsa-bachata-dancing-fa90192e",
     "title": "SalsaCrazy Mondays: salsa lesson + salsa/bachata dancing",
     "start": "2027-02-08T18:30:00-08:00",
@@ -4968,6 +5100,25 @@
     "neighbourhood": "Noe Valley",
     "cycle_minutes": 25,
     "added": "2026-11-19"
+  },
+  {
+    "id": "second-thursdays-figure-drawing-at-el-rio-sketchboard-co-dec4eb6f",
+    "title": "Second Thursdays figure drawing at El Rio (Sketchboard Co.)",
+    "start": "2027-02-11T18:30:00-08:00",
+    "end": "2027-02-11T20:30:00-08:00",
+    "venue": "El Rio",
+    "address": "3158 Mission St, San Francisco, CA 94110",
+    "url": "https://book.squareup.com/classes/uj53t4hfgkzllp/location/DYSM7QRDVFWX7/classes",
+    "source": "aggregator:square",
+    "tags": [
+      "art",
+      "class"
+    ],
+    "price": "$15",
+    "description": "Sketchboard's monthly life drawing night at the Mission's El Rio bar costs $15. It's more social than a studio session, so you can draw with a drink in hand.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 25,
+    "added": "2026-12-26"
   },
   {
     "title": "Milonga Malevaje (Thursday tango at the Verdi Club)",

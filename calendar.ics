@@ -504,6 +504,18 @@ URL:https://www.eventbrite.com/e/tuesday-skate-theme-nights-8-pm-to-1000-p
 LOCATION:Church of 8 Wheels\, 554 Fillmore St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
+UID:karaoke-tuesday-at-the-boom-boom-room-free-3bbdc900@sf-events
+DTSTAMP:20261230T040000Z
+DTSTART:20261230T040000Z
+DTEND:20261230T060000Z
+SUMMARY:Karaoke Tuesday at the Boom Boom Room (free)
+DESCRIPTION:The weekly no-cover karaoke night at the Fillmore club two min
+ utes from home\, hosted by Darnell of Elite Karaoke. Doors 6:30pm\, singi
+ ng from 8pm\; 21+.\nPrice: Free\nhttps://boomboomroom.com/
+URL:https://boomboomroom.com/
+LOCATION:Boom Boom Room\, 1601 Fillmore St\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:man-or-astro-man-with-the-subsonics-38beca91@sf-events
 DTSTAMP:20261230T050000Z
 DTSTART:20261230T050000Z
@@ -885,6 +897,22 @@ LOCATION:Alamo Square Park (The SF Commons)\, Alamo Square Park\, San Fran
  cisco\, CA
 END:VEVENT
 BEGIN:VEVENT
+UID:acme-rocket-quintet-stoo-odom-roger-kunkel-at-the-make-out-r-55d9548d@
+ sf-events
+DTSTAMP:20270103T023000Z
+DTSTART:20270103T023000Z
+DTEND:20270103T053000Z
+SUMMARY:Acme Rocket Quintet + Stoo Odom & Roger Kunkel at the Make-Out Roo
+ m
+DESCRIPTION:An early Saturday live show in the small Mission bar: instrume
+ ntal jazz-rock from Acme Rocket Quintet\, plus a set by Stoo Odom and Rog
+ er Kunkel.\nPrice: $15\nhttps://www.calendarwiz.com/calendars/calendar.ph
+ p?crd=makeoutroom&op=cal&month=1&year=2027
+URL:https://www.calendarwiz.com/calendars/calendar.php?crd=makeoutroom&op=
+ cal&month=1&year=2027
+LOCATION:Make-Out Room\, 3225 22nd St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
 UID:saturday-adult-roller-disco-at-the-church-of-8-wheels-4d81d32f@sf-even
  ts
 DTSTAMP:20270103T030000Z
@@ -945,6 +973,19 @@ DESCRIPTION:The first Sunday-morning 5Rhythms practice of 2027: a facilita
 URL:https://momence.com/s/141959852
 LOCATION:ABADA-Capoeira San Francisco (The City Waves)\, 3221 22nd St\, Sa
  n Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:free-first-sunday-at-the-asian-art-museum-ruth-asawa-day-da47dddb@sf-e
+ vents
+DTSTAMP:20270103T180000Z
+DTSTART:20270103T180000Z
+DTEND:20270104T010000Z
+SUMMARY:Free First Sunday at the Asian Art Museum (Ruth Asawa Day)
+DESCRIPTION:Free general admission all day\, with a Ruth Asawa Day program
+ me at 2pm marking the San Francisco sculptor. A ten-minute ride to Civic 
+ Center.\nPrice: Free\nhttps://calendar.asianart.org/
+URL:https://calendar.asianart.org/
+LOCATION:Asian Art Museum\, 200 Larkin St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:lindy-in-the-park-free-swing-dancing-beginner-lesson-99fb5a59@sf-event
@@ -1550,6 +1591,21 @@ DESCRIPTION:Young Brooklyn banjo player Nora Brown\, one of the most accla
 URL:https://wl.seetickets.us/event/nora-brown-with-stephanie-coleman/70655
  3?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:bistro-moustache-french-caf-songs-and-gypsy-jazz-at-scopo-di-19c08029@
+ sf-events
+DTSTAMP:20270112T010000Z
+DTSTART:20270112T010000Z
+DTEND:20270112T040000Z
+SUMMARY:Bistro Moustache: French café songs and gypsy jazz at Scopo Divin
+ o
+DESCRIPTION:French café band Bistro Moustache plays chanson\, musette\, g
+ ypsy jazz and swing at the neighbourhood wine bar\, five minutes from hom
+ e. No cover\; it runs 5pm to 8pm\, so it works as an after-work drop-in.\
+ nPrice: Free (no cover)\nhttps://www.bistromoustache.com/calendar
+URL:https://www.bistromoustache.com/calendar
+LOCATION:Scopo Divino\, 2800 California St #101\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
 UID:salsacrazy-mondays-salsa-lesson-salsa-bachata-social-37ffee5d@sf-event
@@ -2889,6 +2945,21 @@ LOCATION:Cowell Theater\, Fort Mason Center\, Pier 2\, Fort Mason Center\,
   San Francisco\, CA 94123
 END:VEVENT
 BEGIN:VEVENT
+UID:sf-history-night-san-francisco-history-association-monthly-t-ff9fd1a4@
+ sf-events
+DTSTAMP:20270127T030000Z
+DTSTART:20270127T030000Z
+DTEND:20270127T060000Z
+SUMMARY:SF History Night: San Francisco History Association monthly talk
+DESCRIPTION:The History Association's monthly illustrated talk by a local 
+ historian\, with light refreshments\, on the last Tuesday of the month. D
+ oors 7pm\, programme about 7:45pm\; seven minutes from home and a good wa
+ y to learn the city.\nhttp://sanfranciscohistory.org/
+URL:http://sanfranciscohistory.org/
+LOCATION:Newman Hall\, Congregation Sherith Israel\, 2266 California St\, 
+ San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:am-i-the-a-hole-courtroom-comedy-show-sf-sketchfest-65b914d3@sf-events
 DTSTAMP:20270127T033000Z
 DTSTART:20270127T033000Z
@@ -3211,6 +3282,22 @@ DESCRIPTION:Deadpan Manchester cult songwriter Jim E. Brown brings his ble
  com/tm-event/jim-e-brown/
 URL:https://www.theindependentsf.com/tm-event/jim-e-brown/
 LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-new-year-flower-market-fair-bf48792d@sf-events
+DTSTAMP:20270130T180000Z
+DTSTART:20270130T180000Z
+DTEND:20270131T020000Z
+SUMMARY:Chinese New Year Flower Market Fair
+DESCRIPTION:Chinatown's street fair on the weekend before Lunar New Year: 
+ stalls of flowers\, fruit and sweets for the new year\, with acrobats\, f
+ olk dancers and opera on stage. Also runs Sunday 31 Jan.\nPrice: Free\nht
+ tps://www.goldengate.org/events/chinese-new-year-flower-market-fair/?F_m=
+ 1&F_y=2027
+URL:https://www.goldengate.org/events/chinese-new-year-flower-market-fair/
+ ?F_m=1&F_y=2027
+LOCATION:Grant Ave between Clay and Broadway\, Grant Ave & Clay St\, San F
+ rancisco\, CA 94108
 END:VEVENT
 BEGIN:VEVENT
 UID:heart-throb-slasher-an-improvised-80s-horror-movie-with-lane-d298bbe6@
@@ -3772,6 +3859,21 @@ URL:http://www.foopee.com/punk/the-list/by-date.6.html
 LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
+UID:bistro-moustache-french-caf-songs-and-gypsy-jazz-at-scopo-di-8e7a0881@
+ sf-events
+DTSTAMP:20270209T010000Z
+DTSTART:20270209T010000Z
+DTEND:20270209T040000Z
+SUMMARY:Bistro Moustache: French café songs and gypsy jazz at Scopo Divin
+ o
+DESCRIPTION:French café band Bistro Moustache plays chanson\, musette\, g
+ ypsy jazz and swing at the neighbourhood wine bar\, five minutes from hom
+ e. No cover\; it runs 5pm to 8pm\, so it works as an after-work drop-in.\
+ nPrice: Free (no cover)\nhttps://www.bistromoustache.com/calendar
+URL:https://www.bistromoustache.com/calendar
+LOCATION:Scopo Divino\, 2800 California St #101\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:salsacrazy-mondays-salsa-lesson-salsa-bachata-dancing-fa90192e@sf-even
  ts
 DTSTAMP:20270209T023000Z
@@ -3931,6 +4033,21 @@ URL:https://omnivorebooks.myshopify.com/products/grace-hwang-lynch-author-
  talk-how-to-cook-rice-on-the-care-and-feeding-of-an-immigrant-family
 LOCATION:Omnivore Books on Food\, 3885A Cesar Chavez St\, San Francisco\, 
  CA 94131
+END:VEVENT
+BEGIN:VEVENT
+UID:second-thursdays-figure-drawing-at-el-rio-sketchboard-co-dec4eb6f@sf-e
+ vents
+DTSTAMP:20270212T023000Z
+DTSTART:20270212T023000Z
+DTEND:20270212T043000Z
+SUMMARY:Second Thursdays figure drawing at El Rio (Sketchboard Co.)
+DESCRIPTION:Sketchboard's monthly life drawing night at the Mission's El R
+ io bar costs $15. It's more social than a studio session\, so you can dra
+ w with a drink in hand.\nPrice: $15\nhttps://book.squareup.com/classes/uj
+ 53t4hfgkzllp/location/DYSM7QRDVFWX7/classes
+URL:https://book.squareup.com/classes/uj53t4hfgkzllp/location/DYSM7QRDVFWX
+ 7/classes
+LOCATION:El Rio\, 3158 Mission St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:milonga-malevaje-thursday-tango-at-the-verdi-club-991bf8af@sf-events
