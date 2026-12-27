@@ -1259,6 +1259,25 @@
     "added": "2026-11-24"
   },
   {
+    "id": "emergence-relational-mindfulness-practice-at-the-commons-517b8232",
+    "title": "Emergence: relational mindfulness practice at The Commons",
+    "start": "2027-01-04T19:00:00-08:00",
+    "end": "2027-01-04T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-u5wu",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$10 suggested (free for members)",
+    "description": "A weekly circling and T-group-style lab led by a long-time circling facilitator: a small group practises talking about what is happening within and between people in the moment. The closest thing to regular in-person circling in the city; ten minutes from home.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-27"
+  },
+  {
     "title": "Contact Improvisation class + jam at The Castro Room",
     "start": "2027-01-04T19:45:00-08:00",
     "end": "2027-01-04T22:15:00-08:00",
@@ -1276,6 +1295,25 @@
     "cycle_minutes": 17,
     "added": "2026-10-31",
     "id": "contact-improvisation-class-jam-at-the-castro-room-4bc5a05a"
+  },
+  {
+    "id": "community-belonging-circle-at-the-commons-ade87faf",
+    "title": "Community & Belonging Circle at The Commons",
+    "start": "2027-01-05T18:00:00-08:00",
+    "end": null,
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-eltn",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": null,
+    "description": "A weekly facilitated circle that takes a different side of connection and belonging each time, with practice exercises instead of a talk. An easy way for a newcomer to meet people; check the Luma page for the price.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-27"
   },
   {
     "id": "ics-6d5188f640bc",
@@ -1798,25 +1836,6 @@
     "id": "sf-city-guides-free-walking-tour-embarcadero-south-a-turbule-c41e5135"
   },
   {
-    "id": "purpose-alignment-circle-at-the-commons-09e18434",
-    "title": "Purpose Alignment Circle at The Commons",
-    "start": "2027-01-10T14:30:00-08:00",
-    "end": null,
-    "venue": "The SF Commons",
-    "address": "540 Laguna St, San Francisco, CA 94102",
-    "url": "https://luma.com/the-lwqe",
-    "source": "listing:luma-sf-commons",
-    "tags": [
-      "workshop",
-      "community"
-    ],
-    "price": "Free",
-    "description": "A free small-group Purpose Alignment Circle at The Commons community space in Hayes Valley. See the Luma page for the format.",
-    "neighbourhood": "Hayes Valley",
-    "cycle_minutes": 9,
-    "added": "2026-11-21"
-  },
-  {
     "id": "erik-hoffman-bon-voyage-party-jam-potluck-and-contra-dance-b-932f786a",
     "title": "Erik Hoffman Bon Voyage Party: jam, potluck and contra dance (BACDS + SFFMC)",
     "start": "2027-01-10T14:30:00-08:00",
@@ -2289,6 +2308,24 @@
     "added": "2026-11-09"
   },
   {
+    "id": "nonverbal-night-at-the-commons-4690ae22",
+    "title": "Nonverbal Night at The Commons",
+    "start": "2027-01-14T18:30:00-08:00",
+    "end": "2027-01-14T20:30:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-1tuw",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "community"
+    ],
+    "price": "Free",
+    "description": "A voice-free hangout: two hours of socialising by writing, drawing and gesture only, with whiteboards and markers supplied. Awkward by design and a playful way to meet people.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-27"
+  },
+  {
     "id": "immersion-colin-newman-of-wire-malka-spigel-at-gray-area-42bf09ff",
     "title": "Immersion (Colin Newman of Wire + Malka Spigel) at Gray Area",
     "start": "2027-01-14T19:30:00-08:00",
@@ -2648,6 +2685,25 @@
     "id": "laser-cutter-safety-training-at-noisebridge-798797eb"
   },
   {
+    "id": "purpose-alignment-circle-at-the-commons-09e18434",
+    "title": "Purpose Alignment Circle at The Commons",
+    "start": "2027-01-17T14:00:00-08:00",
+    "end": "2027-01-17T16:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "540 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-q0vg",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "Free",
+    "description": "A free small-group Purpose Alignment Circle at The Commons community space in Hayes Valley. See the Luma page for the format.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-11-21"
+  },
+  {
     "id": "artist-curator-talk-rael-san-fratello-at-ybca-a39d265d",
     "title": "Artist & curator talk: Rael San Fratello at YBCA",
     "start": "2027-01-17T14:00:00-08:00",
@@ -2779,6 +2835,25 @@
     "neighbourhood": "Castro",
     "cycle_minutes": 16,
     "added": "2026-11-23"
+  },
+  {
+    "id": "emergence-relational-mindfulness-practice-at-the-commons-734da260",
+    "title": "Emergence: relational mindfulness practice at The Commons",
+    "start": "2027-01-18T19:00:00-08:00",
+    "end": "2027-01-18T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-6e0f",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$10 suggested (free for members)",
+    "description": "A weekly circling and T-group-style lab led by a long-time circling facilitator: a small group practises talking about what is happening within and between people in the moment. The closest thing to regular in-person circling in the city; ten minutes from home.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-27"
   },
   {
     "id": "singin-in-the-rain-at-the-vogue-830b52e0",
@@ -3560,6 +3635,25 @@
     "neighbourhood": "Upper Market",
     "cycle_minutes": 13,
     "added": "2026-11-24"
+  },
+  {
+    "id": "the-unknowing-lab-at-the-commons-bcef7c8f",
+    "title": "The Unknowing Lab at The Commons",
+    "start": "2027-01-26T18:30:00-08:00",
+    "end": "2027-01-26T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-m36o",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$20 suggested (free for members)",
+    "description": "An experiential workshop that blends nervous-system science with meditation, somatic practice and relational exercises, aimed at stepping out of analytical loops.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-27"
   },
   {
     "id": "long-now-talk-dakota-gruener-on-sunlight-reflection-research-03cc2d4d",
@@ -4354,6 +4448,25 @@
     "added": "2026-12-24"
   },
   {
+    "id": "josh-zoffer-u-s-vs-china-commonwealth-club-335377c8",
+    "title": "Josh Zoffer: U.S. vs. China (Commonwealth Club)",
+    "start": "2027-02-02T18:00:00-08:00",
+    "end": null,
+    "venue": "Commonwealth Club World Affairs, Taube Family Auditorium",
+    "address": "110 The Embarcadero, San Francisco, CA 94105",
+    "url": "https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china",
+    "source": "venue:commonwealth-club",
+    "tags": [
+      "talk",
+      "tech"
+    ],
+    "price": "$25 (plus 10% fee for non-members)",
+    "description": "Former White House official Josh Zoffer argues that Washington has misjudged the technology race with China and sets out how the US could leap ahead.",
+    "neighbourhood": "Embarcadero",
+    "cycle_minutes": 22,
+    "added": "2026-12-27"
+  },
+  {
     "id": "alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-5da8e03c",
     "title": "ALTERNA: new wave and goth skate night at the Church of 8 Wheels",
     "start": "2027-02-02T20:00:00-08:00",
@@ -4653,6 +4766,25 @@
     "added": "2026-11-10"
   },
   {
+    "id": "real-social-connections-a-deeper-dive-authentic-relating-day-706d3e6b",
+    "title": "Real Social Connections: A Deeper Dive (authentic relating day at The Commons)",
+    "start": "2027-02-06T11:00:00-08:00",
+    "end": "2027-02-06T19:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-oke0",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$88 early bird / $111",
+    "description": "A full day of movement, play, authentic relating exercises, conversation and consensual touch in a trauma-informed space, going deeper than the evening editions. Above the usual price ceiling, but the nearest thing to an authentic relating workshop in the city.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-27"
+  },
+  {
     "id": "the-commons-monthly-picnic-in-alamo-square-february-135d17db",
     "title": "The Commons monthly picnic in Alamo Square (February)",
     "start": "2027-02-06T12:00:00-08:00",
@@ -4707,6 +4839,24 @@
     "neighbourhood": "Union Square",
     "cycle_minutes": 13,
     "added": "2026-11-11"
+  },
+  {
+    "id": "marty-o-reilly-at-the-chapel-ef12488a",
+    "title": "Marty O'Reilly at The Chapel",
+    "start": "2027-02-06T20:30:00-08:00",
+    "end": null,
+    "venue": "The Chapel",
+    "address": "777 Valencia St, San Francisco, CA 94110",
+    "url": "https://thechapelsf.com/music/",
+    "source": "venue:the-chapel",
+    "tags": [
+      "music"
+    ],
+    "price": "$28-$30",
+    "description": "Santa Cruz songwriter Marty O'Reilly brings his soulful, blues-rooted folk to the converted mortuary chapel on Valencia. Doors 7:30pm, all ages.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 17,
+    "added": "2026-12-27"
   },
   {
     "id": "romare-live-dj-oblivion-a71cf0f3",
@@ -4895,6 +5045,24 @@
     "cycle_minutes": 17,
     "added": "2026-11-06",
     "id": "fat-tuesday-celebration-with-rebirth-brass-band-10712cbe"
+  },
+  {
+    "id": "rhiannon-giddens-0e304dc5",
+    "title": "Rhiannon Giddens",
+    "start": "2027-02-09T20:00:00-08:00",
+    "end": null,
+    "venue": "The Fillmore",
+    "address": "1805 Geary Blvd, San Francisco, CA 94115",
+    "url": "https://www.livenation.com/event/G5vYZ_kQ5Ey-u/rhiannon-giddens",
+    "source": "venue:the-fillmore",
+    "tags": [
+      "music"
+    ],
+    "price": "$59.50",
+    "description": "The Grammy- and Pulitzer-winning singer, banjo player and fiddler, a leading voice in American folk and old-time music, plays The Fillmore two minutes from home. Doors 7pm.",
+    "neighbourhood": "Fillmore",
+    "cycle_minutes": 2,
+    "added": "2026-12-27"
   },
   {
     "id": "what-is-socialism-with-prof-brian-weiner-manny-s-f06a5c89",
@@ -5324,6 +5492,25 @@
     "added": "2026-11-12"
   },
   {
+    "id": "michael-auerbach-prediction-markets-and-the-future-of-democr-87a37ef8",
+    "title": "Michael Auerbach: Prediction Markets and the Future of Democracy (Commonwealth Club)",
+    "start": "2027-02-17T18:00:00-08:00",
+    "end": null,
+    "venue": "Commonwealth Club World Affairs, Taube Family Auditorium",
+    "address": "110 The Embarcadero, San Francisco, CA 94105",
+    "url": "https://www.commonwealthclub.org/events/2027-02-17/michael-auerbach-prediction-markets-and-future-democracy",
+    "source": "venue:commonwealth-club",
+    "tags": [
+      "talk",
+      "tech"
+    ],
+    "price": "$25 (plus 10% fee for non-members)",
+    "description": "A talk on how prediction markets have overtaken polling in accuracy and what that means for politics. Close to the forecasting interests of the rationalist crowd.",
+    "neighbourhood": "Embarcadero",
+    "cycle_minutes": 22,
+    "added": "2026-12-27"
+  },
+  {
     "id": "figure-drawing-at-monument-sf-sketchboard-co-9d2a8547",
     "title": "Figure drawing at Monument SF (Sketchboard Co.)",
     "start": "2027-02-17T18:30:00-08:00",
@@ -5620,6 +5807,24 @@
     "cycle_minutes": 17,
     "added": "2026-11-06",
     "id": "sylvie-b1bee222"
+  },
+  {
+    "id": "trampled-by-turtles-e0135b1b",
+    "title": "Trampled By Turtles",
+    "start": "2027-02-23T20:00:00-08:00",
+    "end": null,
+    "venue": "The Fillmore",
+    "address": "1805 Geary Blvd, San Francisco, CA 94115",
+    "url": "https://www.livenation.com/event/G5vYZ_p524GIV/trampled-by-turtles",
+    "source": "venue:the-fillmore",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "The Minnesota string band plays its fast, bluegrass-rooted indie folk at The Fillmore, two minutes from home.",
+    "neighbourhood": "Fillmore",
+    "cycle_minutes": 2,
+    "added": "2026-12-27"
   },
   {
     "id": "radio-free-alice-noise-pop-2027-f5392a70",

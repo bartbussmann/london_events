@@ -1,5 +1,11 @@
 [
   {
+    "ran_at": "2026-12-27T06:50:00-08:00",
+    "added": 11,
+    "considered": 160,
+    "notes": "Part 1: no new feed imports; Project-a-thon (5 Jan) still waitlist; pruned 5. Part 2: freshness check of 66 events 27 Dec-7 Jan - nothing changed; Purpose Alignment Circle at The Commons moved from 10 Jan to Sun 17 Jan 2-4pm (old Luma page gone, new one found in the Commons feed). New source: The SF Commons full calendar ICS (cal-ahTi4ptrN9WCYkg, noted in sources.yaml) - 123 upcoming entries, shortlisted not bulk-imported. 11 adds: Commons relating practices x5 (Emergence circling-style lab 4 + 18 Jan, Community & Belonging Circle 5 Jan, Nonverbal Night 14 Jan, The Unknowing Lab 26 Jan) plus Real Social Connections authentic-relating day (6 Feb, $88-$111); Rhiannon Giddens (9 Feb) and Trampled By Turtles (23 Feb) at The Fillmore; Marty O'Reilly at The Chapel (6 Feb, now verified on the venue page); Commonwealth Club: Josh Zoffer on US-China tech (2 Feb), prediction markets and democracy (17 Feb). Already listed: Milk Carton Kids, Lael Neale, Timnit Gebru. Courses page: Emergence note corrected (resumes 4 Jan). Read today: near-home block (Fillmore February listings new), Commons ICS, Commonwealth Club pages 1-3, The Chapel pages 2-3, The List weeks of 1 and 8 Feb, Hotel Utah, Lost Church, Roxie, Long Now, Gray Area, KQED, Love Potion feed, Luma SF discover. No keyword searches today. Still unverified: Opal In Sky (2 Feb) and Paris Jackson (9 Feb) at Rickshaw Stop (Cloudflare). Unreachable: bottomofthehill.com and theploughandstars.com (TLS reset), rickshawstop.com (Cloudflare), sfjazz.org (403), voguemovies.com (429)."
+  },
+  {
     "ran_at": "2026-12-26T06:45:00-08:00",
     "added": 8,
     "considered": 130,
@@ -172,11 +178,5 @@
     "added": 24,
     "considered": 161,
     "notes": "Part 1: curated Geoffrey Hinton x-risk talk (19 Nov, Commonwealth Club; free on Luma, 53 spots left), suppressed 1 Mox tea-time, pruned 5. Part 2: 23 adds (4 gigs, 3 markets, 3 SFMOMA/YBCA film, 3 talks, woodcarving workshop, Cityswoon 29-49 speed dating, PlayGround holiday plays, MAPP, Dada salon, etc.). Freshness check of 8-21 Nov: sold out — Do I Want Kids (10 Nov), ChinaTalk book club (17 Nov), Commons Problem playtest (21 Nov), Pedro the Lion (23 Nov, per The List); Manny's chocolate club (21 Nov) listing withdrawn, flagged possibly cancelled. Blocked: TicketTailor, Ticketmaster, Booksmith, SFJAZZ, rickshawstop.com, thefreight.org."
-  },
-  {
-    "ran_at": "2026-11-06T08:30:00-08:00",
-    "added": 45,
-    "considered": 318,
-    "notes": "Part 1: pruned 5; curated AI swarms discussion 17 Nov (address on Luma); suppressed a Friday-daytime hackathon + AISF duplicate. MUSIC RE-POLL (21, to 31 Jan): Hotel Utah indie-pop 7 Nov + local roots 14 Nov; Alex Cameron 7 Nov; Foy Vance 8 Nov; Other Lives 13 Nov; rumba flamenca 13 Nov + Flamenco Libre matinee 22 Nov at The Lost Church; Rodrigo y Gabriela Castro 15 Nov; Kate Nash 15 Nov; Make-Out Room free jazz 17 Nov + songwriter round-robin 24 Nov; HUG (Devendra Banhart/Gyan Riley) Bimbo's 20 Nov; Elijah Fox 3 Dec; Zorn/Medeski/Lombardo matinee 6 Dec; Willi Carlisle 14 Dec; Deep Thicket Dwellers 17 Dec; Swirlies 9 Jan; Bebel Gilberto Tanto Tempo 25th 25 Jan. FEBRUARY 2027 OPENED (23): Cecile McLorin Salvant SFJAZZ 4 Feb; Fat Tuesday w/ Rebirth Brass Band 9 Feb; Salsa Rueda Festival 11-14 Feb; Richard Thompson Castro 13 Feb; Valentine's Day Lindy + bachata social; Noise Pop 2027 (18-28 Feb) picks: Jess Williamson, Cut Worms, Here We Go Magic, Caroline Rose; Fink 19 Feb; CHINESE NEW YEAR PARADE Sat 20 Feb 5:15pm from 2nd & Market (3 min from home); Deerhoof 24 Feb; Asaf Avidan 25 Feb; Timnit Gebru Commonwealth 25 Feb; Woodchopper's/milonga/salsa Feb dates. HELD: Chinese New Year Flower Market Fair 30-31 Jan (hours unpublished; re-add when posted). Bottom of the Hill owners leaving after 35 years (venue continues). Blocked: Rickshaw Stop + SFJAZZ calendar API (Cloudflare), ticketweb 506, tixr 403. SOLD OUT: Two Gallants Feb 9-11, Olafur Arnalds 11-12 Nov, Thao 8 Nov."
   }
 ]

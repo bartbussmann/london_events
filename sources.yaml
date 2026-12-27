@@ -497,7 +497,7 @@ listings:
   - name: The SF Commons (Hayes Valley; circling-style Emergence, Love Seat games, potlucks)
     url: https://luma.com/the-11f9
     tags: [workshop, community]
-    # 540 Laguna St; example event page above (calendar URL unknown) - find others via the Luma SF discover feed; verify via api.lu.ma/url?url=<slug>
+    # 540 Laguna St; full calendar ICS: https://api.lu.ma/ics/get?entity=calendar&id=cal-ahTi4ptrN9WCYkg (times UTC; shortlist, don't bulk-import); verify via api.lu.ma/url?url=<slug>
 
   - name: Omnivore Books on Food (Noe Valley; free food-book author talks)
     url: https://omnivorebooks.myshopify.com/collections/upcoming-events/products.json

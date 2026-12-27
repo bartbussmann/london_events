@@ -1007,6 +1007,21 @@ URL:https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425114124
 LOCATION:Novela\, 662 Mission St\, San Francisco\, CA 94105
 END:VEVENT
 BEGIN:VEVENT
+UID:emergence-relational-mindfulness-practice-at-the-commons-517b8232@sf-e
+ vents
+DTSTAMP:20270105T030000Z
+DTSTART:20270105T030000Z
+DTEND:20270105T050000Z
+SUMMARY:Emergence: relational mindfulness practice at The Commons
+DESCRIPTION:A weekly circling and T-group-style lab led by a long-time cir
+ cling facilitator: a small group practises talking about what is happenin
+ g within and between people in the moment. The closest thing to regular i
+ n-person circling in the city\; ten minutes from home.\nPrice: $10 sugges
+ ted (free for members)\nhttps://luma.com/the-u5wu
+URL:https://luma.com/the-u5wu
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:contact-improvisation-class-jam-at-the-castro-room-4bc5a05a@sf-events
 DTSTAMP:20270105T034500Z
 DTSTART:20270105T034500Z
@@ -1019,6 +1034,19 @@ DESCRIPTION:SF's 1st and 3rd Monday contact improv night: an hour's beginn
  pp group before going.\nhttps://bay.dance/events/contact_improv/
 URL:https://bay.dance/events/contact_improv/
 LOCATION:The Castro Room\, 97 Collingwood St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
+UID:community-belonging-circle-at-the-commons-ade87faf@sf-events
+DTSTAMP:20270106T020000Z
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:Community & Belonging Circle at The Commons
+DESCRIPTION:A weekly facilitated circle that takes a different side of con
+ nection and belonging each time\, with practice exercises instead of a ta
+ lk. An easy way for a newcomer to meet people\; check the Luma page for t
+ he price.\nhttps://luma.com/the-eltn
+URL:https://luma.com/the-eltn
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:ics-6d5188f640bc@sf-events
@@ -1433,18 +1461,6 @@ LOCATION:Mission & Steuart Streets\, by Rincon Center (meeting point)\, Mi
  ssion St & Steuart St\, San Francisco\, CA 94105
 END:VEVENT
 BEGIN:VEVENT
-UID:purpose-alignment-circle-at-the-commons-09e18434@sf-events
-DTSTAMP:20270110T223000Z
-DTSTART:20270110T223000Z
-DTEND:20270111T003000Z
-SUMMARY:Purpose Alignment Circle at The Commons
-DESCRIPTION:A free small-group Purpose Alignment Circle at The Commons com
- munity space in Hayes Valley. See the Luma page for the format.\nPrice: F
- ree\nhttps://luma.com/the-lwqe
-URL:https://luma.com/the-lwqe
-LOCATION:The SF Commons\, 540 Laguna St\, San Francisco\, CA 94102
-END:VEVENT
-BEGIN:VEVENT
 UID:erik-hoffman-bon-voyage-party-jam-potluck-and-contra-dance-b-932f786a@
  sf-events
 DTSTAMP:20270110T223000Z
@@ -1828,6 +1844,19 @@ URL:https://book.squareup.com/classes/uj53t4hfgkzllp/location/DYSM7QRDVFWX
 LOCATION:El Rio\, 3158 Mission St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:nonverbal-night-at-the-commons-4690ae22@sf-events
+DTSTAMP:20270115T023000Z
+DTSTART:20270115T023000Z
+DTEND:20270115T043000Z
+SUMMARY:Nonverbal Night at The Commons
+DESCRIPTION:A voice-free hangout: two hours of socialising by writing\, dr
+ awing and gesture only\, with whiteboards and markers supplied. Awkward b
+ y design and a playful way to meet people.\nPrice: Free\nhttps://luma.com
+ /the-1tuw
+URL:https://luma.com/the-1tuw
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:immersion-colin-newman-of-wire-malka-spigel-at-gray-area-42bf09ff@sf-e
  vents
 DTSTAMP:20270115T033000Z
@@ -2112,6 +2141,18 @@ URL:https://www.meetup.com/noisebridge/events/nsftwtykccbwb/
 LOCATION:Noisebridge hackerspace\, 272 Capp St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:purpose-alignment-circle-at-the-commons-09e18434@sf-events
+DTSTAMP:20270117T220000Z
+DTSTART:20270117T220000Z
+DTEND:20270118T000000Z
+SUMMARY:Purpose Alignment Circle at The Commons
+DESCRIPTION:A free small-group Purpose Alignment Circle at The Commons com
+ munity space in Hayes Valley. See the Luma page for the format.\nPrice: F
+ ree\nhttps://luma.com/the-q0vg
+URL:https://luma.com/the-q0vg
+LOCATION:The SF Commons\, 540 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:artist-curator-talk-rael-san-fratello-at-ybca-a39d265d@sf-events
 DTSTAMP:20270117T220000Z
 DTSTART:20270117T220000Z
@@ -2220,6 +2261,21 @@ DESCRIPTION:The SF International Arts Festival's free MLK Day concert cele
 URL:https://sf.funcheap.com/lift-voice-free-mlk-day-gospelblues-concert-sf
  s-castro-theatre-2027/
 LOCATION:Castro Theatre\, 429 Castro St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
+UID:emergence-relational-mindfulness-practice-at-the-commons-734da260@sf-e
+ vents
+DTSTAMP:20270119T030000Z
+DTSTART:20270119T030000Z
+DTEND:20270119T050000Z
+SUMMARY:Emergence: relational mindfulness practice at The Commons
+DESCRIPTION:A weekly circling and T-group-style lab led by a long-time cir
+ cling facilitator: a small group practises talking about what is happenin
+ g within and between people in the moment. The closest thing to regular i
+ n-person circling in the city\; ten minutes from home.\nPrice: $10 sugges
+ ted (free for members)\nhttps://luma.com/the-6e0f
+URL:https://luma.com/the-6e0f
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:singin-in-the-rain-at-the-vogue-830b52e0@sf-events
@@ -2847,6 +2903,19 @@ LOCATION:Café du Nord (downstairs)\, 2170 Market St\, San Francisco\, CA
  94114
 END:VEVENT
 BEGIN:VEVENT
+UID:the-unknowing-lab-at-the-commons-bcef7c8f@sf-events
+DTSTAMP:20270127T023000Z
+DTSTART:20270127T023000Z
+DTEND:20270127T050000Z
+SUMMARY:The Unknowing Lab at The Commons
+DESCRIPTION:An experiential workshop that blends nervous-system science wi
+ th meditation\, somatic practice and relational exercises\, aimed at step
+ ping out of analytical loops.\nPrice: $20 suggested (free for members)\nh
+ ttps://luma.com/the-m36o
+URL:https://luma.com/the-m36o
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:long-now-talk-dakota-gruener-on-sunlight-reflection-research-03cc2d4d@
  sf-events
 DTSTAMP:20270127T030000Z
@@ -3452,6 +3521,21 @@ URL:https://www.balboamovies.com/calendar-of-events/cameron-winter-at-carn
 LOCATION:Balboa Theatre\, 3630 Balboa St\, San Francisco\, CA 94121
 END:VEVENT
 BEGIN:VEVENT
+UID:josh-zoffer-u-s-vs-china-commonwealth-club-335377c8@sf-events
+DTSTAMP:20270203T020000Z
+DTSTART:20270203T020000Z
+DTEND:20270203T040000Z
+SUMMARY:Josh Zoffer: U.S. vs. China (Commonwealth Club)
+DESCRIPTION:Former White House official Josh Zoffer argues that Washington
+  has misjudged the technology race with China and sets out how the US cou
+ ld leap ahead.\nPrice: $25 (plus 10% fee for non-members)\nhttps://www.co
+ mmonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-china
+URL:https://www.commonwealthclub.org/events/2027-02-02/josh-zoffer-us-vs-c
+ hina
+LOCATION:Commonwealth Club World Affairs\, Taube Family Auditorium\, 110 T
+ he Embarcadero\, San Francisco\, CA 94105
+END:VEVENT
+BEGIN:VEVENT
 UID:alterna-new-wave-and-goth-skate-night-at-the-church-of-8-whe-5da8e03c@
  sf-events
 DTSTAMP:20270203T040000Z
@@ -3682,6 +3766,22 @@ URL:https://www.calendarwiz.com/calendars/calendar.php?crd=makeoutroom&op=
 LOCATION:Make-Out Room\, 3225 22nd St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:real-social-connections-a-deeper-dive-authentic-relating-day-706d3e6b@
+ sf-events
+DTSTAMP:20270206T190000Z
+DTSTART:20270206T190000Z
+DTEND:20270207T030000Z
+SUMMARY:Real Social Connections: A Deeper Dive (authentic relating day at 
+ The Commons)
+DESCRIPTION:A full day of movement\, play\, authentic relating exercises\,
+  conversation and consensual touch in a trauma-informed space\, going dee
+ per than the evening editions. Above the usual price ceiling\, but the ne
+ arest thing to an authentic relating workshop in the city.\nPrice: $88 ea
+ rly bird / $111\nhttps://luma.com/the-oke0
+URL:https://luma.com/the-oke0
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:the-commons-monthly-picnic-in-alamo-square-february-135d17db@sf-events
 DTSTAMP:20270206T200000Z
 DTSTART:20270206T200000Z
@@ -3722,6 +3822,18 @@ DESCRIPTION:The final performance of Bill English's production of Jonathan
  n/rent/
 URL:https://sfplayhouse.org/2026-2027-season/rent/
 LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:marty-o-reilly-at-the-chapel-ef12488a@sf-events
+DTSTAMP:20270207T043000Z
+DTSTART:20270207T043000Z
+DTEND:20270207T063000Z
+SUMMARY:Marty O'Reilly at The Chapel
+DESCRIPTION:Santa Cruz songwriter Marty O'Reilly brings his soulful\, blue
+ s-rooted folk to the converted mortuary chapel on Valencia. Doors 7:30pm\
+ , all ages.\nPrice: $28-$30\nhttps://thechapelsf.com/music/
+URL:https://thechapelsf.com/music/
+LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:romare-live-dj-oblivion-a71cf0f3@sf-events
@@ -3863,6 +3975,19 @@ DESCRIPTION:New Orleans' Rebirth Brass Band plays Mardi Gras night\, with
 URL:https://wl.seetickets.us/event/fat-tuesday-celebration-with-rebirth-br
  ass-band/701503?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:rhiannon-giddens-0e304dc5@sf-events
+DTSTAMP:20270210T040000Z
+DTSTART:20270210T040000Z
+DTEND:20270210T060000Z
+SUMMARY:Rhiannon Giddens
+DESCRIPTION:The Grammy- and Pulitzer-winning singer\, banjo player and fid
+ dler\, a leading voice in American folk and old-time music\, plays The Fi
+ llmore two minutes from home. Doors 7pm.\nPrice: $59.50\nhttps://www.live
+ nation.com/event/G5vYZ_kQ5Ey-u/rhiannon-giddens
+URL:https://www.livenation.com/event/G5vYZ_kQ5Ey-u/rhiannon-giddens
+LOCATION:The Fillmore\, 1805 Geary Blvd\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
 UID:what-is-socialism-with-prof-brian-weiner-manny-s-f06a5c89@sf-events
@@ -4207,6 +4332,24 @@ URL:https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2027-02-
 LOCATION:Verdi Club\, 2424 Mariposa St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
+UID:michael-auerbach-prediction-markets-and-the-future-of-democr-87a37ef8@
+ sf-events
+DTSTAMP:20270218T020000Z
+DTSTART:20270218T020000Z
+DTEND:20270218T040000Z
+SUMMARY:Michael Auerbach: Prediction Markets and the Future of Democracy (
+ Commonwealth Club)
+DESCRIPTION:A talk on how prediction markets have overtaken polling in acc
+ uracy and what that means for politics. Close to the forecasting interest
+ s of the rationalist crowd.\nPrice: $25 (plus 10% fee for non-members)\nh
+ ttps://www.commonwealthclub.org/events/2027-02-17/michael-auerbach-predic
+ tion-markets-and-future-democracy
+URL:https://www.commonwealthclub.org/events/2027-02-17/michael-auerbach-pr
+ ediction-markets-and-future-democracy
+LOCATION:Commonwealth Club World Affairs\, Taube Family Auditorium\, 110 T
+ he Embarcadero\, San Francisco\, CA 94105
+END:VEVENT
+BEGIN:VEVENT
 UID:figure-drawing-at-monument-sf-sketchboard-co-9d2a8547@sf-events
 DTSTAMP:20270218T023000Z
 DTSTART:20270218T023000Z
@@ -4428,6 +4571,18 @@ DESCRIPTION:LA band Sylvie's warm\, '70s-style Laurel Canyon soft rock and
  //wl.seetickets.us/event/sylvie/710246?afflky=TheChapel
 URL:https://wl.seetickets.us/event/sylvie/710246?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:trampled-by-turtles-e0135b1b@sf-events
+DTSTAMP:20270224T040000Z
+DTSTART:20270224T040000Z
+DTEND:20270224T060000Z
+SUMMARY:Trampled By Turtles
+DESCRIPTION:The Minnesota string band plays its fast\, bluegrass-rooted in
+ die folk at The Fillmore\, two minutes from home.\nhttps://www.livenation
+ .com/event/G5vYZ_p524GIV/trampled-by-turtles
+URL:https://www.livenation.com/event/G5vYZ_p524GIV/trampled-by-turtles
+LOCATION:The Fillmore\, 1805 Geary Blvd\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
 UID:radio-free-alice-noise-pop-2027-f5392a70@sf-events
