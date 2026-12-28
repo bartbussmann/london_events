@@ -1554,6 +1554,24 @@
     "id": "2001-a-space-odyssey-in-70mm-6eb7e131"
   },
   {
+    "id": "2001-a-space-odyssey-in-70mm-at-the-castro-cafd37aa",
+    "title": "2001: A Space Odyssey in 70mm at the Castro",
+    "start": "2027-01-08T20:00:00-08:00",
+    "end": null,
+    "venue": "The Castro Theatre",
+    "address": "429 Castro St, San Francisco, CA 94114",
+    "url": "https://www.thecastro.com/",
+    "source": "venue:castro-theatre",
+    "tags": [
+      "film"
+    ],
+    "price": null,
+    "description": "Kubrick's science-fiction epic projected from a 70mm print in the restored 1922 movie palace. Doors 7pm.",
+    "neighbourhood": "Castro",
+    "cycle_minutes": 16,
+    "added": "2026-12-28"
+  },
+  {
     "id": "western-standard-time-ska-orchestra-featuring-karina-denik-67d1f69a",
     "title": "Western Standard Time Ska Orchestra featuring Karina Deniké",
     "start": "2027-01-08T21:00:00-08:00",
@@ -1908,6 +1926,25 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 15,
     "added": "2026-11-16"
+  },
+  {
+    "id": "mindful-tuesdays-self-care-for-hands-in-the-digital-age-the--91e28e9e",
+    "title": "Mindful Tuesdays: self-care for hands in the digital age (The Living Room on 9th)",
+    "start": "2027-01-12T18:30:00-08:00",
+    "end": "2027-01-12T19:30:00-08:00",
+    "venue": "The Living Room on 9th",
+    "address": "1383 9th Ave, San Francisco, CA 94122",
+    "url": "https://www.eventbrite.com/e/mindful-tuesdays-give-your-hands-a-little-love-self-care-in-the-digital-tickets-2007782690074",
+    "source": "listing:living-room-on-9th",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "Free",
+    "description": "A free hour of simple movement practices for easing hand and wrist tension, led by Garrett Hewstan in a small Inner Sunset community space. Part of a weekly series of embodiment tasters.",
+    "neighbourhood": "Inner Sunset",
+    "cycle_minutes": 22,
+    "added": "2026-12-28"
   },
   {
     "id": "happy-endings-writers-showdown-at-the-make-out-room-c4a91262",
@@ -4764,6 +4801,25 @@
     "added": "2026-12-24"
   },
   {
+    "id": "monthly-reflection-jam-at-the-commons-february-43aa940f",
+    "title": "Monthly Reflection Jam at The Commons (February)",
+    "start": "2027-02-07T17:00:00-08:00",
+    "end": "2027-02-07T19:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-ghr4",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "community",
+      "workshop"
+    ],
+    "price": "Free",
+    "description": "A first-Sunday evening of guided journaling and sharing in small groups, looking back over the past month with others from the neighbourhood.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-28"
+  },
+  {
     "title": "SF Salsa Social: beginner class + salsa & mambo dancing",
     "start": "2027-02-07T19:00:00-08:00",
     "end": null,
@@ -4876,6 +4932,43 @@
     "added": "2026-11-11"
   },
   {
+    "id": "emergence-relational-mindfulness-practice-at-the-commons-d78dcc7d",
+    "title": "Emergence: relational mindfulness practice at The Commons",
+    "start": "2027-02-08T19:00:00-08:00",
+    "end": "2027-02-08T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-oiwz",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$10 suggested (free for members)",
+    "description": "A weekly circling and T-group-style lab led by a long-time circling facilitator: a small group practises talking about what is happening within and between people in the moment. The closest thing to regular in-person circling in the city.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-28"
+  },
+  {
+    "id": "free-bluegrass-jam-concert-at-blondie-s-2968b178",
+    "title": "Free bluegrass jam & concert at Blondie's",
+    "start": "2027-02-08T20:30:00-08:00",
+    "end": null,
+    "venue": "Blondie's Bar",
+    "address": "540 Valencia St, San Francisco, CA 94110",
+    "url": "https://www.eventbrite.com/e/1990533658757",
+    "source": "listing:blondies-bluegrass",
+    "tags": [
+      "music"
+    ],
+    "price": "Free",
+    "description": "Blondie's weekly Monday bluegrass night on Valencia St, where local pickers play a set and then open up a jam.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-28"
+  },
+  {
     "id": "melia-di-kodani-the-rogue-wave-city-lights-78798e56",
     "title": "Melia di Kodani: The Rogue Wave (City Lights)",
     "start": "2027-02-09T19:00:00-08:00",
@@ -4968,6 +5061,25 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 15,
     "added": "2026-12-25"
+  },
+  {
+    "id": "kqed-live-valentine-s-dating-game-show-with-dhaya-lakshminar-99286b92",
+    "title": "KQED Live: Valentine's dating game show with Dhaya Lakshminarayanan",
+    "start": "2027-02-10T18:00:00-08:00",
+    "end": null,
+    "venue": "KQED Live (venue on the listing)",
+    "address": null,
+    "url": "https://www.kqed.org/event/7206",
+    "source": "venue:kqed",
+    "tags": [
+      "comedy",
+      "community"
+    ],
+    "price": "$25",
+    "description": "KQED's live dating game show, hosted by comedian Dhaya Lakshminarayanan, with audience participation. KQED Live shows are usually at its Mission headquarters on Mariposa St; confirm the venue on the listing.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2026-12-28"
   },
   {
     "id": "trivia-night-at-manny-s-210ee1e4",
@@ -5120,6 +5232,24 @@
     "added": "2026-11-12"
   },
   {
+    "id": "olas-perdidas-live-at-the-4-star-theater-952c559b",
+    "title": "Olas Perdidas live at the 4 Star Theater",
+    "start": "2027-02-12T20:00:00-08:00",
+    "end": "2027-02-12T23:00:00-08:00",
+    "venue": "4 Star Theater",
+    "address": "2200 Clement St, San Francisco, CA 94121",
+    "url": "https://www.4-star-movies.com/calendar-of-events/live-music-olas-perdidas",
+    "source": "venue:cinemasf-4star",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "A band that fuses son jarocho from Veracruz with the twang of spaghetti-Western soundtracks, playing a live set in the small Richmond District cinema. Doors 7pm.",
+    "neighbourhood": "Richmond",
+    "cycle_minutes": 18,
+    "added": "2026-12-28"
+  },
+  {
     "title": "Lael Neale with Spacemoth (solo)",
     "start": "2027-02-12T20:30:00-08:00",
     "end": null,
@@ -5230,6 +5360,24 @@
     "added": "2026-11-22"
   },
   {
+    "id": "richard-thompson-band-at-the-castro-464c2577",
+    "title": "Richard Thompson & Band at the Castro",
+    "start": "2027-02-13T20:00:00-08:00",
+    "end": null,
+    "venue": "The Castro Theatre",
+    "address": "429 Castro St, San Francisco, CA 94114",
+    "url": "https://www.thecastro.com/",
+    "source": "venue:castro-theatre",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "The British folk-rock guitarist and songwriter, a founder of Fairport Convention, plays with his band; Clayton Linthicum and Quinn Bachand open. Doors 7pm.",
+    "neighbourhood": "Castro",
+    "cycle_minutes": 16,
+    "added": "2026-12-28"
+  },
+  {
     "title": "Lindy in the Park: free swing dancing + beginner lesson (Valentine's Day)",
     "start": "2027-02-14T11:00:00-08:00",
     "end": "2027-02-14T14:00:00-08:00",
@@ -5247,6 +5395,25 @@
     "cycle_minutes": 19,
     "added": "2026-11-06",
     "id": "lindy-in-the-park-free-swing-dancing-beginner-lesson-valenti-cade29ff"
+  },
+  {
+    "id": "hug-the-city-valentine-s-day-workshop-and-street-takeover-th-83a556ab",
+    "title": "Hug the City: Valentine's Day workshop and street takeover (The Commons)",
+    "start": "2027-02-14T14:00:00-08:00",
+    "end": "2027-02-14T16:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-58q0",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "community",
+      "workshop"
+    ],
+    "price": "Pay what you can",
+    "description": "A playful workshop on initiating connection and handling rejection over tea, followed by heading out to offer free hugs on the street. A sociable Valentine's Day option for anyone without plans.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-28"
   },
   {
     "title": "Hello! Bachata & Kizomba Sunday (Valentine's Day)",

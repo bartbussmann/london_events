@@ -1,5 +1,11 @@
 [
   {
+    "ran_at": "2026-12-28T06:55:00-08:00",
+    "added": 9,
+    "considered": 150,
+    "notes": "Part 1: no new feed imports; Project-a-thon (5 Jan) still waitlist; pruned 6. Part 2: freshness check of 64 events 28 Dec-8 Jan - nothing changed on reachable pages. 9 adds, mostly 7-14 Feb: 2001 in 70mm at the Castro (8 Jan), free Mindful Tuesday at The Living Room on 9th (12 Jan), Commons Reflection Jam (7 Feb), Emergence circling-style lab + Blondie's bluegrass (8 Feb), KQED Valentine's dating game show (10 Feb; venue not printed on the page), Olas Perdidas at the 4 Star (12 Feb), Richard Thompson at the Castro (13 Feb), Commons 'Hug the City' Valentine's workshop (14 Feb). Weekly-rotation sources read today (not read since 21 Dec or earlier): Castro Theatre, Z Space, NCTC, SFMOMA, Root Division, Minnesota Street Project, FOG talks (no talk schedule posted), Sacred Harp (SF singing still in a private home), Ferry Building, Foodwise, MAPP, Union Square rink, Living Room on 9th, Death and Taxes, SCRAP, Blondie's, Singles Mingle (no SF dates), Bachata Tuesday, Ocean Dance (no live events), CinemaSF x3, Commons feed. Keyword searches (8): Valentine's singles, ecstatic dance Feb, contact improv Feb, Irish trad Feb, science talks Feb, Japantown Feb, one-night pottery, swing Feb - verifiable: KQED dating game show only; leads: Slavic Festival at the Russian Center on Sutter St in February (site unreachable), SF IndieFest 4-14 Feb (dates not on its home page), Studio Sumi one-night pottery 11 Feb (ClassBento blocked), Plough and Stars first-Saturday session 6 Feb (unverifiable). Unreachable: bottomofthehill.com and theploughandstars.com (TLS reset), russiancentersf.com and redbrickceramicstudio.com (no connection), thelab.org and ashkenaz.com (429), sfjazz.org (403), classbento.com and rickshawstop.com (Cloudflare)."
+  },
+  {
     "ran_at": "2026-12-27T06:50:00-08:00",
     "added": 11,
     "considered": 160,
@@ -172,11 +178,5 @@
     "added": 26,
     "considered": 119,
     "notes": "Part 1: no new feed imports; pruned 12. Part 2: 26 adds targeting thin Thanksgiving week and Dec weekdays (contact improv x2, Cat's Corner, SalsaCrazy, Irish set dancing, Dance-Along Nutcracker, 3 Manny's events, 2 gigs, NT Live, Neo-Futurists, PlayGround, Endgames, City Guides walks, Thanksgiving volunteering, Purple Rain NYE, silent skate). Removed cancelled Commonwealth Club 'Out of the Darkness' (14 Dec). Winter Solstice (12 Dec) tickets now on Eventbrite, pay-what-you-can. Pedro the Lion sold out. Blocked: rickshawstop.com, Vogue ticketing, Grace Cathedral, cyberpunkcinema tumblr."
-  },
-  {
-    "ran_at": "2026-11-07T06:45:00-08:00",
-    "added": 24,
-    "considered": 161,
-    "notes": "Part 1: curated Geoffrey Hinton x-risk talk (19 Nov, Commonwealth Club; free on Luma, 53 spots left), suppressed 1 Mox tea-time, pruned 5. Part 2: 23 adds (4 gigs, 3 markets, 3 SFMOMA/YBCA film, 3 talks, woodcarving workshop, Cityswoon 29-49 speed dating, PlayGround holiday plays, MAPP, Dada salon, etc.). Freshness check of 8-21 Nov: sold out — Do I Want Kids (10 Nov), ChinaTalk book club (17 Nov), Commons Problem playtest (21 Nov), Pedro the Lion (23 Nov, per The List); Manny's chocolate club (21 Nov) listing withdrawn, flagged possibly cancelled. Blocked: TicketTailor, Ticketmaster, Booksmith, SFJAZZ, rickshawstop.com, thefreight.org."
   }
 ]

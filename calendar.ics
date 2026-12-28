@@ -1232,6 +1232,17 @@ URL:https://thecastro.com/events/2001-a-space-odyssey-270108
 LOCATION:Castro Theatre\, 429 Castro St\, San Francisco\, CA 94114
 END:VEVENT
 BEGIN:VEVENT
+UID:2001-a-space-odyssey-in-70mm-at-the-castro-cafd37aa@sf-events
+DTSTAMP:20270109T040000Z
+DTSTART:20270109T040000Z
+DTEND:20270109T060000Z
+SUMMARY:2001: A Space Odyssey in 70mm at the Castro
+DESCRIPTION:Kubrick's science-fiction epic projected from a 70mm print in 
+ the restored 1922 movie palace. Doors 7pm.\nhttps://www.thecastro.com/
+URL:https://www.thecastro.com/
+LOCATION:The Castro Theatre\, 429 Castro St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
 UID:western-standard-time-ska-orchestra-featuring-karina-denik-67d1f69a@sf
  -events
 DTSTAMP:20270109T050000Z
@@ -1517,6 +1528,23 @@ DESCRIPTION:Blondie's weekly Monday night of local bluegrass on Valencia S
 URL:https://www.eventbrite.com/e/free-bluegrass-in-san-francisco-live-jam-
  concert-tickets-1990533654745
 LOCATION:Blondie's Bar\, 540 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:mindful-tuesdays-self-care-for-hands-in-the-digital-age-the--91e28e9e@
+ sf-events
+DTSTAMP:20270113T023000Z
+DTSTART:20270113T023000Z
+DTEND:20270113T033000Z
+SUMMARY:Mindful Tuesdays: self-care for hands in the digital age (The Livi
+ ng Room on 9th)
+DESCRIPTION:A free hour of simple movement practices for easing hand and w
+ rist tension\, led by Garrett Hewstan in a small Inner Sunset community s
+ pace. Part of a weekly series of embodiment tasters.\nPrice: Free\nhttps:
+ //www.eventbrite.com/e/mindful-tuesdays-give-your-hands-a-little-love-sel
+ f-care-in-the-digital-tickets-2007782690074
+URL:https://www.eventbrite.com/e/mindful-tuesdays-give-your-hands-a-little
+ -love-self-care-in-the-digital-tickets-2007782690074
+LOCATION:The Living Room on 9th\, 1383 9th Ave\, San Francisco\, CA 94122
 END:VEVENT
 BEGIN:VEVENT
 UID:happy-endings-writers-showdown-at-the-make-out-room-c4a91262@sf-events
@@ -3752,6 +3780,18 @@ URL:https://www.theindependentsf.com/tm-event/romare-live-dj/
 LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
+UID:monthly-reflection-jam-at-the-commons-february-43aa940f@sf-events
+DTSTAMP:20270208T010000Z
+DTSTART:20270208T010000Z
+DTEND:20270208T030000Z
+SUMMARY:Monthly Reflection Jam at The Commons (February)
+DESCRIPTION:A first-Sunday evening of guided journaling and sharing in sma
+ ll groups\, looking back over the past month with others from the neighbo
+ urhood.\nPrice: Free\nhttps://luma.com/the-ghr4
+URL:https://luma.com/the-ghr4
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:sf-salsa-social-beginner-class-salsa-mambo-dancing-80acbaac@sf-events
 DTSTAMP:20270208T030000Z
 DTSTART:20270208T030000Z
@@ -3838,6 +3878,33 @@ URL:https://www.voguemovies.com/calendar-of-events/national-theatre-live-h
 LOCATION:Vogue Theatre\, 3290 Sacramento St\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
+UID:emergence-relational-mindfulness-practice-at-the-commons-d78dcc7d@sf-e
+ vents
+DTSTAMP:20270209T030000Z
+DTSTART:20270209T030000Z
+DTEND:20270209T050000Z
+SUMMARY:Emergence: relational mindfulness practice at The Commons
+DESCRIPTION:A weekly circling and T-group-style lab led by a long-time cir
+ cling facilitator: a small group practises talking about what is happenin
+ g within and between people in the moment. The closest thing to regular i
+ n-person circling in the city.\nPrice: $10 suggested (free for members)\n
+ https://luma.com/the-oiwz
+URL:https://luma.com/the-oiwz
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:free-bluegrass-jam-concert-at-blondie-s-2968b178@sf-events
+DTSTAMP:20270209T043000Z
+DTSTART:20270209T043000Z
+DTEND:20270209T063000Z
+SUMMARY:Free bluegrass jam & concert at Blondie's
+DESCRIPTION:Blondie's weekly Monday bluegrass night on Valencia St\, where
+  local pickers play a set and then open up a jam.\nPrice: Free\nhttps://w
+ ww.eventbrite.com/e/1990533658757
+URL:https://www.eventbrite.com/e/1990533658757
+LOCATION:Blondie's Bar\, 540 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
 UID:melia-di-kodani-the-rogue-wave-city-lights-78798e56@sf-events
 DTSTAMP:20270210T030000Z
 DTSTART:20270210T030000Z
@@ -3904,6 +3971,21 @@ DESCRIPTION:The third talk in USF professor Brian Weiner's political ideol
  .eventbrite.com/e/2005819547261
 URL:https://www.eventbrite.com/e/2005819547261
 LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
+UID:kqed-live-valentine-s-dating-game-show-with-dhaya-lakshminar-99286b92@
+ sf-events
+DTSTAMP:20270211T020000Z
+DTSTART:20270211T020000Z
+DTEND:20270211T040000Z
+SUMMARY:KQED Live: Valentine's dating game show with Dhaya Lakshminarayana
+ n
+DESCRIPTION:KQED's live dating game show\, hosted by comedian Dhaya Lakshm
+ inarayanan\, with audience participation. KQED Live shows are usually at 
+ its Mission headquarters on Mariposa St\; confirm the venue on the listin
+ g.\nPrice: $25\nhttps://www.kqed.org/event/7206
+URL:https://www.kqed.org/event/7206
+LOCATION:KQED Live (venue on the listing)
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-at-manny-s-210ee1e4@sf-events
@@ -4025,6 +4107,20 @@ URL:https://www.eventbrite.com/e/bachata-lab-tickets-1543049104409
 LOCATION:Bachata Lab\, 1830 17th St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
+UID:olas-perdidas-live-at-the-4-star-theater-952c559b@sf-events
+DTSTAMP:20270213T040000Z
+DTSTART:20270213T040000Z
+DTEND:20270213T070000Z
+SUMMARY:Olas Perdidas live at the 4 Star Theater
+DESCRIPTION:A band that fuses son jarocho from Veracruz with the twang of 
+ spaghetti-Western soundtracks\, playing a live set in the small Richmond 
+ District cinema. Doors 7pm.\nhttps://www.4-star-movies.com/calendar-of-ev
+ ents/live-music-olas-perdidas
+URL:https://www.4-star-movies.com/calendar-of-events/live-music-olas-perdi
+ das
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco\, CA 94121
+END:VEVENT
+BEGIN:VEVENT
 UID:lael-neale-with-spacemoth-solo-5ea3da75@sf-events
 DTSTAMP:20270213T043000Z
 DTSTART:20270213T043000Z
@@ -4111,6 +4207,18 @@ LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
 END:VEVENT
 BEGIN:VEVENT
+UID:richard-thompson-band-at-the-castro-464c2577@sf-events
+DTSTAMP:20270214T040000Z
+DTSTART:20270214T040000Z
+DTEND:20270214T060000Z
+SUMMARY:Richard Thompson & Band at the Castro
+DESCRIPTION:The British folk-rock guitarist and songwriter\, a founder of 
+ Fairport Convention\, plays with his band\; Clayton Linthicum and Quinn B
+ achand open. Doors 7pm.\nhttps://www.thecastro.com/
+URL:https://www.thecastro.com/
+LOCATION:The Castro Theatre\, 429 Castro St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
 UID:lindy-in-the-park-free-swing-dancing-beginner-lesson-valenti-cade29ff@
  sf-events
 DTSTAMP:20270214T190000Z
@@ -4124,6 +4232,21 @@ DESCRIPTION:Free outdoor swing dancing every Sunday since 1996 on car-free
 URL:https://lindyinthepark.com/about/
 LOCATION:Golden Gate Park\, JFK Drive (8th-10th Ave)\, JFK Dr between 8th 
  & 10th Ave (behind the de Young)\, San Francisco\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:hug-the-city-valentine-s-day-workshop-and-street-takeover-th-83a556ab@
+ sf-events
+DTSTAMP:20270214T220000Z
+DTSTART:20270214T220000Z
+DTEND:20270215T000000Z
+SUMMARY:Hug the City: Valentine's Day workshop and street takeover (The Co
+ mmons)
+DESCRIPTION:A playful workshop on initiating connection and handling rejec
+ tion over tea\, followed by heading out to offer free hugs on the street.
+  A sociable Valentine's Day option for anyone without plans.\nPrice: Pay 
+ what you can\nhttps://luma.com/the-58q0
+URL:https://luma.com/the-58q0
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:hello-bachata-kizomba-sunday-valentine-s-day-4f204a71@sf-events
