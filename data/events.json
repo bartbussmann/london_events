@@ -496,7 +496,7 @@
     "tags": [
       "community"
     ],
-    "price": "$40.25",
+    "price": "$40.25 (men's tickets sold out)",
     "description": "SpeedCalifornia early-evening speed dating for singles aged 29-42: meet 8-12 people in short rounds, finished by 8pm so there is time to go on to a New Year's Eve party.",
     "neighbourhood": "Financial District",
     "cycle_minutes": 17,
@@ -898,6 +898,25 @@
     "neighbourhood": "Civic Center",
     "cycle_minutes": 10,
     "added": "2026-12-26"
+  },
+  {
+    "id": "movement-ecstatic-dance-sf-will-magid-of-balkan-bump-bc67e803",
+    "title": "MOVEMENT Ecstatic Dance SF // Will Magid (of Balkan Bump)",
+    "start": "2027-01-03T10:00:00-08:00",
+    "end": "2027-01-03T13:11:00-08:00",
+    "venue": "Sacred Heart Church (MOVEMENT)",
+    "address": "554 Fillmore St, San Francisco, CA 94117",
+    "url": "https://www.eventbrite.com/e/movement-ecstatic-dance-sf-will-magid-of-balkan-bump-registration-2007934985594",
+    "source": "venue:movement",
+    "tags": [
+      "dance",
+      "community"
+    ],
+    "price": null,
+    "description": "The weekly sober, free-form Sunday-morning ecstatic dance in the old Sacred Heart church, eight minutes from home, with a guest DJ each week. Come alone; nobody needs a partner or steps.",
+    "neighbourhood": "Lower Haight",
+    "cycle_minutes": 8,
+    "added": "2026-12-29"
   },
   {
     "title": "Lindy in the Park: free swing dancing + beginner lesson",
@@ -1546,7 +1565,7 @@
       "outdoors",
       "art"
     ],
-    "price": "$19.72-$38.12",
+    "price": "$19.72-$38.12 (sold out)",
     "description": "A twilight walk through Chinatown's back alleys with the San Francisco Neon authors Al Barna and Randall Ann Homan, looking at ghost signs and vintage neon. It ends at dusk with the restored Golden Star Radio sign on Clay Street.",
     "neighbourhood": "Chinatown",
     "cycle_minutes": 17,
@@ -1587,6 +1606,25 @@
     "cycle_minutes": 17,
     "added": "2026-11-06",
     "id": "swirlies-with-seko-69025660"
+  },
+  {
+    "id": "movement-ecstatic-dance-sf-mycelial-0e94be8b",
+    "title": "MOVEMENT Ecstatic Dance SF // Mycelial",
+    "start": "2027-01-10T10:00:00-08:00",
+    "end": "2027-01-10T13:11:00-08:00",
+    "venue": "Sacred Heart Church (MOVEMENT)",
+    "address": "554 Fillmore St, San Francisco, CA 94117",
+    "url": "https://www.eventbrite.com/e/movement-ecstatic-dance-sf-mycelial-registration-2007934989606",
+    "source": "venue:movement",
+    "tags": [
+      "dance",
+      "community"
+    ],
+    "price": null,
+    "description": "The weekly sober, free-form Sunday-morning ecstatic dance in the old Sacred Heart church, eight minutes from home, with a guest DJ each week. Come alone; nobody needs a partner or steps.",
+    "neighbourhood": "Lower Haight",
+    "cycle_minutes": 8,
+    "added": "2026-12-29"
   },
   {
     "title": "Lindy in the Park: free swing dancing + beginner lesson",
@@ -2097,6 +2135,25 @@
     "neighbourhood": "Embarcadero",
     "cycle_minutes": 22,
     "added": "2026-12-25"
+  },
+  {
+    "id": "nightlife-off-the-grid-the-science-of-prediction-cal-academy-624f2ce6",
+    "title": "NightLife: Off the Grid, the Science of Prediction (Cal Academy)",
+    "start": "2027-01-14T18:00:00-08:00",
+    "end": "2027-01-14T22:00:00-08:00",
+    "venue": "California Academy of Sciences",
+    "address": "55 Music Concourse Dr, San Francisco, CA 94118",
+    "url": "https://www.calacademy.org/nightlife",
+    "source": "venue:cal-academy",
+    "tags": [
+      "talk",
+      "community"
+    ],
+    "price": "$26",
+    "description": "NightLife returns from its winter break with an evening on tarot, astrology and the real science of luck, odds and prediction, alongside the aquarium and rainforest after hours. 21+.",
+    "neighbourhood": "Golden Gate Park",
+    "cycle_minutes": 19,
+    "added": "2026-12-29"
   },
   {
     "id": "second-thursdays-figure-drawing-at-el-rio-sketchboard-co-db153cc5",
@@ -3074,6 +3131,25 @@
     "added": "2026-11-23"
   },
   {
+    "id": "5rhythms-wild-release-with-vehllia-tranne-the-city-waves-82ac59b3",
+    "title": "5Rhythms Wild Release with Vehllia Tranne (The City Waves)",
+    "start": "2027-01-22T19:00:00-08:00",
+    "end": "2027-01-22T20:45:00-08:00",
+    "venue": "ABADA-Capoeira San Francisco (The City Waves)",
+    "address": "3221 22nd St, San Francisco, CA 94110",
+    "url": "https://momence.com/s/149006840",
+    "source": "venue:the-city-waves",
+    "tags": [
+      "dance",
+      "community"
+    ],
+    "price": "$35",
+    "description": "Friday-night 5Rhythms wave at the Mission capoeira studio: free-form conscious dance through five rhythms, open to newcomers on a drop-in basis.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 22,
+    "added": "2026-12-29"
+  },
+  {
     "title": "Eliane Elias Quartet: Antônio Carlos Jobim Centennial Celebration",
     "start": "2027-01-22T19:30:00-08:00",
     "end": null,
@@ -3260,6 +3336,25 @@
     "neighbourhood": "Hunters Point",
     "cycle_minutes": 35,
     "added": "2026-11-23"
+  },
+  {
+    "id": "movement-ecstatic-dance-sf-neptune-bc62b80b",
+    "title": "MOVEMENT Ecstatic Dance SF // Neptune",
+    "start": "2027-01-24T10:00:00-08:00",
+    "end": "2027-01-24T13:11:00-08:00",
+    "venue": "Sacred Heart Church (MOVEMENT)",
+    "address": "554 Fillmore St, San Francisco, CA 94117",
+    "url": "https://www.eventbrite.com/e/movement-ecstatic-dance-sf-neptune-registration-2007934997630",
+    "source": "venue:movement",
+    "tags": [
+      "dance",
+      "community"
+    ],
+    "price": null,
+    "description": "The weekly sober, free-form Sunday-morning ecstatic dance in the old Sacred Heart church, eight minutes from home, with a guest DJ each week. Come alone; nobody needs a partner or steps.",
+    "neighbourhood": "Lower Haight",
+    "cycle_minutes": 8,
+    "added": "2026-12-29"
   },
   {
     "id": "sf-city-guides-free-walking-tour-haight-ashbury-b0c295ae",
@@ -4408,6 +4503,25 @@
     "added": "2026-12-23"
   },
   {
+    "id": "after-dark-sexplorations-at-the-exploratorium-173d0054",
+    "title": "After Dark: Sexplorations at the Exploratorium",
+    "start": "2027-02-04T18:00:00-08:00",
+    "end": "2027-02-04T22:00:00-08:00",
+    "venue": "Exploratorium",
+    "address": "Pier 15, The Embarcadero, San Francisco, CA 94111",
+    "url": "https://www.exploratorium.edu/visit/calendar/after-dark",
+    "source": "venue:exploratorium",
+    "tags": [
+      "talk",
+      "art"
+    ],
+    "price": null,
+    "description": "The adults-only Thursday night takes a pre-Valentine's look at the science of attraction and mating habits in the natural world, alongside the 650 hands-on exhibits. 18+.",
+    "neighbourhood": "Embarcadero",
+    "cycle_minutes": 22,
+    "added": "2026-12-29"
+  },
+  {
     "title": "Cécile McLorin Salvant",
     "start": "2027-02-04T19:30:00-08:00",
     "end": null,
@@ -5044,6 +5158,25 @@
     "id": "16th-annual-salsa-rueda-festival-07480f94"
   },
   {
+    "id": "nightlife-mix-mingle-cal-academy-d5de53ee",
+    "title": "NightLife: Mix & Mingle (Cal Academy)",
+    "start": "2027-02-11T18:00:00-08:00",
+    "end": "2027-02-11T22:00:00-08:00",
+    "venue": "California Academy of Sciences",
+    "address": "55 Music Concourse Dr, San Francisco, CA 94118",
+    "url": "https://www.calacademy.org/nightlife",
+    "source": "venue:cal-academy",
+    "tags": [
+      "community",
+      "talk"
+    ],
+    "price": "$26",
+    "description": "The Cal Academy's pre-Valentine's NightLife, billed for friend dates and first dates alike, with the aquarium and rainforest open after hours. A sociable Thursday for meeting people. 21+.",
+    "neighbourhood": "Golden Gate Park",
+    "cycle_minutes": 19,
+    "added": "2026-12-29"
+  },
+  {
     "id": "grace-hwang-lynch-how-to-cook-rice-omnivore-books-author-tal-c7067d69",
     "title": "Grace Hwang Lynch: How to Cook Rice (Omnivore Books author talk)",
     "start": "2027-02-11T18:30:00-08:00",
@@ -5340,6 +5473,24 @@
     "added": "2026-11-12"
   },
   {
+    "id": "jonathan-richman-featuring-tommy-larkins-on-the-drums-656cdf53",
+    "title": "Jonathan Richman featuring Tommy Larkins on the drums",
+    "start": "2027-02-14T20:00:00-08:00",
+    "end": null,
+    "venue": "Great American Music Hall",
+    "address": "859 O'Farrell St, San Francisco, CA 94109",
+    "url": "https://wl.seetickets.us/event/JONATHAN-RICHMAN-featuring-TOMMY-LARKINS-on-the-drums/710425?afflky=GreatAmericanMusicHall",
+    "source": "venue:great-american-music-hall",
+    "tags": [
+      "music"
+    ],
+    "price": "$39.56-$70.78 incl. fees",
+    "description": "The Modern Lovers founder plays his wry, tender songs with long-time drummer Tommy Larkins. Second of two nights; doors 7pm.",
+    "neighbourhood": "Tenderloin",
+    "cycle_minutes": 8,
+    "added": "2026-12-29"
+  },
+  {
     "id": "salsacrazy-mondays-on-presidents-day-salsa-lesson-salsa-bach-8ef75778",
     "title": "SalsaCrazy Mondays on Presidents' Day: salsa lesson + salsa/bachata dancing",
     "start": "2027-02-15T18:30:00-08:00",
@@ -5543,6 +5694,24 @@
     "id": "jess-williamson-with-andrew-sa-noise-pop-2027-f7ac9e71"
   },
   {
+    "id": "jess-williamson-with-andrew-sa-86d57094",
+    "title": "Jess Williamson with Andrew Sa",
+    "start": "2027-02-18T20:00:00-08:00",
+    "end": null,
+    "venue": "Great American Music Hall",
+    "address": "859 O'Farrell St, San Francisco, CA 94109",
+    "url": "https://wl.seetickets.us/event/jess-williamson/707156?afflky=GreatAmericanMusicHall",
+    "source": "venue:great-american-music-hall",
+    "tags": [
+      "music"
+    ],
+    "price": "$35.39 incl. fees",
+    "description": "Texas-raised indie-folk and country songwriter Jess Williamson, also half of Plains, headlines the ornate Tenderloin hall. Doors 7pm.",
+    "neighbourhood": "Tenderloin",
+    "cycle_minutes": 8,
+    "added": "2026-12-29"
+  },
+  {
     "id": "lizard-boy-at-sf-playhouse-first-performance-16904a69",
     "title": "Lizard Boy at SF Playhouse (first performance)",
     "start": "2027-02-19T20:00:00-08:00",
@@ -5654,6 +5823,24 @@
     "neighbourhood": "Tenderloin",
     "cycle_minutes": 8,
     "added": "2026-11-15"
+  },
+  {
+    "id": "cut-worms-solo-at-swedish-american-hall-noise-pop-eecc88a9",
+    "title": "Cut Worms (solo) at Swedish American Hall (Noise Pop)",
+    "start": "2027-02-22T19:00:00-08:00",
+    "end": null,
+    "venue": "Swedish American Hall",
+    "address": "2174 Market St, San Francisco, CA 94114",
+    "url": "https://cafedunord.com/shows/2027-02-22-cut-worms",
+    "source": "venue:cafe-du-nord",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "Max Clarke's Cut Worms plays a solo set of his 1960s-tinged folk-pop upstairs in the wood-panelled hall above Café du Nord, as part of Noise Pop. Doors 6pm, show 7pm; 21+.",
+    "neighbourhood": "Upper Market",
+    "cycle_minutes": 13,
+    "added": "2026-12-29"
   },
   {
     "id": "roar-shack-live-timo-andres-000796f5",

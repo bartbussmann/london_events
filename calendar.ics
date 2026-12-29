@@ -388,9 +388,9 @@ DTEND:20270101T040000Z
 SUMMARY:New Year's Eve speed dating (ages 29-42) at The Jay Hotel
 DESCRIPTION:SpeedCalifornia early-evening speed dating for singles aged 29
  -42: meet 8-12 people in short rounds\, finished by 8pm so there is time 
- to go on to a New Year's Eve party.\nPrice: $40.25\nhttps://www.eventbrit
- e.com/e/speedcalifornia-ages-29-42-san-francisco-speed-dating-tickets-200
- 5929928414
+ to go on to a New Year's Eve party.\nPrice: $40.25 (men's tickets sold ou
+ t)\nhttps://www.eventbrite.com/e/speedcalifornia-ages-29-42-san-francisco
+ -speed-dating-tickets-2005929928414
 URL:https://www.eventbrite.com/e/speedcalifornia-ages-29-42-san-francisco-
  speed-dating-tickets-2005929928414
 LOCATION:The Jay Hotel\, 433 Clay St\, San Francisco\, CA 94111
@@ -716,6 +716,23 @@ DESCRIPTION:Free general admission all day\, with a Ruth Asawa Day program
  Center.\nPrice: Free\nhttps://calendar.asianart.org/
 URL:https://calendar.asianart.org/
 LOCATION:Asian Art Museum\, 200 Larkin St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:movement-ecstatic-dance-sf-will-magid-of-balkan-bump-bc67e803@sf-event
+ s
+DTSTAMP:20270103T180000Z
+DTSTART:20270103T180000Z
+DTEND:20270103T211100Z
+SUMMARY:MOVEMENT Ecstatic Dance SF // Will Magid (of Balkan Bump)
+DESCRIPTION:The weekly sober\, free-form Sunday-morning ecstatic dance in 
+ the old Sacred Heart church\, eight minutes from home\, with a guest DJ e
+ ach week. Come alone\; nobody needs a partner or steps.\nhttps://www.even
+ tbrite.com/e/movement-ecstatic-dance-sf-will-magid-of-balkan-bump-registr
+ ation-2007934985594
+URL:https://www.eventbrite.com/e/movement-ecstatic-dance-sf-will-magid-of-
+ balkan-bump-registration-2007934985594
+LOCATION:Sacred Heart Church (MOVEMENT)\, 554 Fillmore St\, San Francisco\
+ , CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:lindy-in-the-park-free-swing-dancing-beginner-lesson-99fb5a59@sf-event
@@ -1218,8 +1235,8 @@ SUMMARY:Chinatown SF Neon Walking Tour
 DESCRIPTION:A twilight walk through Chinatown's back alleys with the San F
  rancisco Neon authors Al Barna and Randall Ann Homan\, looking at ghost s
  igns and vintage neon. It ends at dusk with the restored Golden Star Radi
- o sign on Clay Street.\nPrice: $19.72-$38.12\nhttps://www.eventbrite.com/
- e/chinatown-sf-neon-walking-tour-19-tickets-2004693773040
+ o sign on Clay Street.\nPrice: $19.72-$38.12 (sold out)\nhttps://www.even
+ tbrite.com/e/chinatown-sf-neon-walking-tour-19-tickets-2004693773040
 URL:https://www.eventbrite.com/e/chinatown-sf-neon-walking-tour-19-tickets
  -2004693773040
 LOCATION:Chinatown YMCA (meeting point\, on the sidewalk)\, 855 Sacramento
@@ -1251,6 +1268,22 @@ DESCRIPTION:The Boston shoegaze and indie-rock cult band at the Chapel (fo
  vent/swirlies/706410?afflky=TheChapel
 URL:https://wl.seetickets.us/event/swirlies/706410?afflky=TheChapel
 LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:movement-ecstatic-dance-sf-mycelial-0e94be8b@sf-events
+DTSTAMP:20270110T180000Z
+DTSTART:20270110T180000Z
+DTEND:20270110T211100Z
+SUMMARY:MOVEMENT Ecstatic Dance SF // Mycelial
+DESCRIPTION:The weekly sober\, free-form Sunday-morning ecstatic dance in 
+ the old Sacred Heart church\, eight minutes from home\, with a guest DJ e
+ ach week. Come alone\; nobody needs a partner or steps.\nhttps://www.even
+ tbrite.com/e/movement-ecstatic-dance-sf-mycelial-registration-20079349896
+ 06
+URL:https://www.eventbrite.com/e/movement-ecstatic-dance-sf-mycelial-regis
+ tration-2007934989606
+LOCATION:Sacred Heart Church (MOVEMENT)\, 554 Fillmore St\, San Francisco\
+ , CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:lindy-in-the-park-free-swing-dancing-beginner-lesson-d985a5fa@sf-event
@@ -1668,6 +1701,21 @@ DESCRIPTION:The adults-only Thursday night at the Exploratorium turns to f
 URL:https://www.exploratorium.edu/visit/calendar/after-dark
 LOCATION:Exploratorium\, Pier 15\, The Embarcadero\, San Francisco\, CA 94
  111
+END:VEVENT
+BEGIN:VEVENT
+UID:nightlife-off-the-grid-the-science-of-prediction-cal-academy-624f2ce6@
+ sf-events
+DTSTAMP:20270115T020000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T060000Z
+SUMMARY:NightLife: Off the Grid\, the Science of Prediction (Cal Academy)
+DESCRIPTION:NightLife returns from its winter break with an evening on tar
+ ot\, astrology and the real science of luck\, odds and prediction\, along
+ side the aquarium and rainforest after hours. 21+.\nPrice: $26\nhttps://w
+ ww.calacademy.org/nightlife
+URL:https://www.calacademy.org/nightlife
+LOCATION:California Academy of Sciences\, 55 Music Concourse Dr\, San Fran
+ cisco\, CA 94118
 END:VEVENT
 BEGIN:VEVENT
 UID:second-thursdays-figure-drawing-at-el-rio-sketchboard-co-db153cc5@sf-e
@@ -2443,6 +2491,20 @@ LOCATION:Marines' Memorial Theatre\, 609 Sutter St\, San Francisco\, CA 94
  102
 END:VEVENT
 BEGIN:VEVENT
+UID:5rhythms-wild-release-with-vehllia-tranne-the-city-waves-82ac59b3@sf-e
+ vents
+DTSTAMP:20270123T030000Z
+DTSTART:20270123T030000Z
+DTEND:20270123T044500Z
+SUMMARY:5Rhythms Wild Release with Vehllia Tranne (The City Waves)
+DESCRIPTION:Friday-night 5Rhythms wave at the Mission capoeira studio: fre
+ e-form conscious dance through five rhythms\, open to newcomers on a drop
+ -in basis.\nPrice: $35\nhttps://momence.com/s/149006840
+URL:https://momence.com/s/149006840
+LOCATION:ABADA-Capoeira San Francisco (The City Waves)\, 3221 22nd St\, Sa
+ n Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
 UID:eliane-elias-quartet-ant-nio-carlos-jobim-centennial-celebra-b808515e@
  sf-events
 DTSTAMP:20270123T033000Z
@@ -2595,6 +2657,22 @@ URL:https://www.eventbrite.com/e/wild-oyster-projects-monthly-volunteer-wo
  rk-day-sf-tickets-1989608938895
 LOCATION:Wild Oyster Project SF shell site\, 1901 Innes Ave\, San Francisc
  o\, CA 94124
+END:VEVENT
+BEGIN:VEVENT
+UID:movement-ecstatic-dance-sf-neptune-bc62b80b@sf-events
+DTSTAMP:20270124T180000Z
+DTSTART:20270124T180000Z
+DTEND:20270124T211100Z
+SUMMARY:MOVEMENT Ecstatic Dance SF // Neptune
+DESCRIPTION:The weekly sober\, free-form Sunday-morning ecstatic dance in 
+ the old Sacred Heart church\, eight minutes from home\, with a guest DJ e
+ ach week. Come alone\; nobody needs a partner or steps.\nhttps://www.even
+ tbrite.com/e/movement-ecstatic-dance-sf-neptune-registration-200793499763
+ 0
+URL:https://www.eventbrite.com/e/movement-ecstatic-dance-sf-neptune-regist
+ ration-2007934997630
+LOCATION:Sacred Heart Church (MOVEMENT)\, 554 Fillmore St\, San Francisco\
+ , CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:sf-city-guides-free-walking-tour-haight-ashbury-b0c295ae@sf-events
@@ -3480,6 +3558,20 @@ LOCATION:Mission City Swing (Russian Center of San Francisco)\, 2460 Sutte
  r St\, San Francisco\, CA 94115
 END:VEVENT
 BEGIN:VEVENT
+UID:after-dark-sexplorations-at-the-exploratorium-173d0054@sf-events
+DTSTAMP:20270205T020000Z
+DTSTART:20270205T020000Z
+DTEND:20270205T060000Z
+SUMMARY:After Dark: Sexplorations at the Exploratorium
+DESCRIPTION:The adults-only Thursday night takes a pre-Valentine's look at
+  the science of attraction and mating habits in the natural world\, along
+ side the 650 hands-on exhibits. 18+.\nhttps://www.exploratorium.edu/visit
+ /calendar/after-dark
+URL:https://www.exploratorium.edu/visit/calendar/after-dark
+LOCATION:Exploratorium\, Pier 15\, The Embarcadero\, San Francisco\, CA 94
+ 111
+END:VEVENT
+BEGIN:VEVENT
 UID:c-cile-mclorin-salvant-4edacc80@sf-events
 DTSTAMP:20270205T033000Z
 DTSTART:20270205T033000Z
@@ -3954,6 +4046,20 @@ LOCATION:Grand Hyatt San Francisco\, 345 Stockton St\, San Francisco\, CA
  94108
 END:VEVENT
 BEGIN:VEVENT
+UID:nightlife-mix-mingle-cal-academy-d5de53ee@sf-events
+DTSTAMP:20270212T020000Z
+DTSTART:20270212T020000Z
+DTEND:20270212T060000Z
+SUMMARY:NightLife: Mix & Mingle (Cal Academy)
+DESCRIPTION:The Cal Academy's pre-Valentine's NightLife\, billed for frien
+ d dates and first dates alike\, with the aquarium and rainforest open aft
+ er hours. A sociable Thursday for meeting people. 21+.\nPrice: $26\nhttps
+ ://www.calacademy.org/nightlife
+URL:https://www.calacademy.org/nightlife
+LOCATION:California Academy of Sciences\, 55 Music Concourse Dr\, San Fran
+ cisco\, CA 94118
+END:VEVENT
+BEGIN:VEVENT
 UID:grace-hwang-lynch-how-to-cook-rice-omnivore-books-author-tal-c7067d69@
  sf-events
 DTSTAMP:20270212T023000Z
@@ -4192,6 +4298,23 @@ LOCATION:USS Hornet Sea\, Air & Space Museum\, 707 W Hornet Ave\, Alameda\
  , CA 94501
 END:VEVENT
 BEGIN:VEVENT
+UID:jonathan-richman-featuring-tommy-larkins-on-the-drums-656cdf53@sf-even
+ ts
+DTSTAMP:20270215T040000Z
+DTSTART:20270215T040000Z
+DTEND:20270215T060000Z
+SUMMARY:Jonathan Richman featuring Tommy Larkins on the drums
+DESCRIPTION:The Modern Lovers founder plays his wry\, tender songs with lo
+ ng-time drummer Tommy Larkins. Second of two nights\; doors 7pm.\nPrice: 
+ $39.56-$70.78 incl. fees\nhttps://wl.seetickets.us/event/JONATHAN-RICHMAN
+ -featuring-TOMMY-LARKINS-on-the-drums/710425?afflky=GreatAmericanMusicHal
+ l
+URL:https://wl.seetickets.us/event/JONATHAN-RICHMAN-featuring-TOMMY-LARKIN
+ S-on-the-drums/710425?afflky=GreatAmericanMusicHall
+LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
+  94109
+END:VEVENT
+BEGIN:VEVENT
 UID:salsacrazy-mondays-on-presidents-day-salsa-lesson-salsa-bach-8ef75778@
  sf-events
 DTSTAMP:20270216T023000Z
@@ -4355,6 +4478,21 @@ LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
 END:VEVENT
 BEGIN:VEVENT
+UID:jess-williamson-with-andrew-sa-86d57094@sf-events
+DTSTAMP:20270219T040000Z
+DTSTART:20270219T040000Z
+DTEND:20270219T060000Z
+SUMMARY:Jess Williamson with Andrew Sa
+DESCRIPTION:Texas-raised indie-folk and country songwriter Jess Williamson
+ \, also half of Plains\, headlines the ornate Tenderloin hall. Doors 7pm.
+ \nPrice: $35.39 incl. fees\nhttps://wl.seetickets.us/event/jess-williamso
+ n/707156?afflky=GreatAmericanMusicHall
+URL:https://wl.seetickets.us/event/jess-williamson/707156?afflky=GreatAmer
+ icanMusicHall
+LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
+  94109
+END:VEVENT
+BEGIN:VEVENT
 UID:lizard-boy-at-sf-playhouse-first-performance-16904a69@sf-events
 DTSTAMP:20270220T040000Z
 DTSTART:20270220T040000Z
@@ -4436,6 +4574,19 @@ URL:https://wl.seetickets.us/event/into-it-over-it/709843?afflky=GreatAmer
  icanMusicHall
 LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
+END:VEVENT
+BEGIN:VEVENT
+UID:cut-worms-solo-at-swedish-american-hall-noise-pop-eecc88a9@sf-events
+DTSTAMP:20270223T030000Z
+DTSTART:20270223T030000Z
+DTEND:20270223T050000Z
+SUMMARY:Cut Worms (solo) at Swedish American Hall (Noise Pop)
+DESCRIPTION:Max Clarke's Cut Worms plays a solo set of his 1960s-tinged fo
+ lk-pop upstairs in the wood-panelled hall above Café du Nord\, as part o
+ f Noise Pop. Doors 6pm\, show 7pm\; 21+.\nhttps://cafedunord.com/shows/20
+ 27-02-22-cut-worms
+URL:https://cafedunord.com/shows/2027-02-22-cut-worms
+LOCATION:Swedish American Hall\, 2174 Market St\, San Francisco\, CA 94114
 END:VEVENT
 BEGIN:VEVENT
 UID:roar-shack-live-timo-andres-000796f5@sf-events
