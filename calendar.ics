@@ -5,106 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:San Francisco Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-UID:5rhythms-sweat-your-prayers-with-aaron-lifshin-the-city-wave-f0e24659@
- sf-events
-DTSTAMP:20261227T170000Z
-DTSTART:20261227T170000Z
-DTEND:20261227T184500Z
-SUMMARY:5Rhythms Sweat Your Prayers with Aaron Lifshin (The City Waves)
-DESCRIPTION:Sunday-morning 5Rhythms practice: a facilitated wave through F
- lowing\, Staccato\, Chaos\, Lyrical and Stillness\, danced in community w
- ith no steps to learn. Drop-ins welcome.\nPrice: $35\nhttps://momence.com
- /s/141598558
-URL:https://momence.com/s/141598558
-LOCATION:ABADA-Capoeira San Francisco (The City Waves)\, 3221 22nd St\, Sa
- n Francisco\, CA 94110
-END:VEVENT
-BEGIN:VEVENT
-UID:movement-ecstatic-dance-sf-alia-22a244f6@sf-events
-DTSTAMP:20261227T180000Z
-DTSTART:20261227T180000Z
-DTEND:20261227T211100Z
-SUMMARY:MOVEMENT Ecstatic Dance SF // Alia
-DESCRIPTION:The last MOVEMENT Sunday ecstatic dance of 2026\, with DJ Alia
-  in the old Sacred Heart church. A sober\, free-form dance morning to sha
- ke off Christmas week.\nPrice: $30-$50\nhttps://www.eventbrite.com/e/move
- ment-ecstatic-dance-sf-alia-registration-2005230514448
-URL:https://www.eventbrite.com/e/movement-ecstatic-dance-sf-alia-registrat
- ion-2005230514448
-LOCATION:Sacred Heart Church (MOVEMENT)\, 554 Fillmore St\, San Francisco\
- , CA 94117
-END:VEVENT
-BEGIN:VEVENT
-UID:ranger-walk-250-years-on-the-presidio-31020b18@sf-events
-DTSTAMP:20261227T190000Z
-DTSTART:20261227T190000Z
-DTEND:20261227T200000Z
-SUMMARY:Ranger walk: 250 Years on the Presidio
-DESCRIPTION:A free one-hour\, flat half-mile walk with a National Park Ser
- vice ranger over Presidio Tunnel Tops and the Main Post. It traces the si
- te from the Ohlone through the Spanish and US Army years to a national pa
- rk\, in its 250th year.\nPrice: Free\nhttps://www.parksconservancy.org/no
- de/5047
-URL:https://www.parksconservancy.org/node/5047
-LOCATION:Presidio Visitor Center (meet near Anza)\, 210 Lincoln Blvd\, San
-  Francisco\, CA 94129
-END:VEVENT
-BEGIN:VEVENT
-UID:irish-trad-seisi-n-at-the-plough-and-stars-3e02d160@sf-events
-DTSTAMP:20261227T210000Z
-DTSTART:20261227T210000Z
-DTEND:20261228T000000Z
-SUMMARY:Irish trad seisiún at the Plough and Stars
-DESCRIPTION:The Plough's Sunday-afternoon Irish session (listed on the pub
- 's December calendar)\, a relaxed post-Christmas afternoon of fiddles\, f
- lutes and pints. Listeners welcome\; bring an instrument if you play.\nPr
- ice: Free\nhttps://www.theploughandstars.com/
-URL:https://www.theploughandstars.com/
-LOCATION:The Plough and Stars\, 116 Clement St\, San Francisco\, CA 94118
-END:VEVENT
-BEGIN:VEVENT
-UID:mark-eitzel-funeral-cake-strange-cities-devoted-fans-more-95db3a96@sf-
- events
-DTSTAMP:20261228T003000Z
-DTSTART:20261228T003000Z
-DTEND:20261228T070000Z
-SUMMARY:Mark Eitzel\, Funeral Cake\, Strange Cities\, Devoted Fans + more
-DESCRIPTION:American Music Club's Mark Eitzel headlines a $10 all-ages aft
- ernoon-into-night bill of local indie\, shoegaze and country-punk bands. 
- Doors 4pm.\nPrice: $10\nhttp://www.bottomofthehill.com/20261227.html
-URL:http://www.bottomofthehill.com/20261227.html
-LOCATION:Bottom of the Hill\, 1233 17th St\, San Francisco\, CA 94107
-END:VEVENT
-BEGIN:VEVENT
-UID:cuban-jam-with-guajir-n-at-the-boom-boom-room-12daea26@sf-events
-DTSTAMP:20261228T033000Z
-DTSTART:20261228T033000Z
-DTEND:20261228T073000Z
-SUMMARY:Cuban Jam with Guajirón at the Boom Boom Room
-DESCRIPTION:Guajirón play a live Afro-Cuban set for salsa dancing\, and m
- usicians are welcome to sit in. It's a free Sunday-night party in a Fillm
- ore music bar.\nPrice: Free\nhttps://guajiron.com/shows/boom-boom-room-cu
- ban-jam-2026-12-27/
-URL:https://guajiron.com/shows/boom-boom-room-cuban-jam-2026-12-27/
-LOCATION:Boom Boom Room\, 1601 Fillmore St\, San Francisco\, CA 94115
-END:VEVENT
-BEGIN:VEVENT
-UID:jerry-s-middle-finger-fd53971c@sf-events
-DTSTAMP:20261228T040000Z
-DTSTART:20261228T040000Z
-DTEND:20261228T060000Z
-SUMMARY:Jerry's Middle Finger
-DESCRIPTION:A much-loved band reviving the Jerry Garcia Band songbook (sou
- l\, reggae\, Motown and gospel-tinged jams)\, in a dance-friendly\, mostl
- y standing room. It's the second of two nights (Sat Dec 26 too)\; doors 7
- pm.\nPrice: $34 adv / $37 door\nhttps://wl.seetickets.us/event/Jerrys-Mid
- dle-Finger/701374?afflky=GreatAmericanMusicHall
-URL:https://wl.seetickets.us/event/Jerrys-Middle-Finger/701374?afflky=Grea
- tAmericanMusicHall
-LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
-  94109
-END:VEVENT
-BEGIN:VEVENT
 UID:alamo-drafthouse-the-apartment-3f26c176@sf-events
 DTSTAMP:20261229T030000Z
 DTSTART:20261229T030000Z
@@ -883,12 +783,12 @@ UID:ics-6d5188f640bc@sf-events
 DTSTAMP:20270106T023000Z
 DTSTART:20270106T023000Z
 DTEND:20270106T043000Z
-SUMMARY:Project-a-thon: Short Timelines
-DESCRIPTION:AI Safety SF discussion and group brainstorm on what to do giv
- en short AI timelines\, aimed at members concerned about catastrophic ris
- k\; do one of the listed readings beforehand. Registration is full\, so j
- oin the waitlist on Luma.\nPrice: Free (currently full - waitlist)\nhttps
- ://luma.com/aisafety-iq97
+SUMMARY:Meetup: Short Timelines (AI Safety SF)
+DESCRIPTION:An attendee-led AI Safety SF evening on what to do given short
+  AI timelines\, aimed at members concerned about catastrophic risk: open 
+ discussion and group brainstorming. Registration has reopened since it wa
+ s renamed from 'Project-a-thon'.\nPrice: Free (RSVP)\nhttps://luma.com/ai
+ safety-iq97
 URL:https://luma.com/aisafety-iq97
 LOCATION:Mox\, 1680 Mission St\, San Francisco\, CA 94103
 END:VEVENT
@@ -970,6 +870,20 @@ DESCRIPTION:A fast-paced speed dating evening for singles in the suggested
 URL:https://www.eventbrite.com/e/new-year-singles-speed-dating-sf-ages-23-
  39-suggested-tickets-2007175844984
 LOCATION:ERIA Marina\, 2300 Chestnut St\, San Francisco\, CA 94123
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-7bf6e612c9c7@sf-events
+DTSTAMP:20270107T030000Z
+DTSTART:20270107T030000Z
+DTEND:20270107T050000Z
+SUMMARY:Big Brain Lecture: Beyond CSI\, What Bones Reveal About Life and D
+ eath
+DESCRIPTION:Forensic anthropologist Amanda Feldman gives an interactive ba
+ r lecture on how a skeleton records who someone was\, how they lived and 
+ sometimes how they died. Eight minutes from home.\nPrice: $27\nhttps://lu
+ ma.com/ck9zmnwg
+URL:https://luma.com/ck9zmnwg
+LOCATION:Madrone Art Bar\, 500 Divisadero St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:hayes-valley-comedy-night-at-the-function-db2a9802@sf-events
@@ -1489,6 +1403,19 @@ URL:https://www.eventbrite.com/e/mindful-tuesdays-give-your-hands-a-little
 LOCATION:The Living Room on 9th\, 1383 9th Ave\, San Francisco\, CA 94122
 END:VEVENT
 BEGIN:VEVENT
+UID:ics-9bbe5df08964@sf-events
+DTSTAMP:20270113T023000Z
+DTSTART:20270113T023000Z
+DTEND:20270113T050000Z
+SUMMARY:Big Brain Lecture: What Poetry Can Teach Us About Being Human
+DESCRIPTION:A poet's talk on how verse helps people sit with love\, grief 
+ and curiosity\, run with games and drinks in a Cole Valley shop-bar. Bill
+ ed as a sociable night as much as a lecture.\nPrice: $27\nhttps://luma.co
+ m/svc3t0ub
+URL:https://luma.com/svc3t0ub
+LOCATION:Double Black\, 925 Cole St\, San Francisco\, CA 94117
+END:VEVENT
+BEGIN:VEVENT
 UID:happy-endings-writers-showdown-at-the-make-out-room-c4a91262@sf-events
 DTSTAMP:20270113T030000Z
 DTSTART:20270113T030000Z
@@ -1536,6 +1463,20 @@ URL:https://citylights.com/events/josh-marcus-launch-party-for-the-time-lo
  rds/
 LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
  4133
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-d65023b3cd2e@sf-events
+DTSTAMP:20270113T030000Z
+DTSTART:20270113T030000Z
+DTEND:20270113T050000Z
+SUMMARY:Big Brain Lecture: The New DIY World of Prosthetics and Assistive 
+ Robotics
+DESCRIPTION:A talk on why expensive assistive devices often lose out to si
+ mple ones\, and how open-source designs now let people build a prosthetic
+  for around $200.\nPrice: $27\nhttps://luma.com/onmf01nr
+URL:https://luma.com/onmf01nr
+LOCATION:Decentered Arts Studio\, 1175 Folsom St\, San Francisco\, CA 9410
+ 3
 END:VEVENT
 BEGIN:VEVENT
 UID:revenge-of-the-creature-in-3d-at-the-vogue-61c6ed09@sf-events
@@ -1622,6 +1563,19 @@ DESCRIPTION:Bluegrass veteran Peter Rowan\, who played with Bill Monroe an
 URL:https://citylights.com/events/an-evening-with-peter-rowan/
 LOCATION:City Lights Booksellers\, 261 Columbus Ave\, San Francisco\, CA 9
  4133
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-e4eac5243fc4@sf-events
+DTSTAMP:20270114T030000Z
+DTSTART:20270114T030000Z
+DTEND:20270114T050000Z
+SUMMARY:Big Brain Lecture: Does AI Have Taste? The Real Limits of Machine 
+ Creativity
+DESCRIPTION:UC Santa Cruz computational media professor Jim Whitehead on w
+ here the creativity of large language models runs out\, and why. A bar le
+ cture eight minutes from home.\nPrice: $27\nhttps://luma.com/7pbfmie5
+URL:https://luma.com/7pbfmie5
+LOCATION:Planted SF\, 473A Haight St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:mission-city-swing-new-6-week-west-coast-swing-series-starts-cfba3375@
@@ -2417,6 +2371,19 @@ LOCATION:Bottoms Up Bar & Lounge\, 4704 Mission St\, San Francisco\, CA 94
  112
 END:VEVENT
 BEGIN:VEVENT
+UID:ics-b79e3b48ed52@sf-events
+DTSTAMP:20270122T030000Z
+DTSTART:20270122T030000Z
+DTEND:20270122T050000Z
+SUMMARY:Big Brain Lecture: You're Not as Rational as You Think
+DESCRIPTION:Psychologist Hannah Raila runs the audience through classic de
+ cision-making experiments live\, showing how framing and feelings flip su
+ pposedly rational choices. A natural fit for rationality-community intere
+ sts.\nPrice: $27\nhttps://luma.com/kqvygqgv
+URL:https://luma.com/kqvygqgv
+LOCATION:Swedish American Hall\, 2174 Market St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
 UID:vijay-iyer-wadada-leo-smith-an-evening-of-duets-682f4146@sf-events
 DTSTAMP:20270122T033000Z
 DTSTART:20270122T033000Z
@@ -2782,6 +2749,20 @@ URL:https://www.eventbrite.com/e/salsa-dance-classes-and-salsa-and-bachata
 LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco\, CA 94118
 END:VEVENT
 BEGIN:VEVENT
+UID:ics-0d68a9ffd0dc@sf-events
+DTSTAMP:20270126T030000Z
+DTSTART:20270126T030000Z
+DTEND:20270126T050000Z
+SUMMARY:Big Brain Lecture: The Integration Gap\, Why Life-Changing Experie
+ nces Don't Always Change Your Life
+DESCRIPTION:Social scientist Suzy Ross\, who has studied transformation fo
+ r more than 20 years\, on why big experiences such as a move or a career 
+ change can leave people feeling more lost afterwards.\nPrice: $27\nhttps:
+ //luma.com/hln9fio7
+URL:https://luma.com/hln9fio7
+LOCATION:Hawthorn SF\, 46 Geary St\, San Francisco\, CA 94108
+END:VEVENT
+BEGIN:VEVENT
 UID:bebel-gilberto-25-years-of-tanto-tempo-a156d95c@sf-events
 DTSTAMP:20270126T040000Z
 DTSTART:20270126T040000Z
@@ -2967,6 +2948,18 @@ DESCRIPTION:A new monthly salon for 75–100 guests with cocktails\, a sho
  ion.\nPrice: $65\nhttps://magictheatre.org/calendar/pollinated
 URL:https://magictheatre.org/calendar/pollinated
 LOCATION:Magic Theatre (exact venue on ticket)
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-bf4cee62f105@sf-events
+DTSTAMP:20270128T030000Z
+DTSTART:20270128T030000Z
+DTEND:20270128T050000Z
+SUMMARY:Big Brain Lecture: What Happens in Your Brain When You Zone Out?
+DESCRIPTION:UC Santa Cruz psychologist Megan Boudewyn on the neuroscience 
+ of attention lapses and mind-wandering. A bar lecture eight minutes from 
+ home.\nPrice: $27\nhttps://luma.com/o8byiep0
+URL:https://luma.com/o8byiep0
+LOCATION:Planted SF\, 473A Haight St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
 UID:the-bay-area-pun-off-sf-sketchfest-ad0c9afb@sf-events

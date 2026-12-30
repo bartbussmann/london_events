@@ -1,137 +1,5 @@
 [
   {
-    "id": "5rhythms-sweat-your-prayers-with-aaron-lifshin-the-city-wave-f0e24659",
-    "title": "5Rhythms Sweat Your Prayers with Aaron Lifshin (The City Waves)",
-    "start": "2026-12-27T09:00:00-08:00",
-    "end": "2026-12-27T10:45:00-08:00",
-    "venue": "ABADA-Capoeira San Francisco (The City Waves)",
-    "address": "3221 22nd St, San Francisco, CA 94110",
-    "url": "https://momence.com/s/141598558",
-    "source": "venue:the-city-waves",
-    "tags": [
-      "dance",
-      "community"
-    ],
-    "price": "$35",
-    "description": "Sunday-morning 5Rhythms practice: a facilitated wave through Flowing, Staccato, Chaos, Lyrical and Stillness, danced in community with no steps to learn. Drop-ins welcome.",
-    "neighbourhood": "Mission",
-    "cycle_minutes": 22,
-    "added": "2026-12-20"
-  },
-  {
-    "id": "movement-ecstatic-dance-sf-alia-22a244f6",
-    "title": "MOVEMENT Ecstatic Dance SF // Alia",
-    "start": "2026-12-27T10:00:00-08:00",
-    "end": "2026-12-27T13:11:00-08:00",
-    "venue": "Sacred Heart Church (MOVEMENT)",
-    "address": "554 Fillmore St, San Francisco, CA 94117",
-    "url": "https://www.eventbrite.com/e/movement-ecstatic-dance-sf-alia-registration-2005230514448",
-    "source": "venue:movement",
-    "tags": [
-      "dance",
-      "community"
-    ],
-    "price": "$30-$50",
-    "description": "The last MOVEMENT Sunday ecstatic dance of 2026, with DJ Alia in the old Sacred Heart church. A sober, free-form dance morning to shake off Christmas week.",
-    "neighbourhood": "Lower Haight",
-    "cycle_minutes": 8,
-    "added": "2026-11-23"
-  },
-  {
-    "title": "Ranger walk: 250 Years on the Presidio",
-    "start": "2026-12-27T11:00:00-08:00",
-    "end": "2026-12-27T12:00:00-08:00",
-    "venue": "Presidio Visitor Center (meet near Anza)",
-    "address": "210 Lincoln Blvd, San Francisco, CA 94129",
-    "url": "https://www.parksconservancy.org/node/5047",
-    "source": "venue:presidio",
-    "tags": [
-      "outdoors",
-      "talk"
-    ],
-    "price": "Free",
-    "description": "A free one-hour, flat half-mile walk with a National Park Service ranger over Presidio Tunnel Tops and the Main Post. It traces the site from the Ohlone through the Spanish and US Army years to a national park, in its 250th year.",
-    "neighbourhood": "Presidio",
-    "cycle_minutes": 18,
-    "added": "2026-11-04",
-    "id": "ranger-walk-250-years-on-the-presidio-31020b18"
-  },
-  {
-    "id": "irish-trad-seisi-n-at-the-plough-and-stars-3e02d160",
-    "title": "Irish trad seisiún at the Plough and Stars",
-    "start": "2026-12-27T13:00:00-08:00",
-    "end": "2026-12-27T16:00:00-08:00",
-    "venue": "The Plough and Stars",
-    "address": "116 Clement St, San Francisco, CA 94118",
-    "url": "https://www.theploughandstars.com/",
-    "source": "venue:plough-and-stars",
-    "tags": [
-      "music",
-      "community"
-    ],
-    "price": "Free",
-    "description": "The Plough's Sunday-afternoon Irish session (listed on the pub's December calendar), a relaxed post-Christmas afternoon of fiddles, flutes and pints. Listeners welcome; bring an instrument if you play.",
-    "neighbourhood": "Inner Richmond",
-    "cycle_minutes": 13,
-    "added": "2026-11-09"
-  },
-  {
-    "title": "Mark Eitzel, Funeral Cake, Strange Cities, Devoted Fans + more",
-    "start": "2026-12-27T16:30:00-08:00",
-    "end": "2026-12-27T23:00:00-08:00",
-    "venue": "Bottom of the Hill",
-    "address": "1233 17th St, San Francisco, CA 94107",
-    "url": "http://www.bottomofthehill.com/20261227.html",
-    "source": "venue:bottom-of-the-hill",
-    "tags": [
-      "music"
-    ],
-    "price": "$10",
-    "description": "American Music Club's Mark Eitzel headlines a $10 all-ages afternoon-into-night bill of local indie, shoegaze and country-punk bands. Doors 4pm.",
-    "neighbourhood": "Potrero Hill",
-    "cycle_minutes": 24,
-    "added": "2026-10-29",
-    "id": "mark-eitzel-funeral-cake-strange-cities-devoted-fans-more-95db3a96"
-  },
-  {
-    "id": "cuban-jam-with-guajir-n-at-the-boom-boom-room-12daea26",
-    "title": "Cuban Jam with Guajirón at the Boom Boom Room",
-    "start": "2026-12-27T19:30:00-08:00",
-    "end": "2026-12-27T23:30:00-08:00",
-    "venue": "Boom Boom Room",
-    "address": "1601 Fillmore St, San Francisco, CA 94115",
-    "url": "https://guajiron.com/shows/boom-boom-room-cuban-jam-2026-12-27/",
-    "source": "aggregator:eventbrite",
-    "tags": [
-      "music",
-      "dance"
-    ],
-    "price": "Free",
-    "description": "Guajirón play a live Afro-Cuban set for salsa dancing, and musicians are welcome to sit in. It's a free Sunday-night party in a Fillmore music bar.",
-    "neighbourhood": "Fillmore",
-    "cycle_minutes": 2,
-    "added": "2026-11-25"
-  },
-  {
-    "title": "Jerry's Middle Finger",
-    "start": "2026-12-27T20:00:00-08:00",
-    "end": null,
-    "venue": "Great American Music Hall",
-    "address": "859 O'Farrell St, San Francisco, CA 94109",
-    "url": "https://wl.seetickets.us/event/Jerrys-Middle-Finger/701374?afflky=GreatAmericanMusicHall",
-    "source": "venue:gamh",
-    "tags": [
-      "music",
-      "dance"
-    ],
-    "price": "$34 adv / $37 door",
-    "description": "A much-loved band reviving the Jerry Garcia Band songbook (soul, reggae, Motown and gospel-tinged jams), in a dance-friendly, mostly standing room. It's the second of two nights (Sat Dec 26 too); doors 7pm.",
-    "neighbourhood": "Tenderloin",
-    "cycle_minutes": 8,
-    "added": "2026-10-30",
-    "id": "jerry-s-middle-finger-fd53971c"
-  },
-  {
     "id": "alamo-drafthouse-the-apartment-3f26c176",
     "title": "Alamo Drafthouse: The Apartment",
     "start": "2026-12-28T19:00:00-08:00",
@@ -1109,7 +977,7 @@
   },
   {
     "id": "ics-6d5188f640bc",
-    "title": "Project-a-thon: Short Timelines",
+    "title": "Meetup: Short Timelines (AI Safety SF)",
     "start": "2027-01-05T18:30:00-08:00",
     "end": "2027-01-05T20:30:00-08:00",
     "venue": "Mox",
@@ -1120,8 +988,8 @@
       "tech",
       "talk"
     ],
-    "price": "Free (currently full - waitlist)",
-    "description": "AI Safety SF discussion and group brainstorm on what to do given short AI timelines, aimed at members concerned about catastrophic risk; do one of the listed readings beforehand. Registration is full, so join the waitlist on Luma.",
+    "price": "Free (RSVP)",
+    "description": "An attendee-led AI Safety SF evening on what to do given short AI timelines, aimed at members concerned about catastrophic risk: open discussion and group brainstorming. Registration has reopened since it was renamed from 'Project-a-thon'.",
     "added": "2026-12-20",
     "neighbourhood": "Mission",
     "cycle_minutes": 13
@@ -1218,6 +1086,24 @@
     "neighbourhood": "Marina",
     "cycle_minutes": 15,
     "added": "2026-12-20"
+  },
+  {
+    "id": "ics-7bf6e612c9c7",
+    "title": "Big Brain Lecture: Beyond CSI, What Bones Reveal About Life and Death",
+    "start": "2027-01-06T19:00:00-08:00",
+    "end": "2027-01-06T21:00:00-08:00",
+    "venue": "Madrone Art Bar",
+    "address": "500 Divisadero St, San Francisco, CA 94117",
+    "url": "https://luma.com/ck9zmnwg",
+    "source": "ics:Big Brain Lectures - Bay Area",
+    "tags": [
+      "talk"
+    ],
+    "price": "$27",
+    "description": "Forensic anthropologist Amanda Feldman gives an interactive bar lecture on how a skeleton records who someone was, how they lived and sometimes how they died. Eight minutes from home.",
+    "added": "2026-12-30",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8
   },
   {
     "title": "Hayes Valley Comedy Night at The Function",
@@ -1872,6 +1758,24 @@
     "added": "2026-12-28"
   },
   {
+    "id": "ics-9bbe5df08964",
+    "title": "Big Brain Lecture: What Poetry Can Teach Us About Being Human",
+    "start": "2027-01-12T18:30:00-08:00",
+    "end": "2027-01-12T21:00:00-08:00",
+    "venue": "Double Black",
+    "address": "925 Cole St, San Francisco, CA 94117",
+    "url": "https://luma.com/svc3t0ub",
+    "source": "ics:Big Brain Lectures - Bay Area",
+    "tags": [
+      "talk"
+    ],
+    "price": "$27",
+    "description": "A poet's talk on how verse helps people sit with love, grief and curiosity, run with games and drinks in a Cole Valley shop-bar. Billed as a sociable night as much as a lecture.",
+    "added": "2026-12-30",
+    "neighbourhood": "Cole Valley",
+    "cycle_minutes": 16
+  },
+  {
     "id": "happy-endings-writers-showdown-at-the-make-out-room-c4a91262",
     "title": "Happy Endings: writers' showdown at the Make-Out Room",
     "start": "2027-01-12T19:00:00-08:00",
@@ -1928,6 +1832,24 @@
     "neighbourhood": "North Beach",
     "cycle_minutes": 18,
     "added": "2026-11-24"
+  },
+  {
+    "id": "ics-d65023b3cd2e",
+    "title": "Big Brain Lecture: The New DIY World of Prosthetics and Assistive Robotics",
+    "start": "2027-01-12T19:00:00-08:00",
+    "end": "2027-01-12T21:00:00-08:00",
+    "venue": "Decentered Arts Studio",
+    "address": "1175 Folsom St, San Francisco, CA 94103",
+    "url": "https://luma.com/onmf01nr",
+    "source": "ics:Big Brain Lectures - Bay Area",
+    "tags": [
+      "talk"
+    ],
+    "price": "$27",
+    "description": "A talk on why expensive assistive devices often lose out to simple ones, and how open-source designs now let people build a prosthetic for around $200.",
+    "added": "2026-12-30",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 14
   },
   {
     "id": "revenge-of-the-creature-in-3d-at-the-vogue-61c6ed09",
@@ -2041,6 +1963,24 @@
     "neighbourhood": "North Beach",
     "cycle_minutes": 18,
     "added": "2026-11-22"
+  },
+  {
+    "id": "ics-e4eac5243fc4",
+    "title": "Big Brain Lecture: Does AI Have Taste? The Real Limits of Machine Creativity",
+    "start": "2027-01-13T19:00:00-08:00",
+    "end": "2027-01-13T21:00:00-08:00",
+    "venue": "Planted SF",
+    "address": "473A Haight St, San Francisco, CA 94117",
+    "url": "https://luma.com/7pbfmie5",
+    "source": "ics:Big Brain Lectures - Bay Area",
+    "tags": [
+      "talk"
+    ],
+    "price": "$27",
+    "description": "UC Santa Cruz computational media professor Jim Whitehead on where the creativity of large language models runs out, and why. A bar lecture eight minutes from home.",
+    "added": "2026-12-30",
+    "neighbourhood": "Lower Haight",
+    "cycle_minutes": 8
   },
   {
     "id": "mission-city-swing-new-6-week-west-coast-swing-series-starts-cfba3375",
@@ -3039,6 +2979,24 @@
     "added": "2026-12-25"
   },
   {
+    "id": "ics-b79e3b48ed52",
+    "title": "Big Brain Lecture: You're Not as Rational as You Think",
+    "start": "2027-01-21T19:00:00-08:00",
+    "end": "2027-01-21T21:00:00-08:00",
+    "venue": "Swedish American Hall",
+    "address": "2174 Market St, San Francisco, CA 94114",
+    "url": "https://luma.com/kqvygqgv",
+    "source": "ics:Big Brain Lectures - Bay Area",
+    "tags": [
+      "talk"
+    ],
+    "price": "$27",
+    "description": "Psychologist Hannah Raila runs the audience through classic decision-making experiments live, showing how framing and feelings flip supposedly rational choices. A natural fit for rationality-community interests.",
+    "added": "2026-12-30",
+    "neighbourhood": "Upper Market",
+    "cycle_minutes": 13
+  },
+  {
     "id": "vijay-iyer-wadada-leo-smith-an-evening-of-duets-682f4146",
     "title": "Vijay Iyer & Wadada Leo Smith: an evening of duets",
     "start": "2027-01-21T19:30:00-08:00",
@@ -3488,6 +3446,24 @@
     "id": "salsacrazy-mondays-salsa-lesson-salsa-bachata-dancing-ce851bcb"
   },
   {
+    "id": "ics-0d68a9ffd0dc",
+    "title": "Big Brain Lecture: The Integration Gap, Why Life-Changing Experiences Don't Always Change Your Life",
+    "start": "2027-01-25T19:00:00-08:00",
+    "end": "2027-01-25T21:00:00-08:00",
+    "venue": "Hawthorn SF",
+    "address": "46 Geary St, San Francisco, CA 94108",
+    "url": "https://luma.com/hln9fio7",
+    "source": "ics:Big Brain Lectures - Bay Area",
+    "tags": [
+      "talk"
+    ],
+    "price": "$27",
+    "description": "Social scientist Suzy Ross, who has studied transformation for more than 20 years, on why big experiences such as a move or a career change can leave people feeling more lost afterwards.",
+    "added": "2026-12-30",
+    "neighbourhood": "Union Square",
+    "cycle_minutes": 13
+  },
+  {
     "title": "Bebel Gilberto: 25 Years of Tanto Tempo",
     "start": "2027-01-25T20:00:00-08:00",
     "end": null,
@@ -3729,6 +3705,24 @@
     "neighbourhood": "Marina",
     "cycle_minutes": 17,
     "added": "2026-11-11"
+  },
+  {
+    "id": "ics-bf4cee62f105",
+    "title": "Big Brain Lecture: What Happens in Your Brain When You Zone Out?",
+    "start": "2027-01-27T19:00:00-08:00",
+    "end": "2027-01-27T21:00:00-08:00",
+    "venue": "Planted SF",
+    "address": "473A Haight St, San Francisco, CA 94117",
+    "url": "https://luma.com/o8byiep0",
+    "source": "ics:Big Brain Lectures - Bay Area",
+    "tags": [
+      "talk"
+    ],
+    "price": "$27",
+    "description": "UC Santa Cruz psychologist Megan Boudewyn on the neuroscience of attention lapses and mind-wandering. A bar lecture eight minutes from home.",
+    "added": "2026-12-30",
+    "neighbourhood": "Lower Haight",
+    "cycle_minutes": 8
   },
   {
     "id": "the-bay-area-pun-off-sf-sketchfest-ad0c9afb",
