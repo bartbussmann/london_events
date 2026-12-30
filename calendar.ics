@@ -1257,8 +1257,8 @@ DTEND:20270111T000000Z
 SUMMARY:Crafting in the Castro: notebook making
 DESCRIPTION:A free hour-long library craft session where you bind your own
   notebook and take it home. Drop-in\, limited to the first 15 people to a
- rrive.\nPrice: Free (drop-in\, first 15 people)\nhttps://www.eventbrite.c
- om/e/crafting-in-the-castro-notebook-making-tickets-1991020837923
+ rrive.\nPrice: Free (registration full)\nhttps://www.eventbrite.com/e/cra
+ fting-in-the-castro-notebook-making-tickets-1991020837923
 URL:https://www.eventbrite.com/e/crafting-in-the-castro-notebook-making-ti
  ckets-1991020837923
 LOCATION:Eureka Valley/Harvey Milk Memorial Branch Library\, 1 Jose Sarria
@@ -1275,8 +1275,8 @@ SUMMARY:Irish partner dancing with live music (free beginner lesson) at O'
 DESCRIPTION:A monthly second-Sunday Irish set-dancing night\, the closest 
  thing in SF to a ceilidh. A beginner lesson at 5pm walks you through the 
  steps\, then live-music dancing starts at 6pm. 21+.\nPrice: $10 donation 
- (to the musicians)\nhttps://www.eventbrite.com/e/irish-partner-dancing-wi
- th-live-music-free-lesson-tickets-2005167107797
+ (to the musicians) (registration full)\nhttps://www.eventbrite.com/e/iris
+ h-partner-dancing-with-live-music-free-lesson-tickets-2005167107797
 URL:https://www.eventbrite.com/e/irish-partner-dancing-with-live-music-fre
  e-lesson-tickets-2005167107797
 LOCATION:O'Reilly's Pub\, 1840 Haight St\, San Francisco\, CA 94117
@@ -4325,6 +4325,34 @@ URL:https://www.eventbrite.com/e/salsa-dance-classes-and-salsa-and-bachata
 LOCATION:Neck of the Woods\, 406 Clement St\, San Francisco\, CA 94118
 END:VEVENT
 BEGIN:VEVENT
+UID:emergence-relational-mindfulness-practice-at-the-commons-13c701be@sf-e
+ vents
+DTSTAMP:20270216T030000Z
+DTSTART:20270216T030000Z
+DTEND:20270216T050000Z
+SUMMARY:Emergence: relational mindfulness practice at The Commons
+DESCRIPTION:A weekly circling and T-group-style lab led by a long-time cir
+ cling facilitator: a small group practises talking about what is happenin
+ g within and between people in the moment. The closest thing to regular i
+ n-person circling in the city.\nPrice: $10 suggested (free for members)\n
+ https://luma.com/the-8tve
+URL:https://luma.com/the-8tve
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:jazz-nights-at-novela-free-monday-live-jazz-b9368d28@sf-events
+DTSTAMP:20270216T030000Z
+DTSTART:20270216T030000Z
+DTEND:20270216T060000Z
+SUMMARY:Jazz Nights at Novela (free Monday live jazz)
+DESCRIPTION:A no-cover Monday night of live jazz in a book-themed SoMa coc
+ ktail bar\, on the Presidents Day holiday. Walk-ins are welcome.\nPrice: 
+ Free (no cover\; RSVP on Eventbrite)\nhttps://www.eventbrite.com/e/jazz-n
+ ights-novela-tickets-1991425120142
+URL:https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425120142
+LOCATION:Novela\, 662 Mission St\, San Francisco\, CA 94105
+END:VEVENT
+BEGIN:VEVENT
 UID:free-bluegrass-jam-concert-at-blondie-s-presidents-day-a0d026ba@sf-eve
  nts
 DTSTAMP:20270216T043000Z
@@ -4367,6 +4395,18 @@ DESCRIPTION:A post-Valentine's singles mixer with an icebreaker mixer game
 URL:https://www.eventbrite.com/e/asian-singles-those-who-love-them-in-sf-t
  ickets-2004863978128
 LOCATION:ERIA Marina\, 2300 Chestnut St\, San Francisco\, CA 94123
+END:VEVENT
+BEGIN:VEVENT
+UID:gatta-morta-at-the-chapel-59033771@sf-events
+DTSTAMP:20270217T040000Z
+DTSTART:20270217T040000Z
+DTEND:20270217T060000Z
+SUMMARY:Gatta Morta at The Chapel
+DESCRIPTION:An alternative act headlining the converted mortuary chapel on
+  Valencia on a quiet Tuesday. Doors 7pm\, all ages.\nPrice: $25 ($33.53 i
+ ncl. fees)\nhttps://thechapelsf.com/music/
+URL:https://thechapelsf.com/music/
+LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:woodchopper-s-ball-live-band-swing-night-accec69f@sf-events
@@ -4443,6 +4483,21 @@ LOCATION:Café du Nord (downstairs)\, 2170 Market St\, San Francisco\, CA
  94114
 END:VEVENT
 BEGIN:VEVENT
+UID:mission-city-swing-wednesday-west-coast-swing-dance-61b171c7@sf-events
+DTSTAMP:20270218T050000Z
+DTSTART:20270218T050000Z
+DTEND:20270218T080000Z
+SUMMARY:Mission City Swing: Wednesday West Coast Swing dance
+DESCRIPTION:The weekly West Coast Swing social\, open to everyone from 9pm
+  to midnight after the series classes (week 5\, the first night back afte
+ r the venue closure on 10 Feb). Three minutes from home.\nhttps://mission
+ cityswing.com/classes/upcoming-class-and-event-schedule/
+URL:https://missioncityswing.com/classes/upcoming-class-and-event-schedule
+ /
+LOCATION:Mission City Swing (Russian Center of San Francisco)\, 2460 Sutte
+ r St\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:city-arts-lectures-dr-orna-guralnik-77fc907e@sf-events
 DTSTAMP:20270219T033000Z
 DTSTART:20270219T033000Z
@@ -4498,6 +4553,31 @@ DESCRIPTION:First performance of SF Playhouse's run of the indie-rock musi
  /
 URL:https://sfplayhouse.org/2026-2027-season/lizard-boy/
 LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:los-lobos-f84fe9e9@sf-events
+DTSTAMP:20270220T040000Z
+DTSTART:20270220T040000Z
+DTEND:20270220T060000Z
+SUMMARY:Los Lobos
+DESCRIPTION:The East Los Angeles band\, five decades into mixing rock\, Me
+ xican folk\, blues and R&B\, plays The Fillmore two minutes from home.\nh
+ ttps://www.livenation.com/event/G5vYZ_bC9j_kd/los-lobos
+URL:https://www.livenation.com/event/G5vYZ_bC9j_kd/los-lobos
+LOCATION:The Fillmore\, 1805 Geary Blvd\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
+UID:the-sun-ra-arkestra-travel-the-spaceways-3da178b4@sf-events
+DTSTAMP:20270220T043000Z
+DTSTART:20270220T043000Z
+DTEND:20270220T063000Z
+SUMMARY:The Sun Ra Arkestra: Travel the Spaceways
+DESCRIPTION:The long-running cosmic big band founded by Sun Ra plays the f
+ irst of two nights at The Chapel (the second\, on 20 Feb\, features the m
+ usic of John Coltrane). Doors 7:30pm\, all ages.\nPrice: $55-$105\nhttps:
+ //thechapelsf.com/music/
+URL:https://thechapelsf.com/music/
+LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:fink-with-maggie-koerner-c56a17fa@sf-events
@@ -4641,6 +4721,20 @@ URL:https://www.tickettailor.com/events/thecirclinginsitute/2486231
 LOCATION:Animal Rights Center\, 2414 6th St\, Berkeley\, CA 94710
 END:VEVENT
 BEGIN:VEVENT
+UID:sf-history-night-san-francisco-history-association-monthly-t-7d38ba46@
+ sf-events
+DTSTAMP:20270224T030000Z
+DTSTART:20270224T030000Z
+DTEND:20270224T060000Z
+SUMMARY:SF History Night: San Francisco History Association monthly talk
+DESCRIPTION:The History Association's monthly illustrated talk by a local 
+ historian\, with light refreshments. Doors 7pm\, programme about 7:45pm\;
+  seven minutes from home.\nhttp://sanfranciscohistory.org/
+URL:http://sanfranciscohistory.org/
+LOCATION:Newman Hall\, Congregation Sherith Israel\, 2266 California St\, 
+ San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
 UID:sylvie-b1bee222@sf-events
 DTSTAMP:20270224T040000Z
 DTSTART:20270224T040000Z
@@ -4663,6 +4757,20 @@ DESCRIPTION:The Minnesota string band plays its fast\, bluegrass-rooted in
  .com/event/G5vYZ_p524GIV/trampled-by-turtles
 URL:https://www.livenation.com/event/G5vYZ_p524GIV/trampled-by-turtles
 LOCATION:The Fillmore\, 1805 Geary Blvd\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
+UID:cow-hollow-sf-neon-walking-tour-83d08ccb@sf-events
+DTSTAMP:20270225T021500Z
+DTSTART:20270225T021500Z
+DTEND:20270225T034500Z
+SUMMARY:Cow Hollow SF Neon Walking Tour
+DESCRIPTION:An evening walk past the vintage neon signs of Cow Hollow's ba
+ rs\, cinemas and shops with the SF Neon guides. The meeting point is give
+ n on the Eventbrite page.\nhttps://www.eventbrite.com/e/cow-hollow-sf-neo
+ n-walking-tour-224-tickets-2005729234132
+URL:https://www.eventbrite.com/e/cow-hollow-sf-neon-walking-tour-224-ticke
+ ts-2005729234132
+LOCATION:Cow Hollow (meeting point on the listing)
 END:VEVENT
 BEGIN:VEVENT
 UID:radio-free-alice-noise-pop-2027-f5392a70@sf-events

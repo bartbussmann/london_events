@@ -1583,7 +1583,7 @@
       "workshop",
       "class"
     ],
-    "price": "Free (drop-in, first 15 people)",
+    "price": "Free (registration full)",
     "description": "A free hour-long library craft session where you bind your own notebook and take it home. Drop-in, limited to the first 15 people to arrive.",
     "neighbourhood": "Castro",
     "cycle_minutes": 15,
@@ -1602,7 +1602,7 @@
       "dance",
       "music"
     ],
-    "price": "$10 donation (to the musicians)",
+    "price": "$10 donation (to the musicians) (registration full)",
     "description": "A monthly second-Sunday Irish set-dancing night, the closest thing in SF to a ceilidh. A beginner lesson at 5pm walks you through the steps, then live-music dancing starts at 6pm. 21+.",
     "neighbourhood": "Haight-Ashbury",
     "cycle_minutes": 16,
@@ -5504,6 +5504,43 @@
     "added": "2026-11-12"
   },
   {
+    "id": "emergence-relational-mindfulness-practice-at-the-commons-13c701be",
+    "title": "Emergence: relational mindfulness practice at The Commons",
+    "start": "2027-02-15T19:00:00-08:00",
+    "end": "2027-02-15T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-8tve",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$10 suggested (free for members)",
+    "description": "A weekly circling and T-group-style lab led by a long-time circling facilitator: a small group practises talking about what is happening within and between people in the moment. The closest thing to regular in-person circling in the city.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2026-12-30"
+  },
+  {
+    "id": "jazz-nights-at-novela-free-monday-live-jazz-b9368d28",
+    "title": "Jazz Nights at Novela (free Monday live jazz)",
+    "start": "2027-02-15T19:00:00-08:00",
+    "end": "2027-02-15T22:00:00-08:00",
+    "venue": "Novela",
+    "address": "662 Mission St, San Francisco, CA 94105",
+    "url": "https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425120142",
+    "source": "listing:novela",
+    "tags": [
+      "music"
+    ],
+    "price": "Free (no cover; RSVP on Eventbrite)",
+    "description": "A no-cover Monday night of live jazz in a book-themed SoMa cocktail bar, on the Presidents Day holiday. Walk-ins are welcome.",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 16,
+    "added": "2026-12-30"
+  },
+  {
     "id": "free-bluegrass-jam-concert-at-blondie-s-presidents-day-a0d026ba",
     "title": "Free bluegrass jam & concert at Blondie's (Presidents' Day)",
     "start": "2027-02-15T20:30:00-08:00",
@@ -5556,6 +5593,24 @@
     "neighbourhood": "Marina",
     "cycle_minutes": 15,
     "added": "2026-11-21"
+  },
+  {
+    "id": "gatta-morta-at-the-chapel-59033771",
+    "title": "Gatta Morta at The Chapel",
+    "start": "2027-02-16T20:00:00-08:00",
+    "end": null,
+    "venue": "The Chapel",
+    "address": "777 Valencia St, San Francisco, CA 94110",
+    "url": "https://thechapelsf.com/music/",
+    "source": "venue:the-chapel",
+    "tags": [
+      "music"
+    ],
+    "price": "$25 ($33.53 incl. fees)",
+    "description": "An alternative act headlining the converted mortuary chapel on Valencia on a quiet Tuesday. Doors 7pm, all ages.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 17,
+    "added": "2026-12-30"
   },
   {
     "id": "woodchopper-s-ball-live-band-swing-night-accec69f",
@@ -5651,6 +5706,24 @@
     "added": "2026-11-24"
   },
   {
+    "id": "mission-city-swing-wednesday-west-coast-swing-dance-61b171c7",
+    "title": "Mission City Swing: Wednesday West Coast Swing dance",
+    "start": "2027-02-17T21:00:00-08:00",
+    "end": "2027-02-18T00:00:00-08:00",
+    "venue": "Mission City Swing (Russian Center of San Francisco)",
+    "address": "2460 Sutter St, San Francisco, CA 94115",
+    "url": "https://missioncityswing.com/classes/upcoming-class-and-event-schedule/",
+    "source": "venue:mission-city-swing",
+    "tags": [
+      "dance"
+    ],
+    "price": null,
+    "description": "The weekly West Coast Swing social, open to everyone from 9pm to midnight after the series classes (week 5, the first night back after the venue closure on 10 Feb). Three minutes from home.",
+    "neighbourhood": "Lower Pacific Heights",
+    "cycle_minutes": 3,
+    "added": "2026-12-30"
+  },
+  {
     "id": "city-arts-lectures-dr-orna-guralnik-77fc907e",
     "title": "City Arts & Lectures: Dr. Orna Guralnik",
     "start": "2027-02-18T19:30:00-08:00",
@@ -5723,6 +5796,42 @@
     "neighbourhood": "Union Square",
     "cycle_minutes": 13,
     "added": "2026-11-16"
+  },
+  {
+    "id": "los-lobos-f84fe9e9",
+    "title": "Los Lobos",
+    "start": "2027-02-19T20:00:00-08:00",
+    "end": null,
+    "venue": "The Fillmore",
+    "address": "1805 Geary Blvd, San Francisco, CA 94115",
+    "url": "https://www.livenation.com/event/G5vYZ_bC9j_kd/los-lobos",
+    "source": "venue:the-fillmore",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "The East Los Angeles band, five decades into mixing rock, Mexican folk, blues and R&B, plays The Fillmore two minutes from home.",
+    "neighbourhood": "Fillmore",
+    "cycle_minutes": 2,
+    "added": "2026-12-30"
+  },
+  {
+    "id": "the-sun-ra-arkestra-travel-the-spaceways-3da178b4",
+    "title": "The Sun Ra Arkestra: Travel the Spaceways",
+    "start": "2027-02-19T20:30:00-08:00",
+    "end": null,
+    "venue": "The Chapel",
+    "address": "777 Valencia St, San Francisco, CA 94110",
+    "url": "https://thechapelsf.com/music/",
+    "source": "venue:the-chapel",
+    "tags": [
+      "music"
+    ],
+    "price": "$55-$105",
+    "description": "The long-running cosmic big band founded by Sun Ra plays the first of two nights at The Chapel (the second, on 20 Feb, features the music of John Coltrane). Doors 7:30pm, all ages.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 17,
+    "added": "2026-12-30"
   },
   {
     "title": "Fink with Maggie Koerner",
@@ -5912,6 +6021,25 @@
     "added": "2026-11-12"
   },
   {
+    "id": "sf-history-night-san-francisco-history-association-monthly-t-7d38ba46",
+    "title": "SF History Night: San Francisco History Association monthly talk",
+    "start": "2027-02-23T19:00:00-08:00",
+    "end": "2027-02-23T22:00:00-08:00",
+    "venue": "Newman Hall, Congregation Sherith Israel",
+    "address": "2266 California St, San Francisco, CA 94115",
+    "url": "http://sanfranciscohistory.org/",
+    "source": "listing:sf-history-association",
+    "tags": [
+      "talk",
+      "community"
+    ],
+    "price": null,
+    "description": "The History Association's monthly illustrated talk by a local historian, with light refreshments. Doors 7pm, programme about 7:45pm; seven minutes from home.",
+    "neighbourhood": "Pacific Heights",
+    "cycle_minutes": 7,
+    "added": "2026-12-30"
+  },
+  {
     "title": "Sylvie",
     "start": "2027-02-23T20:00:00-08:00",
     "end": null,
@@ -5946,6 +6074,25 @@
     "neighbourhood": "Fillmore",
     "cycle_minutes": 2,
     "added": "2026-12-27"
+  },
+  {
+    "id": "cow-hollow-sf-neon-walking-tour-83d08ccb",
+    "title": "Cow Hollow SF Neon Walking Tour",
+    "start": "2027-02-24T18:15:00-08:00",
+    "end": "2027-02-24T19:45:00-08:00",
+    "venue": "Cow Hollow (meeting point on the listing)",
+    "address": null,
+    "url": "https://www.eventbrite.com/e/cow-hollow-sf-neon-walking-tour-224-tickets-2005729234132",
+    "source": "listing:sf-neon",
+    "tags": [
+      "outdoors",
+      "art"
+    ],
+    "price": null,
+    "description": "An evening walk past the vintage neon signs of Cow Hollow's bars, cinemas and shops with the SF Neon guides. The meeting point is given on the Eventbrite page.",
+    "neighbourhood": "Cow Hollow",
+    "cycle_minutes": 14,
+    "added": "2026-12-30"
   },
   {
     "id": "radio-free-alice-noise-pop-2027-f5392a70",
