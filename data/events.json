@@ -988,7 +988,7 @@
     "tags": [
       "talk"
     ],
-    "price": "$27",
+    "price": "$27 (sold out)",
     "description": "Forensic anthropologist Amanda Feldman gives an interactive bar lecture on how a skeleton records who someone was, how they lived and sometimes how they died. Eight minutes from home.",
     "added": "2026-12-30",
     "neighbourhood": "NoPa",
@@ -1658,7 +1658,7 @@
     "tags": [
       "talk"
     ],
-    "price": "$27",
+    "price": "$27 (sold out)",
     "description": "A poet's talk on how verse helps people sit with love, grief and curiosity, run with games and drinks in a Cole Valley shop-bar. Billed as a sociable night as much as a lecture.",
     "added": "2026-12-30",
     "neighbourhood": "Cole Valley",
@@ -4386,6 +4386,25 @@
     "added": "2026-12-23"
   },
   {
+    "id": "sf-indiefest-29th-san-francisco-independent-film-festival-op-d075dce3",
+    "title": "SF IndieFest: 29th San Francisco Independent Film Festival (opening day)",
+    "start": "2027-02-04T10:00:00-08:00",
+    "end": null,
+    "venue": "Roxie Theater",
+    "address": "3117 16th St, San Francisco, CA 94103",
+    "url": "https://sfindie.com/",
+    "source": "listing:sf-indiefest",
+    "tags": [
+      "film",
+      "festival"
+    ],
+    "price": null,
+    "description": "The 29th San Francisco Independent Film Festival runs 4-14 February 2027 with independent features, shorts and parties. Screening times were not posted yet when checked, so see the festival site for the programme and venues.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-31"
+  },
+  {
     "id": "after-dark-sexplorations-at-the-exploratorium-173d0054",
     "title": "After Dark: Sexplorations at the Exploratorium",
     "start": "2027-02-04T18:00:00-08:00",
@@ -4573,6 +4592,24 @@
     "added": "2026-11-10"
   },
   {
+    "id": "odezenne-at-the-independent-c728f6f2",
+    "title": "Odezenne at The Independent",
+    "start": "2027-02-05T20:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/odezenne/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "French alternative hip-hop and electro-pop trio from Bordeaux on a rare US visit. Show at 8pm, a short ride from home.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-31"
+  },
+  {
     "id": "real-social-connections-a-deeper-dive-authentic-relating-day-706d3e6b",
     "title": "Real Social Connections: A Deeper Dive (authentic relating day at The Commons)",
     "start": "2027-02-06T11:00:00-08:00",
@@ -4702,6 +4739,24 @@
     "neighbourhood": "Hayes Valley",
     "cycle_minutes": 9,
     "added": "2026-12-28"
+  },
+  {
+    "id": "the-rave-ups-with-charlie-potato-da3330d9",
+    "title": "The Rave-Ups with Charlie Potato",
+    "start": "2027-02-07T18:30:00-08:00",
+    "end": "2027-02-07T21:30:00-08:00",
+    "venue": "Make-Out Room",
+    "address": "3225 22nd St, San Francisco, CA 94110",
+    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=makeoutroom&op=cal&month=2&year=2027",
+    "source": "venue:make-out-room",
+    "tags": [
+      "music"
+    ],
+    "price": "$10",
+    "description": "Early Sunday show from cult 1980s roots-rock band The Rave-Ups, with Charlie Potato opening. Runs 6:30-9:30pm, so it is an easy school-night gig.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2026-12-31"
   },
   {
     "title": "SF Salsa Social: beginner class + salsa & mambo dancing",
@@ -4851,6 +4906,26 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 15,
     "added": "2026-12-28"
+  },
+  {
+    "id": "carnaval-san-francisco-fat-tuesday-kick-off-party-2d91fe49",
+    "title": "Carnaval San Francisco Fat Tuesday kick-off party",
+    "start": "2027-02-09T18:00:00-08:00",
+    "end": "2027-02-09T22:00:00-08:00",
+    "venue": "Make-Out Room",
+    "address": "3225 22nd St, San Francisco, CA 94110",
+    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=makeoutroom&op=cal&month=2&year=2027",
+    "source": "venue:make-out-room",
+    "tags": [
+      "music",
+      "dance",
+      "community"
+    ],
+    "price": "Free",
+    "description": "Carnaval San Francisco launches its season on Fat Tuesday with a free party at the Make-Out Room, 6-10pm.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2026-12-31"
   },
   {
     "id": "melia-di-kodani-the-rogue-wave-city-lights-78798e56",
@@ -5116,6 +5191,26 @@
     "id": "milonga-malevaje-thursday-tango-at-the-verdi-club-991bf8af"
   },
   {
+    "id": "dance-fridays-12-year-anniversary-julio-bravo-live-salsa-and-f11ebd47",
+    "title": "Dance Fridays 12 Year Anniversary: Julio Bravo live, salsa and bachata lessons",
+    "start": "2027-02-12T19:45:00-08:00",
+    "end": "2027-02-13T01:30:00-08:00",
+    "venue": "Space 550",
+    "address": "550 Barneveld Ave, San Francisco, CA 94124",
+    "url": "https://www.eventbrite.com/e/2007958338443",
+    "source": "aggregator:eventbrite",
+    "tags": [
+      "dance",
+      "music",
+      "class"
+    ],
+    "price": "From $21.99",
+    "description": "Anniversary night at the big weekly salsa and bachata party: beginner-friendly lessons from 8pm, then Julio Bravo live and three dance rooms until 1:30am. 21+.",
+    "neighbourhood": "Bayview",
+    "cycle_minutes": 35,
+    "added": "2026-12-31"
+  },
+  {
     "id": "bachata-lab-friday-bachata-classes-3-levels-social-pre-valen-b6dbf057",
     "title": "Bachata Lab: Friday bachata classes (3 levels) + social (pre-Valentine's)",
     "start": "2027-02-12T20:00:00-08:00",
@@ -5169,6 +5264,25 @@
     "cycle_minutes": 17,
     "added": "2026-11-06",
     "id": "lael-neale-with-spacemoth-solo-5ea3da75"
+  },
+  {
+    "id": "ely-oaks-in-the-round-9bb1b8da",
+    "title": "Ely Oaks: In the Round",
+    "start": "2027-02-12T21:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/ely-oaks/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music",
+      "dance"
+    ],
+    "price": null,
+    "description": "Electronic producer and DJ Ely Oaks plays an in-the-round set, with the booth in the middle of the floor. Show at 9pm.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-31"
   },
   {
     "id": "tea-chocolate-pairing-at-tap-twice-tea-13-feb-ec1b9751",
@@ -5502,6 +5616,24 @@
     "added": "2026-12-30"
   },
   {
+    "id": "sawyer-hill-at-the-independent-b2559525",
+    "title": "Sawyer Hill at The Independent",
+    "start": "2027-02-16T20:00:00-08:00",
+    "end": null,
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/sawyer-hill/",
+    "source": "venue:the-independent",
+    "tags": [
+      "music"
+    ],
+    "price": null,
+    "description": "Arkansas alt-rock singer-songwriter Sawyer Hill, rescheduled from October 2026. Show at 8pm.",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-31"
+  },
+  {
     "id": "woodchopper-s-ball-live-band-swing-night-accec69f",
     "title": "Woodchopper's Ball: live-band swing night",
     "start": "2027-02-16T21:00:00-08:00",
@@ -5650,22 +5782,42 @@
     "id": "jess-williamson-with-andrew-sa-noise-pop-2027-f7ac9e71"
   },
   {
-    "id": "jess-williamson-with-andrew-sa-86d57094",
-    "title": "Jess Williamson with Andrew Sa",
+    "id": "empress-of-noise-pop-2027-838998f5",
+    "title": "Empress Of (Noise Pop 2027)",
     "start": "2027-02-18T20:00:00-08:00",
     "end": null,
-    "venue": "Great American Music Hall",
-    "address": "859 O'Farrell St, San Francisco, CA 94109",
-    "url": "https://wl.seetickets.us/event/jess-williamson/707156?afflky=GreatAmericanMusicHall",
-    "source": "venue:great-american-music-hall",
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/empress-of/",
+    "source": "venue:the-independent",
     "tags": [
-      "music"
+      "music",
+      "festival"
     ],
-    "price": "$35.39 incl. fees",
-    "description": "Texas-raised indie-folk and country songwriter Jess Williamson, also half of Plains, headlines the ornate Tenderloin hall. Doors 7pm.",
-    "neighbourhood": "Tenderloin",
+    "price": null,
+    "description": "Lorely Rodriguez brings her bilingual electronic pop to the opening night of the Noise Pop festival. Doors 7pm, show 8pm.",
+    "neighbourhood": "NoPa",
     "cycle_minutes": 8,
-    "added": "2026-12-29"
+    "added": "2026-12-31"
+  },
+  {
+    "id": "grumpy-at-kilowatt-noise-pop-2027-413b359f",
+    "title": "GRUMPY at Kilowatt (Noise Pop 2027)",
+    "start": "2027-02-19T19:30:00-08:00",
+    "end": null,
+    "venue": "Kilowatt",
+    "address": "3160 16th St, San Francisco, CA 94103",
+    "url": "https://www.noisepop.com/event-calendar",
+    "source": "listing:noise-pop",
+    "tags": [
+      "music",
+      "festival"
+    ],
+    "price": null,
+    "description": "Brooklyn indie-pop project GRUMPY plays a small-room Noise Pop show. Doors 6:30pm, show 7:30pm, 21+.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-31"
   },
   {
     "id": "lizard-boy-at-sf-playhouse-first-performance-16904a69",
@@ -5703,6 +5855,26 @@
     "neighbourhood": "Fillmore",
     "cycle_minutes": 2,
     "added": "2026-12-30"
+  },
+  {
+    "id": "modeselektor-at-gray-area-noise-pop-2027-043b9744",
+    "title": "Modeselektor at Gray Area (Noise Pop 2027)",
+    "start": "2027-02-19T20:00:00-08:00",
+    "end": null,
+    "venue": "Gray Area (Grand Theater)",
+    "address": "2665 Mission St, San Francisco, CA 94110",
+    "url": "https://www.noisepop.com/event-calendar",
+    "source": "listing:noise-pop",
+    "tags": [
+      "music",
+      "dance",
+      "festival"
+    ],
+    "price": null,
+    "description": "Berlin electronic duo Modeselektor play the Grand Theater for Noise Pop. Doors 7pm, show 8pm.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 21,
+    "added": "2026-12-31"
   },
   {
     "id": "the-sun-ra-arkestra-travel-the-spaceways-3da178b4",
@@ -5779,6 +5951,45 @@
     "added": "2026-11-24"
   },
   {
+    "id": "two-lanes-at-gray-area-noise-pop-2027-bf8ca655",
+    "title": "TWO LANES at Gray Area (Noise Pop 2027)",
+    "start": "2027-02-20T20:00:00-08:00",
+    "end": null,
+    "venue": "Gray Area (Grand Theater)",
+    "address": "2665 Mission St, San Francisco, CA 94110",
+    "url": "https://www.noisepop.com/event-calendar",
+    "source": "listing:noise-pop",
+    "tags": [
+      "music",
+      "dance",
+      "festival"
+    ],
+    "price": null,
+    "description": "Berlin brothers TWO LANES mix piano and melodic electronica in a Noise Pop show at Gray Area. Doors 7pm, show 8pm, all ages.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 21,
+    "added": "2026-12-31"
+  },
+  {
+    "id": "elie-s-60th-world-tour-featuring-dumpstaphunk-02469944",
+    "title": "Elie's 60th World Tour featuring Dumpstaphunk",
+    "start": "2027-02-20T20:00:00-08:00",
+    "end": null,
+    "venue": "Great American Music Hall",
+    "address": "859 O'Farrell St, San Francisco, CA 94109",
+    "url": "https://gamh.com/calendar/",
+    "source": "venue:gamh",
+    "tags": [
+      "music",
+      "dance"
+    ],
+    "price": null,
+    "description": "New Orleans funk band Dumpstaphunk headline a birthday bash with The Breaks, DJ Motion Potion and a super jam. Doors 7pm, show 8pm.",
+    "neighbourhood": "Tenderloin",
+    "cycle_minutes": 8,
+    "added": "2026-12-31"
+  },
+  {
     "title": "Mucha Salsa+ social (free beginner class)",
     "start": "2027-02-21T18:30:00-08:00",
     "end": "2027-02-21T23:00:00-08:00",
@@ -5796,6 +6007,44 @@
     "cycle_minutes": 20,
     "added": "2026-11-06",
     "id": "mucha-salsa-social-free-beginner-class-1e648ee9"
+  },
+  {
+    "id": "destroyer-at-swedish-american-hall-noise-pop-2027-cb48fa2a",
+    "title": "Destroyer at Swedish American Hall (Noise Pop 2027)",
+    "start": "2027-02-21T19:00:00-08:00",
+    "end": null,
+    "venue": "Swedish American Hall",
+    "address": "2174 Market St, San Francisco, CA 94114",
+    "url": "https://www.noisepop.com/event-calendar",
+    "source": "listing:noise-pop",
+    "tags": [
+      "music",
+      "festival"
+    ],
+    "price": null,
+    "description": "Dan Bejar's Destroyer plays the wood-panelled Swedish American Hall for Noise Pop. Doors 6pm, show 7pm, 21+.",
+    "neighbourhood": "Upper Market",
+    "cycle_minutes": 13,
+    "added": "2026-12-31"
+  },
+  {
+    "id": "traitrs-at-kilowatt-noise-pop-2027-203ed8ed",
+    "title": "TRAITRS at Kilowatt (Noise Pop 2027)",
+    "start": "2027-02-21T19:30:00-08:00",
+    "end": null,
+    "venue": "Kilowatt",
+    "address": "3160 16th St, San Francisco, CA 94103",
+    "url": "https://www.noisepop.com/event-calendar",
+    "source": "listing:noise-pop",
+    "tags": [
+      "music",
+      "festival"
+    ],
+    "price": null,
+    "description": "Toronto post-punk and darkwave duo TRAITRS in a small-room Noise Pop show. Doors 6:30pm, show 7:30pm, 21+.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2026-12-31"
   },
   {
     "id": "into-it-over-it-with-from-indian-lakes-and-tenebre-noise-pop-b50e6d73",
@@ -5853,23 +6102,23 @@
     "added": "2026-11-15"
   },
   {
-    "title": "Cut Worms (solo) (Noise Pop 2027)",
-    "start": "2027-02-22T20:00:00-08:00",
+    "id": "lady-radiator-with-lorraine-and-brayton-noise-pop-2027-8626c7cb",
+    "title": "Lady Radiator with Lorraine and BRAYTON (Noise Pop 2027)",
+    "start": "2027-02-22T19:30:00-08:00",
     "end": null,
-    "venue": "Swedish American Hall",
-    "address": "2174 Market St (upstairs), San Francisco, CA 94114",
-    "url": "https://www.noisepop.com/",
-    "source": "listing:noise-pop",
+    "venue": "The Independent",
+    "address": "628 Divisadero St, San Francisco, CA 94117",
+    "url": "https://www.theindependentsf.com/tm-event/lady-radiator/",
+    "source": "venue:the-independent",
     "tags": [
       "music",
       "festival"
     ],
     "price": null,
-    "description": "Max Clarke's Cut Worms plays a solo set of Everly Brothers-flavoured indie folk-pop in the Swedish American Hall, as part of Noise Pop 2027.",
-    "neighbourhood": "Upper Market",
-    "cycle_minutes": 13,
-    "added": "2026-11-06",
-    "id": "cut-worms-solo-noise-pop-2027-61ac35ee"
+    "description": "Noise Pop festival bill headed by Lady Radiator with Lorraine and BRAYTON. The venue lists the show at 7:30pm (the festival schedule says doors 7pm, show 8pm).",
+    "neighbourhood": "NoPa",
+    "cycle_minutes": 8,
+    "added": "2026-12-31"
   },
   {
     "id": "amory-lovins-on-disruptive-energy-futures-879d73ed",
@@ -5927,6 +6176,24 @@
     "neighbourhood": "Pacific Heights",
     "cycle_minutes": 7,
     "added": "2026-12-30"
+  },
+  {
+    "id": "sad-bastard-club-328d8f9d",
+    "title": "Sad Bastard Club",
+    "start": "2027-02-23T19:30:00-08:00",
+    "end": "2027-02-23T21:30:00-08:00",
+    "venue": "Make-Out Room",
+    "address": "3225 22nd St, San Francisco, CA 94110",
+    "url": "https://www.calendarwiz.com/calendars/calendar.php?crd=makeoutroom&op=cal&month=2&year=2027",
+    "source": "venue:make-out-room",
+    "tags": [
+      "music"
+    ],
+    "price": "Free",
+    "description": "Free evening of melancholy songs from local singer-songwriters at the Make-Out Room, 7:30-9:30pm.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2026-12-31"
   },
   {
     "title": "Sylvie",
