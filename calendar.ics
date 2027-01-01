@@ -624,20 +624,6 @@ URL:https://luma.com/the-eltn
 LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
-UID:ics-6d5188f640bc@sf-events
-DTSTAMP:20270106T023000Z
-DTSTART:20270106T023000Z
-DTEND:20270106T043000Z
-SUMMARY:Meetup: Short Timelines (AI Safety SF)
-DESCRIPTION:An attendee-led AI Safety SF evening on what to do given short
-  AI timelines\, aimed at members concerned about catastrophic risk: open 
- discussion and group brainstorming. Registration has reopened since it wa
- s renamed from 'Project-a-thon'.\nPrice: Free (RSVP)\nhttps://luma.com/ai
- safety-iq97
-URL:https://luma.com/aisafety-iq97
-LOCATION:Mox\, 1680 Mission St\, San Francisco\, CA 94103
-END:VEVENT
-BEGIN:VEVENT
 UID:around-the-world-in-80-days-at-the-vogue-f845c3b1@sf-events
 DTSTAMP:20270106T033000Z
 DTSTART:20270106T033000Z
@@ -699,6 +685,33 @@ URL:https://www.eventbrite.com/e/matchbook-neon-typography-tour-16-tickets
  -2004442282826
 LOCATION:Meet on first block of Ellis St (across from Tad's Steaks)\, 60 E
  llis St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:doing-2027-right-new-year-s-resolutions-you-ll-actually-achi-0c9403e3@
+ sf-events
+DTSTAMP:20270107T020000Z
+DTSTART:20270107T020000Z
+DTEND:20270107T030000Z
+SUMMARY:Doing 2027 Right: New Year's resolutions you'll actually achieve (
+ Manny's)
+DESCRIPTION:An hour at Manny's on setting New Year's resolutions that stic
+ k.\nPrice: $5.15-$10.30\nhttps://www.eventbrite.com/e/2006881619949
+URL:https://www.eventbrite.com/e/2006881619949
+LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
+UID:ics-6d5188f640bc@sf-events
+DTSTAMP:20270107T023000Z
+DTSTART:20270107T023000Z
+DTEND:20270107T043000Z
+SUMMARY:Meetup: Short Timelines (AI Safety SF)
+DESCRIPTION:An attendee-led AI Safety SF evening on what to do given short
+  AI timelines\, aimed at members concerned about catastrophic risk: open 
+ discussion and group brainstorming. Registration has reopened since it wa
+ s renamed from 'Project-a-thon'. Moved from Tue 5 Jan to Wed 6 Jan.\nPric
+ e: Free (RSVP)\nhttps://luma.com/aisafety-iq97
+URL:https://luma.com/aisafety-iq97
+LOCATION:Mox\, 1680 Mission St\, San Francisco\, CA 94103
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-singles-speed-dating-ages-23-39-at-eria-marina-ccd70919@sf-ev
@@ -859,6 +872,21 @@ DESCRIPTION:The Verdi Club's weekly Thursday Argentine tango milonga\, a s
 URL:https://www.verdiclub.net/events/milonga-malevaje-78-2-2-2-2/2027-01-0
  7/
 LOCATION:Verdi Club\, 2424 Mariposa St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:cognitive-playground-01-the-art-of-observing-thinking-and-co-5946f40e@
+ sf-events
+DTSTAMP:20270109T013000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T040000Z
+SUMMARY:Cognitive Playground #01: the art of observing\, thinking and comm
+ unicating
+DESCRIPTION:First session of a recurring gathering that practises observin
+ g\, thinking and communicating through games and conversation\, framed ar
+ ound deciding what to trust and learn as AI changes work.\nPrice: $10 sug
+ gested (pay what you can)\nhttps://luma.com/the-u7pc
+URL:https://luma.com/the-u7pc
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:la-hora-feliz-friday-spanish-conversation-meetup-1cf5a60e@sf-events
@@ -1215,6 +1243,20 @@ DESCRIPTION:A no-cover Monday night of live jazz in a book-themed SoMa coc
  -nights-novela-tickets-1991425115127
 URL:https://www.eventbrite.com/e/jazz-nights-novela-tickets-1991425115127
 LOCATION:Novela\, 662 Mission St\, San Francisco\, CA 94105
+END:VEVENT
+BEGIN:VEVENT
+UID:emergence-relational-mindfulness-practice-at-the-commons-55ef5587@sf-e
+ vents
+DTSTAMP:20270112T030000Z
+DTSTART:20270112T030000Z
+DTEND:20270112T050000Z
+SUMMARY:Emergence: relational mindfulness practice at The Commons
+DESCRIPTION:A circling-style here-and-now connection practice: the group t
+ alks about what is happening within and between people in the moment. Led
+  by a facilitator with five years of weekly Circling behind them.\nPrice:
+  $10 suggested (free for members)\nhttps://luma.com/the-awqn
+URL:https://luma.com/the-awqn
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:free-bluegrass-jam-concert-at-blondie-s-b9cecea6@sf-events
@@ -1770,6 +1812,18 @@ DESCRIPTION:A one-day festival at the historic Victoria Theatre bringing m
  me workshops)\nhttps://www.csej.org/music-festival/
 URL:https://www.csej.org/music-festival/
 LOCATION:Victoria Theatre\, 2961 16th St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
+UID:poetry-night-at-the-commons-4d6c0cc0@sf-events
+DTSTAMP:20270117T030000Z
+DTSTART:20270117T030000Z
+DTEND:20270117T060000Z
+SUMMARY:Poetry night at The Commons
+DESCRIPTION:Saturday evening of poetry at the Hayes Valley community space
+ \, a short ride from home.\nPrice: $10 suggested (pay what you can)\nhttp
+ s://luma.com/the-88rk
+URL:https://luma.com/the-88rk
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:the-16th-annual-bowie-bash-night-2-band-picks-e9b70c31@sf-events
@@ -3278,6 +3332,18 @@ URL:https://www.balboamovies.com/calendar-of-events/cameron-winter-at-carn
 LOCATION:Balboa Theatre\, 3630 Balboa St\, San Francisco\, CA 94121
 END:VEVENT
 BEGIN:VEVENT
+UID:community-belonging-circle-at-the-commons-6532d7f4@sf-events
+DTSTAMP:20270203T010000Z
+DTSTART:20270203T010000Z
+DTEND:20270203T023000Z
+SUMMARY:Community & Belonging Circle at The Commons
+DESCRIPTION:Weekly facilitated circle for real conversations beyond small 
+ talk and a deeper sense of belonging. Early-evening slot\, 5-6:30pm.\nPri
+ ce: $15 suggested (pay what you can)\nhttps://luma.com/the-5t1c
+URL:https://luma.com/the-5t1c
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
 UID:josh-zoffer-u-s-vs-china-commonwealth-club-335377c8@sf-events
 DTSTAMP:20270203T020000Z
 DTSTART:20270203T020000Z
@@ -4381,6 +4447,18 @@ LOCATION:Commonwealth Club World Affairs\, Taube Family Auditorium\, 110 T
  he Embarcadero\, San Francisco\, CA 94105
 END:VEVENT
 BEGIN:VEVENT
+UID:what-is-democracy-with-prof-brian-weiner-at-manny-s-0fd1a074@sf-events
+DTSTAMP:20270218T020000Z
+DTSTART:20270218T020000Z
+DTEND:20270218T030000Z
+SUMMARY:What Is Democracy? with Prof. Brian Weiner at Manny's
+DESCRIPTION:A political theory professor leads an hour on what democracy a
+ ctually means\, at the Mission civic cafe.\nPrice: From $15.45\nhttps://w
+ ww.eventbrite.com/e/2005820381757
+URL:https://www.eventbrite.com/e/2005820381757
+LOCATION:Manny's\, 3092 16th St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
 UID:figure-drawing-at-monument-sf-sketchboard-co-9d2a8547@sf-events
 DTSTAMP:20270218T023000Z
 DTSTART:20270218T023000Z
@@ -4606,6 +4684,19 @@ LOCATION:Great American Music Hall\, 859 O'Farrell St\, San Francisco\, CA
   94109
 END:VEVENT
 BEGIN:VEVENT
+UID:sf-neo-futurists-the-infinite-wrench-30-plays-in-60-minutes-cc4462e2@s
+ f-events
+DTSTAMP:20270221T050000Z
+DTSTART:20270221T050000Z
+DTEND:20270221T063000Z
+SUMMARY:SF Neo-Futurists: The Infinite Wrench (30 plays in 60 minutes)
+DESCRIPTION:The Neo-Futurists race to perform 30 short original plays in 6
+ 0 minutes\, in an order the audience shouts out. Different every week.\nh
+ ttps://www.eventbrite.com/e/2005428727308
+URL:https://www.eventbrite.com/e/2005428727308
+LOCATION:SF Neo-Futurists\, 447 Minna St\, San Francisco\, CA 94103
+END:VEVENT
+BEGIN:VEVENT
 UID:mucha-salsa-social-free-beginner-class-1e648ee9@sf-events
 DTSTAMP:20270222T023000Z
 DTSTART:20270222T023000Z
@@ -4617,6 +4708,18 @@ DESCRIPTION:A not-for-profit Sunday salsa social at the Verdi Club. Beginn
  -salsa-5-2/2027-02-21/
 URL:https://www.verdiclub.net/events/mucha-salsa-5-2/2027-02-21/
 LOCATION:Verdi Club\, 2424 Mariposa St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
+UID:builders-night-at-the-commons-fde66eaf@sf-events
+DTSTAMP:20270222T023000Z
+DTSTART:20270222T023000Z
+DTEND:20270222T050000Z
+SUMMARY:Builders Night at The Commons
+DESCRIPTION:Bring a project and work side by side with others: mostly quie
+ t focused time with moments of conversation when someone gets unstuck. Ex
+ plicitly not a networking event.\nPrice: Free\nhttps://luma.com/the-cvw3
+URL:https://luma.com/the-cvw3
+LOCATION:The SF Commons\, 540 Laguna St\, San Francisco\, CA 94102
 END:VEVENT
 BEGIN:VEVENT
 UID:destroyer-at-swedish-american-hall-noise-pop-2027-cb48fa2a@sf-events
@@ -4670,6 +4773,32 @@ DESCRIPTION:Max Clarke's Cut Worms plays a solo set of his 1960s-tinged fo
  27-02-22-cut-worms
 URL:https://cafedunord.com/shows/2027-02-22-cut-worms
 LOCATION:Swedish American Hall\, 2174 Market St\, San Francisco\, CA 94114
+END:VEVENT
+BEGIN:VEVENT
+UID:emergence-relational-mindfulness-practice-at-the-commons-5330d865@sf-e
+ vents
+DTSTAMP:20270223T030000Z
+DTSTART:20270223T030000Z
+DTEND:20270223T050000Z
+SUMMARY:Emergence: relational mindfulness practice at The Commons
+DESCRIPTION:A circling-style here-and-now connection practice: the group t
+ alks about what is happening within and between people in the moment. Led
+  by a facilitator with five years of weekly Circling behind them.\nPrice:
+  $10 suggested (free for members)\nhttps://luma.com/the-ivkn
+URL:https://luma.com/the-ivkn
+LOCATION:The SF Commons\, 550 Laguna St\, San Francisco\, CA 94102
+END:VEVENT
+BEGIN:VEVENT
+UID:jazz-nights-at-novela-free-monday-live-jazz-9f134769@sf-events
+DTSTAMP:20270223T030000Z
+DTSTART:20270223T030000Z
+DTEND:20270223T060000Z
+SUMMARY:Jazz Nights at Novela (free Monday live jazz)
+DESCRIPTION:Live jazz every Monday at the literary-themed cocktail bar Nov
+ ela\, 7-10pm\, no cover.\nPrice: Free (no cover\; RSVP on Eventbrite)\nht
+ tps://www.eventbrite.com/e/1991425121145
+URL:https://www.eventbrite.com/e/1991425121145
+LOCATION:Novela\, 662 Mission St\, San Francisco\, CA 94105
 END:VEVENT
 BEGIN:VEVENT
 UID:roar-shack-live-timo-andres-000796f5@sf-events
@@ -4872,6 +5001,18 @@ URL:https://www.theindependentsf.com/tm-event/asaf-avidan/
 LOCATION:The Independent\, 628 Divisadero St\, San Francisco\, CA 94117
 END:VEVENT
 BEGIN:VEVENT
+UID:broken-compass-with-scott-gates-002997bc@sf-events
+DTSTAMP:20270226T040000Z
+DTSTART:20270226T040000Z
+DTEND:20270226T060000Z
+SUMMARY:Broken Compass with Scott Gates
+DESCRIPTION:Northern California bluegrass band Broken Compass with mandoli
+ nist Scott Gates opening. Doors 7pm\, show 8pm\, all ages.\nPrice: $20-$2
+ 5\nhttps://wl.seetickets.us/event/broken-compass/714831?afflky=TheChapel
+URL:https://wl.seetickets.us/event/broken-compass/714831?afflky=TheChapel
+LOCATION:The Chapel\, 777 Valencia St\, San Francisco\, CA 94110
+END:VEVENT
+BEGIN:VEVENT
 UID:tommy-and-saundra-o-sullivan-in-concert-uicc-fe216e1e@sf-events
 DTSTAMP:20270227T033000Z
 DTSTART:20270227T033000Z
@@ -4932,6 +5073,19 @@ DESCRIPTION:A weekend culture festival (27-28 Feb) with nonstop live folk
 URL:https://www.eventbrite.com/e/san-franciscos-slavic-festival-2027-food-
  music-dance-tickets-2003420571861
 LOCATION:2450 Sutter St\, 2450 Sutter St\, San Francisco\, CA 94115
+END:VEVENT
+BEGIN:VEVENT
+UID:mission-roxie-sf-neon-walking-tour-d01f694d@sf-events
+DTSTAMP:20270228T014500Z
+DTSTART:20270228T014500Z
+DTEND:20270228T031500Z
+SUMMARY:Mission-Roxie SF Neon Walking Tour
+DESCRIPTION:Dusk walking tour of the Mission's historic neon signs with SF
+  Neon\, starting at the New Mission theatre marquee.\nPrice: $20.52-$38.1
+ 2\nhttps://www.eventbrite.com/e/2007623732628
+URL:https://www.eventbrite.com/e/2007623732628
+LOCATION:Meet in front of the Alamo Drafthouse New Mission\, 2550 Mission 
+ St\, San Francisco\, CA 94110
 END:VEVENT
 BEGIN:VEVENT
 UID:upswing-series-tyreek-mcdole-isaiah-collier-5013876e@sf-events

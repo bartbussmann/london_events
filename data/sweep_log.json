@@ -1,5 +1,11 @@
 [
   {
+    "ran_at": "2027-01-01T06:35:00-08:00",
+    "added": 12,
+    "considered": 60,
+    "notes": "Part 1: 4 AI Safety SF feed imports suppressed (3 Sacramento weekday-daytime inauguration actions on 4 Jan, 1 invite-only research dinner in Palo Alto on 26 Jan); pruned 5. Part 2: freshness check of 67 events 1-11 Jan - 'Meetup: Short Timelines' at Mox moved from Tue 5 Jan to Wed 6 Jan (fixed); nothing else changed. 12 adds: Commons x6 (Cognitive Playground 8 Jan, Emergence 11 Jan and 22 Feb, Poetry night 16 Jan, Community & Belonging Circle 2 Feb, Builders Night 21 Feb), Manny's x2 (Doing 2027 Right 6 Jan, What Is Democracy? 17 Feb), Neo-Futurists 20 Feb, Novela jazz 22 Feb, Broken Compass bluegrass at The Chapel 25 Feb, Mission-Roxie neon tour 27 Feb. Skipped: Lower Nob Hill neon tour 16 Jan (sold out), Neon Speaks bonus talks (online). Read today: near-home block, Commons and Love Potion feeds, all Eventbrite organizer feeds, Chapel, Cafe du Nord, City Arts, Commonwealth Club, Long Now. Fetched but not mined: Fillmore, Verdi list, Roxie, BATS, Endgames, SFFMC, Lost Church, Marsh, funcheap, foopee, KQED, City Lights, Gray Area, Balboa. Courses refresh not due until 2 Jan. Unreachable: sfaa-astronomy.org public events (404), verdiclub.net February list URL (404); bottomofthehill.com and theploughandstars.com not retried."
+  },
+  {
     "ran_at": "2026-12-31T07:05:00-08:00",
     "added": 16,
     "considered": 48,
@@ -172,11 +178,5 @@
     "added": 24,
     "considered": 141,
     "notes": "Part 1: curated Mox talk 'How Children Learn from People' (19 Nov); pruned 5. Part 2: 23 adds weighted to priority categories - dance x11 (5Rhythms, salsa x3, bachata x2, Cat's Corner, Woodchopper's Ball, contact improv, Mucha Salsa, Valentine's swing on the USS Hornet), singles x4 (Jigsaw 30-45 trivia, Merry Speed Dating 25-39, House of Shields mixer, Cityswoon 30-45), Authentic Movement intro, Berkeley circling (23 Feb), figure drawing x4, pasta class, City Guides walks x2. No rationalist events found for Dec-Feb; AI Horizons Forum (12-13 Dec) is application-only, flagged not added. Blocked: rickshawstop.com; missioncityswing.com rate-limited."
-  },
-  {
-    "ran_at": "2026-11-11T06:45:00-08:00",
-    "added": 18,
-    "considered": 168,
-    "notes": "Part 1: no new feed imports; pruned 10. Part 2: freshness check of 117 events (12-24 Nov): newly sold out - Geoffrey Hinton talk 19 Nov (Luma waitlist), Jane Austen Reader's Theatre 19 Nov, Bedazzling Night 21 Nov; Mahal mural party 13 Nov moved indoors to Sentro Filipino (rain); Clay & Play now $60; removed Manny's Chocolate Club 21 Nov (listing gone, cancelled). 18 adds for 2 Jan-14 Feb filling empty 6, 8, 10 Feb (gigs at Cafe du Nord, Independent, GAMH, Swedish American Hall, Castro; Gray Area; YBCA; Magic Theatre salon; Tet festival; First Thursday; NT Live; SalsaCrazy; Manny's trivia; jazz jam). Blocked: SFJAZZ, Rickshaw Stop, Freight & Salvage, Booksmith."
   }
 ]

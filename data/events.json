@@ -771,25 +771,6 @@
     "added": "2026-12-27"
   },
   {
-    "id": "ics-6d5188f640bc",
-    "title": "Meetup: Short Timelines (AI Safety SF)",
-    "start": "2027-01-05T18:30:00-08:00",
-    "end": "2027-01-05T20:30:00-08:00",
-    "venue": "Mox",
-    "address": "1680 Mission St, San Francisco, CA 94103",
-    "url": "https://luma.com/aisafety-iq97",
-    "source": "ics:AI Safety San Francisco",
-    "tags": [
-      "tech",
-      "talk"
-    ],
-    "price": "Free (RSVP)",
-    "description": "An attendee-led AI Safety SF evening on what to do given short AI timelines, aimed at members concerned about catastrophic risk: open discussion and group brainstorming. Registration has reopened since it was renamed from 'Project-a-thon'.",
-    "added": "2026-12-20",
-    "neighbourhood": "Mission",
-    "cycle_minutes": 13
-  },
-  {
     "id": "around-the-world-in-80-days-at-the-vogue-f845c3b1",
     "title": "Around the World in 80 Days at the Vogue",
     "start": "2027-01-05T19:30:00-08:00",
@@ -863,6 +844,44 @@
     "neighbourhood": "Union Square",
     "cycle_minutes": 13,
     "added": "2026-11-18"
+  },
+  {
+    "id": "doing-2027-right-new-year-s-resolutions-you-ll-actually-achi-0c9403e3",
+    "title": "Doing 2027 Right: New Year's resolutions you'll actually achieve (Manny's)",
+    "start": "2027-01-06T18:00:00-08:00",
+    "end": "2027-01-06T19:00:00-08:00",
+    "venue": "Manny's",
+    "address": "3092 16th St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/2006881619949",
+    "source": "venue:mannys",
+    "tags": [
+      "talk",
+      "community"
+    ],
+    "price": "$5.15-$10.30",
+    "description": "An hour at Manny's on setting New Year's resolutions that stick.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2027-01-01"
+  },
+  {
+    "id": "ics-6d5188f640bc",
+    "title": "Meetup: Short Timelines (AI Safety SF)",
+    "start": "2027-01-06T18:30:00-08:00",
+    "end": "2027-01-06T20:30:00-08:00",
+    "venue": "Mox",
+    "address": "1680 Mission St, San Francisco, CA 94103",
+    "url": "https://luma.com/aisafety-iq97",
+    "source": "ics:AI Safety San Francisco",
+    "tags": [
+      "tech",
+      "talk"
+    ],
+    "price": "Free (RSVP)",
+    "description": "An attendee-led AI Safety SF evening on what to do given short AI timelines, aimed at members concerned about catastrophic risk: open discussion and group brainstorming. Registration has reopened since it was renamed from 'Project-a-thon'. Moved from Tue 5 Jan to Wed 6 Jan.",
+    "added": "2026-12-20",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 13
   },
   {
     "id": "new-year-singles-speed-dating-ages-23-39-at-eria-marina-ccd70919",
@@ -1064,6 +1083,25 @@
     "neighbourhood": "Mission",
     "cycle_minutes": 20,
     "added": "2026-11-16"
+  },
+  {
+    "id": "cognitive-playground-01-the-art-of-observing-thinking-and-co-5946f40e",
+    "title": "Cognitive Playground #01: the art of observing, thinking and communicating",
+    "start": "2027-01-08T17:30:00-08:00",
+    "end": "2027-01-08T20:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-u7pc",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$10 suggested (pay what you can)",
+    "description": "First session of a recurring gathering that practises observing, thinking and communicating through games and conversation, framed around deciding what to trust and learn as AI changes work.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2027-01-01"
   },
   {
     "title": "La Hora Feliz: Friday Spanish conversation meetup",
@@ -1514,6 +1552,25 @@
     "neighbourhood": "SoMa",
     "cycle_minutes": 16,
     "added": "2026-12-21"
+  },
+  {
+    "id": "emergence-relational-mindfulness-practice-at-the-commons-55ef5587",
+    "title": "Emergence: relational mindfulness practice at The Commons",
+    "start": "2027-01-11T19:00:00-08:00",
+    "end": "2027-01-11T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-awqn",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$10 suggested (free for members)",
+    "description": "A circling-style here-and-now connection practice: the group talks about what is happening within and between people in the moment. Led by a facilitator with five years of weekly Circling behind them.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2027-01-01"
   },
   {
     "id": "free-bluegrass-jam-concert-at-blondie-s-b9cecea6",
@@ -2208,6 +2265,25 @@
     "cycle_minutes": 16,
     "added": "2026-10-31",
     "id": "social-economic-justice-music-and-the-arts-festival-evening--93a93242"
+  },
+  {
+    "id": "poetry-night-at-the-commons-4d6c0cc0",
+    "title": "Poetry night at The Commons",
+    "start": "2027-01-16T19:00:00-08:00",
+    "end": "2027-01-16T22:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-88rk",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "community",
+      "art"
+    ],
+    "price": "$10 suggested (pay what you can)",
+    "description": "Saturday evening of poetry at the Hayes Valley community space, a short ride from home.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2027-01-01"
   },
   {
     "title": "The 16th Annual Bowie Bash (night 2: Band Picks)",
@@ -4142,6 +4218,25 @@
     "added": "2026-12-24"
   },
   {
+    "id": "community-belonging-circle-at-the-commons-6532d7f4",
+    "title": "Community & Belonging Circle at The Commons",
+    "start": "2027-02-02T17:00:00-08:00",
+    "end": "2027-02-02T18:30:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-5t1c",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$15 suggested (pay what you can)",
+    "description": "Weekly facilitated circle for real conversations beyond small talk and a deeper sense of belonging. Early-evening slot, 5-6:30pm.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2027-01-01"
+  },
+  {
     "id": "josh-zoffer-u-s-vs-china-commonwealth-club-335377c8",
     "title": "Josh Zoffer: U.S. vs. China (Commonwealth Club)",
     "start": "2027-02-02T18:00:00-08:00",
@@ -5578,6 +5673,24 @@
     "added": "2026-12-27"
   },
   {
+    "id": "what-is-democracy-with-prof-brian-weiner-at-manny-s-0fd1a074",
+    "title": "What Is Democracy? with Prof. Brian Weiner at Manny's",
+    "start": "2027-02-17T18:00:00-08:00",
+    "end": "2027-02-17T19:00:00-08:00",
+    "venue": "Manny's",
+    "address": "3092 16th St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/2005820381757",
+    "source": "venue:mannys",
+    "tags": [
+      "talk"
+    ],
+    "price": "From $15.45",
+    "description": "A political theory professor leads an hour on what democracy actually means, at the Mission civic cafe.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 15,
+    "added": "2027-01-01"
+  },
+  {
     "id": "figure-drawing-at-monument-sf-sketchboard-co-9d2a8547",
     "title": "Figure drawing at Monument SF (Sketchboard Co.)",
     "start": "2027-02-17T18:30:00-08:00",
@@ -5896,6 +6009,25 @@
     "added": "2026-12-31"
   },
   {
+    "id": "sf-neo-futurists-the-infinite-wrench-30-plays-in-60-minutes-cc4462e2",
+    "title": "SF Neo-Futurists: The Infinite Wrench (30 plays in 60 minutes)",
+    "start": "2027-02-20T21:00:00-08:00",
+    "end": "2027-02-20T22:30:00-08:00",
+    "venue": "SF Neo-Futurists",
+    "address": "447 Minna St, San Francisco, CA 94103",
+    "url": "https://www.eventbrite.com/e/2005428727308",
+    "source": "venue:sf-neo-futurists",
+    "tags": [
+      "theatre",
+      "comedy"
+    ],
+    "price": null,
+    "description": "The Neo-Futurists race to perform 30 short original plays in 60 minutes, in an order the audience shouts out. Different every week.",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 14,
+    "added": "2027-01-01"
+  },
+  {
     "title": "Mucha Salsa+ social (free beginner class)",
     "start": "2027-02-21T18:30:00-08:00",
     "end": "2027-02-21T23:00:00-08:00",
@@ -5913,6 +6045,25 @@
     "cycle_minutes": 20,
     "added": "2026-11-06",
     "id": "mucha-salsa-social-free-beginner-class-1e648ee9"
+  },
+  {
+    "id": "builders-night-at-the-commons-fde66eaf",
+    "title": "Builders Night at The Commons",
+    "start": "2027-02-21T18:30:00-08:00",
+    "end": "2027-02-21T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "540 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-cvw3",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "community",
+      "tech"
+    ],
+    "price": "Free",
+    "description": "Bring a project and work side by side with others: mostly quiet focused time with moments of conversation when someone gets unstuck. Explicitly not a networking event.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2027-01-01"
   },
   {
     "id": "destroyer-at-swedish-american-hall-noise-pop-2027-cb48fa2a",
@@ -5988,6 +6139,43 @@
     "neighbourhood": "Upper Market",
     "cycle_minutes": 13,
     "added": "2026-12-29"
+  },
+  {
+    "id": "emergence-relational-mindfulness-practice-at-the-commons-5330d865",
+    "title": "Emergence: relational mindfulness practice at The Commons",
+    "start": "2027-02-22T19:00:00-08:00",
+    "end": "2027-02-22T21:00:00-08:00",
+    "venue": "The SF Commons",
+    "address": "550 Laguna St, San Francisco, CA 94102",
+    "url": "https://luma.com/the-ivkn",
+    "source": "listing:luma-sf-commons",
+    "tags": [
+      "workshop",
+      "community"
+    ],
+    "price": "$10 suggested (free for members)",
+    "description": "A circling-style here-and-now connection practice: the group talks about what is happening within and between people in the moment. Led by a facilitator with five years of weekly Circling behind them.",
+    "neighbourhood": "Hayes Valley",
+    "cycle_minutes": 9,
+    "added": "2027-01-01"
+  },
+  {
+    "id": "jazz-nights-at-novela-free-monday-live-jazz-9f134769",
+    "title": "Jazz Nights at Novela (free Monday live jazz)",
+    "start": "2027-02-22T19:00:00-08:00",
+    "end": "2027-02-22T22:00:00-08:00",
+    "venue": "Novela",
+    "address": "662 Mission St, San Francisco, CA 94105",
+    "url": "https://www.eventbrite.com/e/1991425121145",
+    "source": "aggregator:eventbrite",
+    "tags": [
+      "music"
+    ],
+    "price": "Free (no cover; RSVP on Eventbrite)",
+    "description": "Live jazz every Monday at the literary-themed cocktail bar Novela, 7-10pm, no cover.",
+    "neighbourhood": "SoMa",
+    "cycle_minutes": 16,
+    "added": "2027-01-01"
   },
   {
     "id": "roar-shack-live-timo-andres-000796f5",
@@ -6249,6 +6437,24 @@
     "id": "asaf-avidan-into-the-great-abyss-solo-tour-9198d3b4"
   },
   {
+    "id": "broken-compass-with-scott-gates-002997bc",
+    "title": "Broken Compass with Scott Gates",
+    "start": "2027-02-25T20:00:00-08:00",
+    "end": null,
+    "venue": "The Chapel",
+    "address": "777 Valencia St, San Francisco, CA 94110",
+    "url": "https://wl.seetickets.us/event/broken-compass/714831?afflky=TheChapel",
+    "source": "venue:the-chapel",
+    "tags": [
+      "music"
+    ],
+    "price": "$20-$25",
+    "description": "Northern California bluegrass band Broken Compass with mandolinist Scott Gates opening. Doors 7pm, show 8pm, all ages.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 17,
+    "added": "2027-01-01"
+  },
+  {
     "id": "tommy-and-saundra-o-sullivan-in-concert-uicc-fe216e1e",
     "title": "Tommy and Saundra O'Sullivan in concert (UICC)",
     "start": "2027-02-26T19:30:00-08:00",
@@ -6323,6 +6529,25 @@
     "neighbourhood": "Lower Pacific Heights",
     "cycle_minutes": 3,
     "added": "2026-11-21"
+  },
+  {
+    "id": "mission-roxie-sf-neon-walking-tour-d01f694d",
+    "title": "Mission-Roxie SF Neon Walking Tour",
+    "start": "2027-02-27T17:45:00-08:00",
+    "end": "2027-02-27T19:15:00-08:00",
+    "venue": "Meet in front of the Alamo Drafthouse New Mission",
+    "address": "2550 Mission St, San Francisco, CA 94110",
+    "url": "https://www.eventbrite.com/e/2007623732628",
+    "source": "aggregator:eventbrite",
+    "tags": [
+      "outdoors",
+      "art"
+    ],
+    "price": "$20.52-$38.12",
+    "description": "Dusk walking tour of the Mission's historic neon signs with SF Neon, starting at the New Mission theatre marquee.",
+    "neighbourhood": "Mission",
+    "cycle_minutes": 20,
+    "added": "2027-01-01"
   },
   {
     "title": "Upswing Series: Tyreek McDole / Isaiah Collier",
